@@ -1,0 +1,55 @@
+
+=== Sheet: Florida ===
+Facility: Advent Hospital Carrollwood. Facility type: Hospital.
+Facility: Advent Hospital Wesley Chapel. Facility type: Hospital. Haaksma: X. Sorrento: X.
+Facility: Largo Medical Center. Facility type: Hospital. Haverstrom: CONSULTS.
+Facility: Baycare Morton Plant Mease. Facility type: Hospital. Haverstrom: X.
+Facility: Baycare St. Joseph's Main. Facility type: Hospital. Haverstrom: X. Zuri: X. Haaksma: X.
+Facility: Baycare St. Joseph's North. Facility type: Hospital. Shah: X. Haaksma: X. Derby: X. Prutch: X.
+Facility: Baycare Wesley Chapel. Facility type: Hospital. Haaksma: X.
+Facility: Tampa General Hospital. Facility type: Hospital.
+Facility: Tampa General Hospital Brooksville. Facility type: Hospital. Adamov: X.
+Facility: Tampa General Hospital Springhill. Facility type: Hospital. Adamov: X.
+Facility: Northside Hospital (HCA). Facility type: Hospital. Haverstrom: X.
+Facility: Advent Wellswood Surgery Center. Facility type: ASC.
+Facility: Bardmoor Surgery Center. Facility type: ASC. Haverstrom: X.
+Facility: Westchase Surgery Center. Facility type: ASC. Shah: X.
+Facility: Brandon Surgery Center. Facility type: ASC.
+Facility: CASS. Facility type: ASC. Zuri: X. Haaksma: X.
+Facility: Midtown. Facility type: ASC. Haverstrom: X.
+Facility: ASC New Tampa. Facility type: ASC. Esmeral: X. Zuri: X. Shah: X. Haaksma: X. Sorrento: X. Derby: X. Prutch: X.
+Facility: Medical Village Surgery Center. Facility type: ASC. Zuri: X.
+Facility: Long Leaf Surgery Center. Facility type: ASC.
+Facility: AdventHealth East Orlando. Facility type: Hospital.
+Facility: AdventHealth Orlando. Facility type: Hospital.
+Facility: AdventHealth Altamonte Springs. Facility type: Hospital. Huffman: X. Patel, jalpen: X.   PRIVILEGES.
+Facility: AdventHealth Celebration. Facility type: Hospital.
+Facility: AdventHealth Kissimmee. Facility type: Hospital. Marquez: X.
+Facility: AdventHealth Winter Park. Facility type: Hospital.
+Facility: AdventHealth Apopka. Facility type: Hospital.
+Facility: AdventHealth Winter Garden. Facility type: Hospital. Ivey: X.
+Facility: Orlando Regional Medical Center. Facility type: Hospital.
+Facility: Orlando Health Winnie Palmer. Facility type: Hospital.
+Facility: Orlando Health Arnold Palmer. Facility type: Hospital.
+Facility: Orlando Health Dr. P. Phillips Hospital. Facility type: Hospital.
+Facility: Orlando Health St. Cloud . Facility type: Hospital. Patel, vanisaben: X.
+Facility: Orlando Health Horizon West. Facility type: Hospital. Ivey: X.
+Facility: Orlando Health South Lake Hospital. Facility type: ADD. Patel, jalpen: X.              CALL.
+Facility: Oviedo Medical Center. Facility type: Hospital. Huffman: X.
+Facility: Maitland Surgery Center. Facility type: ASC. Mehta: X.
+Facility: Orlando Health ACC. Facility type: ASC.
+Facility: Orlando Center for Outpatient Surgery. Facility type: ASC.
+Facility: Kissimmee Surgical Center. Facility type: ASC. Patel, vanisaben: X. Baddaloo: X. Felix: X. Marquez: X.
+Facility: Park Place Surgery Center. Facility type: ASC.
+Facility: Endo Surgery Center. Facility type: ASC.
+Facility: Advent East Orlando Outpatient. Facility type: ASC.
+Facility: St. Cloud Hospital. Facility type: ADD.
+Facility: UCF Lake Nona Hospital. Facility type: Hospital. Patel, vanisaben: X.
+Facility: Jupiter Medical Center. Facility type: ADD. Nemeroff: X              CALL. Prabhakar: X.
+Facility: JFK Medical Center. Facility type: ADD. Nemeroff: X              CALL. Prabhakar: X.
+Facility: JFK North Medical Center. Facility type: ADD. Nemeroff: X  PRIVILEGES.
+Facility: North County Surgical Center. Facility type: ASC. Nemeroff: X.
+Facility: Lake Worth Surgical Center . Facility type: ASC. Prabhakar: X.
+Facility: Lakewood Ranch Medical Center. Facility type: Hospital. Cottom: X.
+Facility: Advanced Surgery Center of Sarasota. Facility type: ASC. Cottom: X.
+Facility: Doctors Hospital of Sarasota. Facility type: Hospital. Cottom: X.

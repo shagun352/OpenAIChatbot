@@ -1,0 +1,19 @@
+
+=== Sheet: IT Tasks ===
+Task: Help Desk - Freshdesk ticketing system (x-ray and IT troubleshooting). Title/position: IT - all personnel. Department: IT.
+Task: Conversational and generative AI - database and learning management. Title/position: Director - IT. Department: IT.
+Task: DrChrono product owner. Title/position: EMR Manager. Department: IT.
+Task: EMR integrations (Nimblr.ai, etc.). Title/position: EMR Manager. Department: IT.
+Task: Programming - printers, Echo dots, alarm system. Title/position: IT Installation Coordinator. Department: IT.
+Task: Installation - all IT equipment in new and integration offices, x-ray machine. Title/position: IT Installation Coordinator. Department: IT.
+Task: Onsite hardware troubleshooting. Title/position: IT Installation Coordinator. Department: IT.
+Task: Signature Satori product owner (Rippling workflow). Title/position: IT Manager. Department: IT.
+Task: Google Workspace product owner. Title/position: IT Manager. Department: IT.
+Task: Doctor orientation - Google Chat and Drives. Title/position: IT Manager. Department: IT.
+Task: RPass product owner. Title/position: Director - IT. Department: IT.
+Task: Ubiquiti network product owner and monitoring. Title/position: IT Manager. Department: IT.
+Task: Ordering - computers/laptops, tablets, headsets, printers, scanners, phones, alarm system, Echo dots, etc.. Title/position: IT Manager. Department: IT.
+Task: Programming - computers/laptops, tablets, scanners, phones, network equipment. Title/position: IT Manager. Department: IT.
+Task: Rippling MDM product owner. Title/position: IT Manager. Department: IT.
+Task: Onsip product owner. Title/position: Telecommunications Coordinator. Department: IT.
+Task: Ring product owner (Rippling workflow). Title/position: Telecommunications Coordinator. Department: IT.

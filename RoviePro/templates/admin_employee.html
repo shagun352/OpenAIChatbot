@@ -1,0 +1,1064 @@
+{% extends "admin_base.html" %}
+{% load static %}
+{% block title %}
+Employee
+{% endblock%}
+{% block name %}
+Employee
+{% endblock %}
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+<!-- start main content -->
+
+
+
+
+<section class="main-content">
+    {% if edit_msg %}<p id="editMess" class="text-center text-success">Employee updated successfully</p>{% endif %}
+    <div class="tableSearchParent">
+        {% if messages %}
+        <div id="success-message" class="alert ">
+            {% for message in messages %}
+                <p class="colorGreen text-success">{{ message }}</p>
+            {% endfor %}
+        </div>
+
+        <script>
+            setTimeout(function() {
+                document.getElementById("success-message").style.display = "none";
+            }, 12000);  // 2000 milliseconds = 2 seconds
+        </script>
+
+
+        {% endif %}
+
+
+
+            <div class="tableHeader">
+                <div class="form-group position-relative w-100">
+                    <form method="GET" id="search-form" action="{% url 'admin_employee' %}">
+                    <input type="text" name="search" id="search-input" class="searchInput" placeholder="Search by Name or  Email..." value="{{ request.GET.search }}">
+                    <i class="fa-solid fa-magnifying-glass fa-xl searchGlassIcon"></i>
+                    <!-- <img class="filterImg" onclick="window.location.href='{% url 'admin_employee' %}?page={{page_obj.number}}&sort_by={{sort_by}}'"  src="{% static '/images/Filter.svg' %}" alt="filter"> -->
+                    </form>
+                </div>
+                <button class="createEmplBtn" data-bs-toggle="modal" data-bs-target="#exampleModal">Create Employee</button>
+            </div>
+
+            <div class="tableContainer employeeTable table-responsive">
+                <table class="w-100">
+                    <thead>
+                        <tr>
+                            <th class="tableHeading">Employee Name</th>
+                            <th class="tableHeading">Email</th>
+                            <th class="tableHeading">Phone No</th>
+                            <th class="tableHeading">Status</th>
+                            <th class="tableHeading text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if page_obj %}
+                            {% for employee in page_obj %}
+                            <tr>
+                                <td class="tableData">
+                                    <img  src="{% if employee.img %} {{ employee.img.url }} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}" alt="profile-img" class="employeeProfileImg">{{ employee.first_name }} {{ employee.last_name }}
+                                </td>
+
+                                <td class="tableData">{{ employee.email }}</td>
+                                {% if  employee.phone_number %}
+                                <td class="tableData">+{{employee.country_code}}-{{ employee.phone_number }}</td>
+                                {% else %}
+                                <td class="tableData"></td>
+                                {% endif %}
+                                <td class="tableData">
+                                    <div class="toggle-container">
+                                        <label class="toggle">
+                                            <input type="checkbox" id="toggle-btn-{{ employee.id }}" onchange="toggleEmployeeStatus({{ employee.id }})" {% if employee.is_active %}checked{% endif %}>
+                                            <span class="slider"></span>
+                                        </label>
+                                        <span id="toggle-text-{{ employee.id }}" class="toggle-text">{% if employee.is_active %}Active{% else %}Deactive{% endif %}</span>
+                                    </div>
+                                </td>
+                                <td class="tableData text-center">
+                                    <a href="/view_employee/{{ employee.id }}" class="me-2"><img src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+                                    <a href="#" data-bs-toggle="modal" class="me-2" data-bs-target="#editEmpModal-{{ employee.id }}"><img src="{% static '/images/editIcon.svg' %}" alt="edit"></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#deleteModal-{{ employee.id }}" ><img src="{% static '/images/deleteIcon.svg' %}" alt="view"></a>
+                                </td>
+                            </tr>
+
+
+
+                            <!-- Modal -->
+                            <div class="modal deleteModal fade" id="deleteModal-{{ employee.id }}" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+                                    <!-- <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div> -->
+                                    <div class="modal-body p-0">
+                                        <h3 class="fontSize20 fw500 text-center mb-0">Are you sure you want to <br> delete this employee?</h3>
+                                    </div>
+                                    <div class="modal-footer ">
+                                    <button type="button" class="cancelBtn" data-bs-dismiss="modal">NO, CANCEL</button>
+                                    <form method="post" action="{% url 'delete_employee' employee.id %}">
+                                        {% csrf_token %}
+                                    <button type="submit" class="deleteBtn">Yes, DELETE</button>
+                                    </form>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+
+
+                            <div class="modal fade addEmplModal editModal" id="editEmpModal-{{ employee.id }}" tabindex="-1" aria-labelledby="editEmpModalLabel"
+                                                aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-scrollable">
+                                    <div class="modal-content">
+                                        <div class="modal-header position-relative d-block">
+                                            <h1 class="fontSize20 fw500 text-center">Edit Employee</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <form id="editEmployeeForm-{{ employee.id }}" onsubmit="editEmpSubmitHandler(event, '{{ employee.id }}')" enctype="multipart/form-data" action="{% url 'edit_employee' employee_id=employee.id %}" method="POST">
+                                                <!-- First Name -->
+                                                {% csrf_token %}
+                                                <div class="form-group position-relative">
+                                                    <label for="firstName" class="labelTxt">FIRST NAME</label>
+                                                    <input type="text" id="editfirstName-{{ employee.id }}" class="inputBox" name="first_name" value="{{ employee.first_name }}" placeholder="Enter First Name" oninput="ErrorClear('editfirst_nameError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/labelUserIcon.svg' %}" alt="user"> -->
+                                                    <div id="editfirst_nameError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+
+                                                <!-- Last Name -->
+                                                <div class="form-group position-relative">
+                                                    <label for="lastName" class="labelTxt">LAST NAME</label>
+                                                    <input type="text" id="editlastName-{{ employee.id }}" class="inputBox" name="last_name" value="{{ employee.last_name }}" placeholder="Enter Last Name"  oninput="ErrorClear('editlast_nameError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/labelUserIcon.svg' %}" alt="user"> -->
+                                                    <div id="editlast_nameError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+
+                                                <!-- Email -->
+                                                <div class="form-group position-relative">
+                                                    <label for="email" class="labelTxt">EMAIL</label>
+                                                    <input type="text" id="editemail-{{ employee.id }}" class="inputBox" name="email" value="{{ employee.email }}" placeholder="Enter Email Address" oninput="ErrorClear('editemailError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/usernameLabel.svg' %}" alt="user"> -->
+                                                    <div id="editemailError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+
+                                                <!-- Position -->
+                                                <div class="form-group position-relative">
+                                                    <label for="position" class="labelTxt">POSITION</label>
+                                                    <input type="text" id="editposition-{{ employee.id }}" class="inputBox" name="postion" value="{{ employee.postion }}" placeholder="Enter Position" oninput="ErrorClear('editpositionError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/labelPositionIcon.svg' %}" alt="user"> -->
+                                                    <div id="editpositionError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+
+                                                <!-- Location -->
+                                                <div class="form-group position-relative">
+                                                    <label for="location" class="labelTxt">LOCATION</label>
+                                                    <input type="text" id="editlocation-{{ employee.id }}" class="inputBox" name="location" value="{{ employee.location }}" placeholder="Enter Location" oninput="ErrorClear('editlocationError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/labelLocationIcon.svg' %}" alt="user"> -->
+                                                    <div id="editlocationError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+                                                <div class="form-group position-relative">
+                                                    <label for="password" class="labelTxt">PASSWORD</label>
+                                                    <input type="password" id="password_{{employee.id}}" class="inputBox" name="password" placeholder="Enter Password" oninput="ErrorClear('editpasswordError-{{ employee.id }}')">
+                                                    <!-- <img class="authInputIcon" src="{% static '/images/labelLock.svg' %}" alt="user"> -->
+                                                    <i class="fa-regular fa-eye-slash eyeIcon" id="togglePassword_{{ employee.id }}" onclick="togglePasswordVisibility('{{ employee.id }}')"></i>
+                                                        <div id="editpasswordError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                    <!-- Error message container -->
+                                                </div>
+                                                <div class="form-group position-relative">
+                                                    <input type="hidden" id="phone_code_{{ employee.id }}" name="phone_code">
+                                                    <input type="hidden" id="iso_code_{{ employee.id }}" name="iso_code">
+
+
+                                                    <label for="phone_number_{{ employee.id }}" class="labelTxt">Phone Number</label>
+                                                    <div class="phone-container">
+                                                        <input type="tel"
+                                                            id="phone_number_{{ employee.id }}"
+                                                            class="inputBox phone-number-input"
+                                                            name="phone_number"
+                                                            placeholder="Enter phone number"
+                                                            oninput="ErrorClear('editphone_numberError-{{ employee.id }}')"
+                                                            value="{{ employee.phone_number }}"
+                                                            required />
+                                                    </div>
+                                                    <div id="editphone_numberError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                </div>
+                                                <input type="hidden" id="myphonecode_{{ employee.id }}" value = {{employee.country_code}}>
+
+
+
+
+                                                <!-- Image Upload -->
+                                                <div class="form-group">
+                                                    <label for="fileInput">Upload Imagesss</label>
+                                                    <div class="uploadImgContainer" id="edituploadImgContainer-{{ employee.id }}">
+                                                        <input type="file" id="editfileInput-{{ employee.id }}" name="img"  style="display: none;" value="{% if employee.img %} {{ employee.img.url }} {% endif %}" onchange="ErrorClear('editimageError-{{ employee.id }}')">
+                                                          {% if not employee.img %}
+                                                        <p class="dragDropTxt" id="editdragDropTxt-{{ employee.id }}">
+                                                                    <img class="me-2 mb-1" src="{% static '/images/dragDropUploadIcon.svg' %}" alt="">
+                                                                    Drag and Drop or Browse to Upload
+                                                                </p>
+                                                                {% endif %}
+                                                        <div class="position-relative previewedImgBox" style="height: 100%; width: fit-content; margin: auto;">
+
+                                                            <input type="hidden" id="imageRemoved-{{ employee.id }}" name="image_removed" value="false">
+                                                            <input type="hidden" name = "employee_id" value="{{employee.id}}">
+                                                    {% if employee.img %}
+
+                                                                <img id="editimagePreview-{{ employee.id }}" src="{% if employee.img %}{{ employee.img.url }}{% endif %}" alt="Image Preview" class="imagePreview" style="display: block;" >
+                                                                <span id="editdeleteIcon-{{ employee.id }}" class="editDeleteIcon" style="display: block;" data-url="{% url 'employee_deleted_image' employee.id %}">x</span>
+                                                                 {% else %}
+                                                    <img id="editimagePreview-{{ employee.id }}" style="display: none;" alt="Image Preview">
+                                                    <span id="editdeleteIcon-{{ employee.id }}" class="deleteIcon" style="display: none;">x</span>
+                                                {% endif %}
+
+
+
+                                                        </div>
+                                                    </div>
+                                                    <div id="editimageError-{{ employee.id }}" class="error-message" style="color: red;"></div>
+                                                    <div id="editerrorMessage" style="color: red; display: none;">Invalid image file. Please upload a valid image.</div>
+                                                </div>
+
+                                                <!-- Submit Button -->
+                                                <button class="submitBtn" id="submitBtn-{{ employee.id }}" type="submit">Submit</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        {% endfor %}
+
+                        {% else %}
+                        <tr>
+                            <td colspan="5" class="text-center py-4">No employees found.</td>
+                        </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+    </div>
+
+    {% if page_obj.object_list %}
+    <div class="tablePagination">
+        <nav aria-label="Page navigation example">
+            <ul class="pagination justify-content-center">
+                <li class="page-item  {% if not page_obj.has_previous %}disabled{% endif %}">
+                    <a class="page-link " href="{% if page_obj.has_previous %}?page={{ page_obj.previous_page_number }}{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% else %}#{% endif %}{% if request.GET.sort_order %}&sort_order={{ request.GET.sort_order }}{% endif %}">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                </li>
+                {% for num in page_obj.paginator.page_range %}
+                    <li class="page-item {% if page_obj.number == num %}active{% endif %}">
+                        <a class="page-link " href="?page={{ num }}{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort_order %}&sort_order={{ request.GET.sort_order }}{% endif %}">{{ num }}</a>
+                    </li>
+                {% endfor %}
+                <li class="page-item {% if not page_obj.has_next %}disabled{% endif %}">
+                    <a class="page-link " href="{% if page_obj.has_next %}?page={{ page_obj.next_page_number }}{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% else %}# {% endif %}{% if request.GET.sort_order %}&sort_order={{ request.GET.sort_order }}{% endif %}">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    {% endif %}
+</section>
+
+
+
+<!-- Modal -->
+<div class="modal fade addEmplModal" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header position-relative d-block">
+                <h1 class="fontSize20 fw500 text-center" id="exampleModal">Add New Employee</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="form-group position-relative">
+                    <label for="firstName" class="labelTxt">FIRST NAME</label>
+                    <input type="text" id="firstName" class="inputBox" placeholder="Enter First Name" oninput="ErrorClear('firstNameError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelUserIcon.svg' %}" alt="user"> -->
+                    <div id="firstNameError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <label for="lastName" class="labelTxt">LAST NAME</label>
+                    <input type="text" id="lastName" class="inputBox" placeholder="Enter Last Name" oninput="ErrorClear('lastNameError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelUserIcon.svg' %}" alt="user"> -->
+                    <div id="lastNameError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <label for="email" class="labelTxt">EMAIL</label>
+                    <input type="text" id="email" class="inputBox" placeholder="Enter Email Address" oninput="ErrorClear('emailError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/usernameLabel.svg' %}" alt="user"> -->
+                    <div id="emailError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <label for="password" class="labelTxt">PASSWORD</label>
+                    <input type="password" id="passwords" class="inputBox" placeholder="Enter Password" oninput="ErrorClear('passwordError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelLock.svg' %}" alt="user"> -->
+                    <i class="fa-regular fa-eye-slash eyeIcon" id="togglePasswords"
+                        onclick="togglePasswordVisibility1()"></i>
+                    <div id="passwordError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <label for="position" class="labelTxt">POSITION</label>
+                    <input type="text" id="position" class="inputBox" placeholder="Enter Position" oninput="ErrorClear('positionError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelPositionIcon.svg' %}" alt="user"> -->
+                    <div id="positionError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <label for="location" class="labelTxt">LOCATION</label>
+                    <input type="text" id="location" class="inputBox" placeholder="Enter Location" oninput="ErrorClear('locationError')">
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelLocationIcon.svg' %}" alt="user"> -->
+                    <div id="locationError" class="error-message" style="color: red;"></div>
+                    <!-- Error message container -->
+                </div>
+                <div class="form-group position-relative">
+                    <input type="hidden" id="phone_code" name="phone_code">
+                    <input type="hidden" id="iso_code" name="iso_code">
+                    <label for="phone" class="labelTxt">Phone Number</label>
+                    <div class="phone-container">
+
+                        <input type="tel" id="phone_numbers"
+                        class="inputBox phone-number-input"
+                         name="phone_number"
+                         placeholder="Enter phone number"
+                         maxlength="15" oninput="ErrorClear('phoneError')"
+                         required >
+                    </div>
+                    <!-- <img class="authInputIcon" src="{% static '/images/labelPhone.svg' %}" alt=""> -->
+                    <div id="phoneError" class="error-message" style="color: red;"></div>
+                </div>
+
+
+
+                <div class="form-group">
+                    <label for="fileInput">Upload Image</label>
+                    <div class="uploadImgContainer" id="uploadImgContainer">
+                        <p class="dragDropTxt" id="dragDropTxt">
+                            <img class="me-2 mb-1" src="{% static '/images/dragDropUploadIcon.svg' %}" alt="">
+                            Drag and Drop or Browse to Upload
+                        </p>
+                        <input type="file" id="fileInput"  style="display: none;" onchange="ErrorClear('imageError')">
+                        <div class="position-relative" style="height: 100%; width: fit-content; margin: auto;">
+                            <img id="imagePreview" style="display: none;" alt="Image Preview">
+                            <span id="deleteIcon" class="deleteIcon" style="display: none;">&times;</span>
+                        </div>
+                    </div>
+                    <div id="imageError" class="error-message" style="color: red;"></div>
+                    <div id="errorMessage" style="color: red; display: none;">Invalid image file. Please upload a valid image.</div>
+                </div>
+                <div class="button-container">
+                    <button class="submitBtn d-flex justify-content-center align-items-center" onclick="submithandler()" id="submitBtn">CREATE
+                        <div id="loader" class="spinner-border ms-2" style="display: none; width: 20px; height: 20px;">
+                            <div class="circle">
+                              <div></div>
+                            </div>
+                          </div>
+                    </button>
+
+                  </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- Success Message Popup -->
+<div id="successMessage" class="createSuccPopup" style="display: none;">
+    <i class="fa-regular fa-thumbs-up fa-xl"></i>
+    <h2 class="fontSize20 fw500 headingTxt mt-2">Employee Created <br> Successfully!</h2>
+    <button id = "closeokmodal" class="okBtn mt-3">OK</button>
+</div>
+
+<script>
+    document.getElementById('closeokmodal').addEventListener('click',function(){
+        window.location.href = '/employee/'
+
+    });
+</script>
+
+<script>
+    function toggleText() {
+        const toggleBtn = document.getElementById("toggle-btn");
+        const toggleText = document.getElementById("toggle-text");
+
+        if (toggleBtn.checked) {
+            toggleText.textContent = "Active";
+        } else {
+            toggleText.textContent = "Inactive";
+        }
+    }
+
+</script>
+
+<script>
+    function togglePasswordVisibility(id) {
+        const passwordInput = document.getElementById(`password_${id}`);
+        const eyeIcon = document.getElementById(`togglePassword_${id}`);
+        if (passwordInput.type === 'password') {
+            passwordInput.type = 'text';
+            eyeIcon.classList.add('fa-eye');
+            eyeIcon.classList.remove('fa-eye-slash');
+        } else {
+            passwordInput.type = 'password';
+            eyeIcon.classList.add('fa-eye-slash');
+            eyeIcon.classList.remove('fa-eye');
+        }
+    }
+</script>
+<script>
+    function togglePasswordVisibility1() {
+        const passwordInput = document.getElementById('passwords');
+        const eyeIcon = document.getElementById('togglePasswords');
+        if (passwordInput.type === 'password') {
+            passwordInput.type = 'text';
+            eyeIcon.classList.add('fa-eye');
+            eyeIcon.classList.remove('fa-eye-slash');
+        } else {
+            passwordInput.type = 'password';
+            eyeIcon.classList.add('fa-eye-slash');
+            eyeIcon.classList.remove('fa-eye');
+        }
+    }
+</script>
+
+<script>
+   document.addEventListener("DOMContentLoaded", function () {
+    const uploadImgContainer = document.getElementById("uploadImgContainer");
+    const fileInput = document.getElementById("fileInput");
+    const dragDropTxt = document.getElementById("dragDropTxt");
+    const imagePreview = document.getElementById("imagePreview");
+    const deleteIcon = document.getElementById("deleteIcon");
+    const errorMessage = document.getElementById("errorMessage");
+
+    // Allowed image types
+    const allowedImageTypes = ['image/jpeg', 'image/png', 'image/gif'];
+
+    // Open file input when the container is clicked
+    uploadImgContainer.addEventListener("click", function (event) {
+        event.stopPropagation(); // Prevent multiple triggers
+        fileInput.click();
+    });
+
+    // Drag Over Event - Highlight the drop zone
+    uploadImgContainer.addEventListener("dragover", function (event) {
+        event.preventDefault();
+        uploadImgContainer.style.border = "";
+    });
+
+    // Drag Leave Event - Reset border
+    uploadImgContainer.addEventListener("dragleave", function () {
+        uploadImgContainer.style.border = "";
+    });
+
+    // Drop Event - Handle File Drop
+    uploadImgContainer.addEventListener("drop", function (event) {
+        event.preventDefault();
+        uploadImgContainer.style.border = "";
+
+        const file = event.dataTransfer.files[0]; // Get dropped file
+        if (file && allowedImageTypes.includes(file.type)) {
+            fileInput.files = event.dataTransfer.files; // Assign dropped file to input
+            displayImage(file);
+        } else {
+            showError("Invalid file type. Please upload a valid image.");
+        }
+    });
+
+    // Handle file selection via file input
+    fileInput.addEventListener("change", function () {
+        const file = fileInput.files[0];
+        if (file) {
+            if (allowedImageTypes.includes(file.type)) {
+                displayImage(file);
+            } else {
+                showError("Invalid file type. Please upload a valid image.");
+            }
+        }
+    });
+
+    // Function to display the selected image
+    function displayImage(file) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+            imagePreview.src = e.target.result;
+            imagePreview.style.display = "block";
+            dragDropTxt.style.display = "none";
+            deleteIcon.style.display = "flex";
+            errorMessage.style.display = "none";
+        };
+        reader.readAsDataURL(file);
+    }
+
+    // Function to show error messages
+    function showError(message) {
+        errorMessage.textContent = message;
+        errorMessage.style.display = "block";
+        fileInput.value = ""; // Clear input
+        imagePreview.style.display = "none";
+        deleteIcon.style.display = "none";
+        dragDropTxt.style.display = "block";
+    }
+
+    // Delete Image Event - Reset everything
+    deleteIcon.addEventListener("click", function (event) {
+        event.stopPropagation();
+        imagePreview.style.display = "none";
+        deleteIcon.style.display = "none";
+        dragDropTxt.style.display = "block";
+        fileInput.value = ""; // Reset file input
+    });
+});
+
+</script>
+
+<script>
+
+    function submithandler(){
+    event.preventDefault();
+
+    let formData = new FormData();
+
+    // Add form data
+    formData.append('first_name', document.getElementById('firstName').value);
+    formData.append('last_name', document.getElementById('lastName').value);
+    formData.append('email', document.getElementById('email').value);
+    formData.append('password', document.getElementById('passwords').value);
+    formData.append('postion', document.getElementById('position').value);
+    formData.append('location', document.getElementById('location').value);
+    formData.append('phone_number', document.getElementById('phone_numbers').value);
+    formData.append('country_code', document.getElementById('phone_code').value);
+
+
+    // Add file if uploaded
+    let fileInput = document.getElementById('fileInput');
+    if (fileInput.files.length > 0) {
+        formData.append('img', fileInput.files[0]);
+    }
+
+    // Clear previous error messages
+    clearErrors();
+
+    // Get CSRF token for the request
+    const csrfToken = getCookie('csrftoken');
+    loader.style.display = 'block';
+
+
+    document.getElementById('submitBtn').disabled = true;
+    fetch('/create_employee/', {
+        method: 'POST',
+        headers: {
+            'X-CSRFToken': csrfToken
+        },
+        body: formData
+    })
+        .then(response => response.json())
+        .then(data => {
+            loader.style.display = 'none';
+            if (data.message) {
+                showSuccessMessage(); // Show the success message
+                // Optionally, redirect after a delay
+                setTimeout(() => {
+                    window.location.href = '/employee/'; // Redirect to the dashboard or other target URL
+                }, 3000); // Redirect after 3 seconds
+            } else {
+                document.getElementById('submitBtn').disabled = false;
+                displayErrors(data);  // Show validation errors
+            }
+        })
+        .catch(error => {
+            loader.style.display = 'none';
+            alert('There was an error processing the request.');
+        });
+};
+
+// Function to display errors below each field
+function displayErrors(errors) {
+    if (errors.first_name) {
+        document.getElementById('firstNameError').innerText = errors.first_name[0];
+    }
+    if (errors.last_name) {
+        document.getElementById('lastNameError').innerText = errors.last_name[0];
+    }
+    if (errors.email) {
+        document.getElementById('emailError').innerText = errors.email[0];
+    }
+    if (errors.password) {
+        document.getElementById('passwordError').innerText = errors.password[0];
+    }
+    if (errors.postion) {
+        document.getElementById('positionError').innerText = errors.postion[0];
+    }
+    if (errors.location) {
+        document.getElementById('locationError').innerText = errors.location[0];
+    }
+    if (errors.img) {
+        document.getElementById('imageError').innerText = errors.img[0]; // Display image error if any
+    }
+    if (errors.phone_number) {
+        document.getElementById('phoneError').innerText = errors.phone_number[0]; // Display image error if any
+    }
+}
+
+// Function to clear all previous error messages
+function clearErrors() {
+    document.getElementById('firstNameError').innerText = '';
+    document.getElementById('lastNameError').innerText = '';
+    document.getElementById('emailError').innerText = '';
+    document.getElementById('passwordError').innerText = '';
+    document.getElementById('positionError').innerText = '';
+    document.getElementById('locationError').innerText = '';
+    document.getElementById('imageError').innerText = '';
+    document.getElementById('phoneError').innerText = '';
+}
+
+// Function to get the CSRF token
+function getCookie(name) {
+    let cookieValue = null;
+    if (document.cookie && document.cookie !== '') {
+        const cookies = document.cookie.split(';');
+        for (let i = 0; i < cookies.length; i++) {
+            const cookie = cookies[i].trim();
+            if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+    return cookieValue;
+}
+
+// Function to show success message
+function showSuccessMessage() {
+    const successMessage = document.getElementById('successMessage');
+    successMessage.style.display = 'block';
+
+    // Fade out after 3 seconds
+    setTimeout(() => {
+        successMessage.style.display = 'none';
+    }, 3000); // Hide after 3000 milliseconds (3 seconds)
+}
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    // Get all the modals (edit modals) on the page
+    const modals = document.querySelectorAll('.editModal');
+
+    // Loop over each modal
+    modals.forEach(modal => {
+        const employeeId = modal.id.split('-')[1]; // Extract employee ID from modal id
+
+        const uploadImgContainer = document.getElementById("edituploadImgContainer-" + employeeId);
+        const fileInput = document.getElementById("editfileInput-" + employeeId);
+
+        let dragDropTxt = document.getElementById("editdragDropTxt-" + employeeId);
+        const imagePreview = document.getElementById("editimagePreview-" + employeeId);
+        const editdeleteIcon = document.getElementById("editdeleteIcon-" + employeeId);
+        const errorMessage = document.getElementById("editerrorMessage");
+        const allowedImageTypes = ['image/jpeg', 'image/png', 'image/gif'];
+
+        // Create drag and drop text element if it doesn't exist
+        if (!dragDropTxt) {
+            dragDropTxt = document.createElement('p');
+            dragDropTxt.id = "editdragDropTxt-" + employeeId;
+            dragDropTxt.className = "dragDropTxt";
+            dragDropTxt.innerHTML = `
+                <img class="me-2 mb-1" src="/static/images/dragDropUploadIcon.svg" alt="">
+                Drag and Drop or Browse to Upload
+            `;
+            dragDropTxt.style.display = 'none'; // Initially hidden if there's an image
+            uploadImgContainer.appendChild(dragDropTxt);
+        }
+
+        // Open file input when the container is clicked
+        uploadImgContainer.addEventListener("click", function () {
+            fileInput.click();
+        });
+
+        // Show preview of the selected image
+        fileInput.addEventListener("change", function () {
+    const file = fileInput.files[0];
+    if (file) {
+        if (allowedImageTypes.includes(file.type)) {
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                imagePreview.src = e.target.result; // Set the source of the preview image
+                imagePreview.style.display = "block"; // Show the image preview
+                dragDropTxt.style.display = "none"; // Hide the drag-and-drop text
+                editdeleteIcon.style.display = "flex"; // Ensure the delete icon is visible again
+                errorMessage.style.display = "none"; // Hide any error message
+            };
+            reader.readAsDataURL(file);
+        } else {
+            // Handle invalid file types
+            errorMessage.style.display = "block"; // Display the error message
+            fileInput.value = ""; // Clear the file input
+            imagePreview.style.display = "none"; // Hide the image preview
+            editdeleteIcon.style.display = "none"; // Hide the delete icon
+            dragDropTxt.style.display = "block"; // Show the drag-and-drop text again
+        }
+    }
+});
+fileInput.addEventListener("change", function () {
+    const file = fileInput.files[0];
+    if (file) {
+        if (allowedImageTypes.includes(file.type)) {
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                imagePreview.src = e.target.result; // Set the source of the preview image
+                imagePreview.style.display = "block"; // Show the image preview
+                dragDropTxt.style.display = "none"; // Hide the drag-and-drop text
+                editdeleteIcon.style.display = "flex"; // Ensure the delete icon is visible again
+                errorMessage.style.display = "none"; // Hide any error message
+            };
+            reader.readAsDataURL(file);
+        } else {
+            // Handle invalid file types
+            errorMessage.style.display = "block"; // Display the error message
+            fileInput.value = ""; // Clear the file input
+            imagePreview.style.display = "none"; // Hide the image preview
+            editdeleteIcon.style.display = "none"; // Hide the delete icon
+            dragDropTxt.style.display = "block"; // Show the drag-and-drop text again
+        }
+    }
+});
+
+        // Delete the image preview when the delete icon is clicked
+        editdeleteIcon.addEventListener("click", function (event) {
+            event.stopPropagation(); // Prevent triggering the upload container click
+            imagePreview.style.display = "none"; // Hide the image preview
+            editdeleteIcon.style.display = "none"; // Hide the delete icon
+            if (dragDropTxt) {
+                dragDropTxt.style.display = "block"; // Show the drag-and-drop text again
+            }
+            fileInput.value = ""; // Clear the file input
+            imagePreview.src = "";
+            imagePreview.value=""
+            document.getElementById(`imageRemoved-${employeeId}`).value = "true"; // Mark the image as removed
+
+
+        });
+    });
+});
+
+</script>
+
+
+</script>
+
+<script>
+    function toggleEmployeeStatus(employeeId) {
+        const checkbox = document.getElementById(`toggle-btn-${employeeId}`);
+        const isActive = checkbox.checked;
+
+        $.ajax({
+            url: `/toggle_employee_status/${employeeId}/`,
+            type: 'POST',
+            headers: {
+                'X-CSRFToken': '{{ csrf_token }}',  // Include CSRF token for security
+            },
+            data: {
+                is_active: isActive
+            },
+            success: function(response) {
+                const toggleText = document.getElementById(`toggle-text-${employeeId}`);
+                toggleText.textContent = isActive ? 'Active' : 'Deactive';
+            },
+            error: function(xhr) {
+                alert('An error occurred while updating the status.');
+                checkbox.checked = !isActive;  // Revert the checkbox if there was an error
+            }
+        });
+    }
+    </script>
+    <script>
+         document.addEventListener('DOMContentLoaded', function() {
+            const searchForm = document.getElementById('search-form');
+            const searchInput = document.getElementById('search-input');
+            let debounceTimeout;
+            if (searchInput) {
+                searchInput.addEventListener('keyup', function() {
+                    clearTimeout(debounceTimeout);
+                    debounceTimeout = setTimeout(() => {
+                        searchForm.submit();
+                    }, 1000);
+                })
+            }
+        })
+    </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css">
+
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const elems = document.querySelectorAll(".phone-number-input");
+
+    elems.forEach((e) => {
+        const employeeId = e.id.split('_')[2];
+
+        let isoCode = document.getElementById(`myphonecode_${employeeId}`).value;
+        const phoneInputCompany = document.querySelector(`#phone_number_${employeeId}`);
+        const phoneCodeInput = document.querySelector(`#phone_code_${employeeId}`);
+        const isoCodeInput = document.querySelector(`#iso_code_${employeeId}`);
+
+        let countryData = window.intlTelInputGlobals.getCountryData();
+        let matchingCountry = countryData.find(function (country) {
+            // Ensure that "1" or "+1" is always mapped to US
+            if (isoCode === "1" || isoCode === "+1") {
+                return country.iso2 === "us";
+            }
+            return country.dialCode === isoCode.replace("+", "");
+        });
+
+        // Set the country to 'US' explicitly if it's +1
+        let isoCodeCompany = matchingCountry ? matchingCountry.iso2 : 'GB'; // Default to 'GB' if no match
+
+        // Initialize intlTelInput
+        if (phoneInputCompany && phoneCodeInput && isoCodeInput) {
+            let phoneInstanceCompany = window.intlTelInput(phoneInputCompany, {
+                autoPlaceholder: "off",
+                separateDialCode: true,
+                initialCountry: isoCodeCompany,
+                utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+                formatOnDisplay: false
+            });
+
+            // Ensure correct flag and dial code
+            phoneInputCompany.addEventListener("countrychange", function () {
+                const selectedCountryData = phoneInstanceCompany.getSelectedCountryData();
+                if (selectedCountryData) {
+                    phoneCodeInput.value = selectedCountryData.dialCode;
+                    isoCodeInput.value = selectedCountryData.iso2.toUpperCase();
+                }
+            });
+
+            // Set initial values
+            const selectedCountryData = phoneInstanceCompany.getSelectedCountryData();
+            if (selectedCountryData) {
+                phoneCodeInput.value = selectedCountryData.dialCode;
+                isoCodeInput.value = selectedCountryData.iso2.toUpperCase();
+            }
+        }
+    });
+});
+
+    </script>
+
+<script>
+  async function editEmpSubmitHandler(event, employeeId) {
+    event.preventDefault();
+
+    const form = document.getElementById(`editEmployeeForm-${employeeId}`);
+
+    const phoneInput = document.querySelector(`#phone_number_${employeeId}`);
+    const phoneCodeInput = document.querySelector(`#phone_code_${employeeId}`);
+    const isoCodeInput = document.querySelector(`#iso_code_${employeeId}`);
+    const phoneInstance = window.intlTelInputGlobals.getInstance(phoneInput);
+    const fileInput = document.getElementById("editfileInput-" + employeeId);
+
+    const formData = new FormData(form);
+
+
+
+    if (phoneInstance) {
+        const selectedCountry = phoneInstance.getSelectedCountryData();
+        formData.set('phone_number', phoneInput.value.trim());
+        formData.set('phone_code', selectedCountry.dialCode);
+        formData.set('iso_code', selectedCountry.iso2.toUpperCase());
+    }
+
+    try {
+        const response = await fetch(form.action, {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'X-CSRFToken': '{{ csrf_token }}'
+            }
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+            window.location.href = '/employee/?edit_msg=true';
+        } else {
+            displayErrorsEdit(data.errors, employeeId);
+        }
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}
+
+
+     function displayErrorsEdit(errors, employeeId) {
+         // Clear previous errors
+         document.querySelectorAll(`#editEmployeeForm-${employeeId} .error-message`).forEach(errorElement => {
+             errorElement.textContent = '';
+         });
+
+         // Set new errors
+         for (const [field, messages] of Object.entries(errors)) {
+
+
+             const errorElement = document.getElementById(`edit${field}Error-${employeeId}`);
+
+             if (errorElement) {
+                 errorElement.textContent = messages.join(', ');
+             }
+         }
+     }
+
+     document.addEventListener("DOMContentLoaded", function() {
+         const editMessage = document.getElementById("editMess");
+         if (editMessage) {
+             setTimeout(() => {
+                 editMessage.remove();
+             }, 3000);
+
+         }
+         let currentUrl = new URL(window.location.href);
+
+         // Remove the 'err_mess' query parameter if it exists
+         if (currentUrl.searchParams.has('edit_msg')) {
+             currentUrl.searchParams.delete('edit_msg')
+             window.history.replaceState({}, document.title, currentUrl.toString());
+         }
+
+     });
+     </script>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+    var isoCode = "{{isd_code}}";
+
+    // Get all country data from intlTelInput
+    var countryData = window.intlTelInputGlobals.getCountryData();
+
+    // Find the country that matches the isoCode (dial code)
+    var matchingCountry = countryData.find(function(country) {
+
+        if (isoCode === "+1" && country.iso2 === "us") {
+            return true;
+        }
+        if (country.dialCode === isoCode) {
+            return "+" + country.dialCode;
+        }
+    });
+
+    var isoCodeCompany;
+    if (matchingCountry) {
+        isoCodeCompany = matchingCountry.iso2;
+    } else {
+        isoCodeCompany = 'GB';  // Fallback country
+    }
+
+    // Phone input container
+    var phoneInputCompany = document.querySelector("#phone_numbers");
+
+    if (phoneInputCompany) {
+        var phoneInstanceCompany = window.intlTelInput(phoneInputCompany, {
+            autoPlaceholder: "off",
+            separateDialCode: true,
+            initialCountry: "us",  // Set the initial country
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js", // Optional for validation and formatting
+        });
+
+        // Set the dial code and ISO code in hidden fields
+        $("#phone_code").val(phoneInstanceCompany.getSelectedCountryData().dialCode);
+        $("#iso_code").val(phoneInstanceCompany.getSelectedCountryData().iso2);
+
+        phoneInputCompany.addEventListener("input", function(e) {
+            var inputValue = e.target.value.trim();
+            if (inputValue.startsWith("+")) {
+                phoneInstanceCompany.setNumber("");
+            }
+        });
+
+        phoneInputCompany.addEventListener("countrychange", function () {
+            $("#phone_code").val(phoneInstanceCompany.getSelectedCountryData().dialCode);
+            $("#iso_code").val(phoneInstanceCompany.getSelectedCountryData().iso2);
+        });
+    } else {
+        console.error("Phone input element not found!");
+    }
+});
+
+
+</script>
+
+<script>
+    function ErrorClear(errorId){
+       const errors =  document.getElementById(errorId);
+       errors.textContent = "";
+    }
+</script>
+
+
+<script>
+   $(document).ready(function() {
+    $(".editDeleteIcon").click(function(event) {
+        event.stopPropagation();
+
+        let deleteUrl = $(this).data("url");
+        let employeeId = $(this).attr("id").split('-')[1]; // Extract employee ID
+
+        let imagePreview = $("#editimagePreview-" + employeeId);
+        let deleteIcon = $("#editdeleteIcon-" + employeeId);
+        let dragDropTxt = $("#editdragDropTxt-" + employeeId);
+        let imageRemovedInput = $("#imageRemoved-" + employeeId);
+
+        $.ajax({
+            url: deleteUrl,
+            type: "POST",
+            headers: {
+                "X-CSRFToken": "{{ csrf_token }}"
+            },
+            success: function(response) {
+                // Hide the image preview and delete icon
+                imagePreview.hide();
+                deleteIcon.hide();
+
+                // Show the drag and drop upload option
+                dragDropTxt.html(`
+                    <img class="me-2 mb-1" src="{% static '/images/dragDropUploadIcon.svg' %}" alt="">
+                    Drag and Drop or Browse to Upload
+                `).show();
+
+                // Mark image as removed
+                imageRemovedInput.val("true");
+            },
+            error: function(xhr, status, error) {
+                console.error("Error deleting image:", error);
+            }
+        });
+    });
+});
+
+</script>
+
+
+
+
+{% endblock %}

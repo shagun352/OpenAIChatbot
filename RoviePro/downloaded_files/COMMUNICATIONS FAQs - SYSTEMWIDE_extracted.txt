@@ -1,0 +1,40 @@
+
+=== Sheet: Sheet1 ===
+Department: Communications. Question: Where do I put the mail? . Answer: Scan into mail drive.
+Department: Communications. Question: What is the office address?. Answer: Which office location?..... then check office cheat sheet.
+Department: Communications. Question: Where exactly is the office located?. Answer: This one is a bit more specific so for example the MLK office is located on Martin Luther King blvd between Armenia Ave and Habana Ave. Right across the street from Burger King. .
+Department: Communications. Question: What is the fax number?. Answer: Which office location?..... then check office cheat sheet.
+Department: Communications. Question: Are you open on Saturdays or Sundays?. Answer: No our offices are only open Monday through Fridays .
+Department: Communications. Question: What are the office hours?. Answer: Which office location?..... then check office cheat sheet.
+Department: Communications. Question: Can I get an appointment same day?. Answer: Appointments should be made online through modernfootankle.com or by calling 1-844-663-3769. If a same day appointment is requested. Due to staff policy and appointment volume, same day appointments depend whether the doctor can accommodate the request..
+Department: Communications. Question: What is a peer to peer?. Answer: Peer to Peer is a scheduled phone call between the provider and the ins company. The reason for this is because the ins is denying a service for the pt. The provider has to talk to the ins to get an auth approved so that the pt can get the service they need. Example: MRI, L3000, CT, Surgery ect. .
+Department: Communications. Question: what is benifits inquiry channel. Answer: Any benefit related question, ie. L3000 benefit, DME benefit.
+Department: Communications. Question: what is just for fun channel. Answer: Non practice related - if someone's birthday or anything non work related.
+Department: Communications. Question: what is practice coordinator channel. Answer: Only Practice Coordinators channel.
+Department: Communications. Question: what is surgery scheduling- Tampa channel. Answer: Surgery questions and scheduling for Tampa.
+Department: Communications. Question: What is surgery scheduling-jupiter channel. Answer: Surgery questoins and scheduling for Jupiter.
+Department: Communications. Question: What is surgery scheduling- orlando channel. Answer: Surgery questions and scheduling for Orlando.
+Department: Communications. Question: What is medical records coordinator channel. Answer: Medical records requests from another office or patient requests their records.
+Department: Communications. Question: What is clinical coordinator channel. Answer: Any questions to the doctor from a patient.
+Department: Communications. Question: What is tampa region - staff channel. Answer: Channel strictly for Tampa staff.
+Department: Communications. Question: What is orlando region- staff channel. Answer: Channel for strictly Orlando staff.
+Department: Communications. Question: What is appoinment maker channel. Answer: This is the channel with all call center and PCs.
+Department: Communications. Question: What is biling questions channel. Answer: Any questions regarding a patient's bill.
+Department: Communications. Question: What is company updates channel. Answer: Company wide updates for all staff including doctors.
+Department: Communications. Question: What is medical assistants channel. Answer: This channel was create of a way to communicate with the MA's. Any updates that the MA's need to know, policy's that may have changed, ect.
+Department: Communications. Question: Do the Drs have their own channel. Answer: Yes, each Dr has there own channel.
+Department: Communications. Question: Do you accept my insurance?. Answer: What insurance do you have? Check the master insurance sheet, if it's not on the master insurance sheet, transfer to call center.
+Department: Communications. Question: Do I need a referral?. Answer: What insurance do you have? Check the master insurance sheet.
+Department: Communications. Question: What is the office address?. Answer: Which office location? Check website.
+Department: Communications. Question: Where is the office located? . Answer: Transfer to call center.
+Department: Communications. Question: What is my copay?. Answer: Transfer to call center.
+Department: Communications. Question: Are you open on Saturday & Sunday? . Answer: No, we're not open on the weekends.
+Department: Communications. Question: Are you accepting new patients? . Answer: Yes, all offices are accepting new patients.
+Department: Communications. Question: Do your doctors provide care for children?. Answer: Most of them do, transfer to call center.
+Department: Communications. Question: Where are my orthotics?. Answer: Transfer to call center.
+Department: Communications. Question: Where are my shoes?. Answer: Transfer to call center.
+Department: Communications. Question: Do all of the doctors provide surgical services?. Answer: Transfer to call center.
+Department: Communications. Question: What is the cost of my appointment?. Answer: If you have a copay, you'll be responsible for the copay, any further questions, transfer to call center.
+Department: Communications. Question: Is my referral in my chart?. Answer: Transfer to call center.
+Department: Communications. Question: Do you accept Workers' Compensation claims?. Answer: Yes, transfer to call center.
+Department: Communications. Question: Do you accept patients injured in car accidents?. Answer: As long as PIP isn't exhausted, transfer to call center.

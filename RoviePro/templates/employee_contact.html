@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+Employee
+{% endblock%}
+{% block name %}
+
+{% endblock %}
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+<body>
+
+
+    <!-- End Header -->
+
+    <section class="employeeContent">
+        <div class="priTermsContainer">
+            {% if error %}
+                <p id='errorMessage' class="text-danger text-center">{{error}}</p>
+            {% endif %}
+            {% if success %}
+            <div id="success-message" class="alert alert-success">
+                    <p>{{ success }}</p>
+            </div>
+            <script type="text/javascript">
+                setTimeout(function() {
+                    var successMessage = document.getElementById("success-message");
+                    if (successMessage) {
+                        successMessage.style.display = "none";
+                    }
+                }, 1900);
+            </script>
+        {% endif %}
+            <div class="container-fluid">
+                <a href="/new_employee_chat" class="backBtn mb-4 d-block">
+                    <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back"> Back
+                </a>
+                <div class="row">
+                    <!-- <div class="col-lg-6 col-xl-7">
+                        <div class="contactLeft">
+                            <img src="{% static '/images/contactUsPhnimg.png' %}" alt="user" >
+                            <h4 class="fontSize42 fw800 colorDarkBlack mt-3">Get in Touch with Us</h4>
+                            <p class="fontSize16 fw500 colorGrey">We’re here to make sure you have the best experience
+                                <br> possible. Whether you have a question, need support, or <br> want to share
+                                feedback, please don’t hesitate to reach out. <br> We look forward to hearing from you!"
+                            </p>
+                        </div>
+                    </div> -->
+                    <!-- <div class="col-lg-6 col-xl-5">
+                    <form action="{% url 'employee_contact' %}" method="POST">
+                        {% csrf_token %}
+                        <div class="contactRytForm">
+                            <h3 class="fontSize24 fw700 colorDarkBlack text-center mb-4">Send Us Message</h3>
+                            <div class="form-group position-relative">
+                                <label class="labelTxt" for="confirmPassword">NAME</label>
+                                <input  oninput="clearErrMess('errName')" class="inputBox"  type="text"  name="name" placeholder="Enter Full Name" value="{{name}}">
+                                <img src="{% static '/images/labelUserIcon.svg' %}" alt="logo" class="authInputIcon">
+
+                                {% if errors.name %}
+                                    <p id="errName" style="color: red;">{{ errors.name }}</p>
+                                {% endif %}
+
+                            </div>
+                            <div class="form-group position-relative">
+                                <label class="labelTxt" for="confirmPassword">EMAIL</label>
+                                <input oninput="clearErrMess('errEmail')"  class="inputBox"  type="text"  name="email" placeholder="Enter Email address" value="{{email}}">
+                                <img src="{% static '/images/usernameLabel.svg' %}" alt="logo" class="authInputIcon">
+
+                                {% if errors.email %}
+                                <p id="errEmail"  style="color: red;">{{ errors.email }}</p>
+                            {% endif %}
+                            </div>
+                            <div class="form-group position-relative">
+                                <label class="labelTxt" for="confirmPassword">MESSAGE</label>
+                                <textarea  oninput="clearErrMess('errMessage')" class="inputBox"  rows="4"  name="message" placeholder="Type Here" >{{message}}</textarea>
+
+                                {% if errors.message %}
+                                <p id="errMessage"  style="color: red;">{{ errors.message }}</p>
+                            {% endif %}
+                            </div>
+                            <button class="submitBtn mt-2">SUBMIT</button>
+                        </div>
+                    </form>
+                    </div> -->
+                  <div class="col-12">
+                    <div class="contactUsParent ps-5 mt-3">
+                        <h5 class="fontSize34 fw700 colorDarkBlack mb-4">Your Feedback is important</h5>
+                        <p class="fontSize16 fw500 colorGrey">If you have any issues, concerns or improvement ideas please email <a href="#" class="colorBlue fw600">chatbot@mfahealth.com</a></p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- bootstrap script -->
+
+    <script>
+        function clearErrMess(elmId){
+            document.getElementById(elmId).innerHTML = ''
+
+        }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if the element with ID 'errorMessage' exists
+            var errorMessage = document.getElementById('errorMessage');
+
+            // If the element exists, set a timeout to remove it after 3000ms (3 seconds)
+            if (errorMessage) {
+                setTimeout(function() {
+                    errorMessage.remove();
+                }, 3000);
+            }
+        });
+    </script>
+</body>
+
+{% endblock %}

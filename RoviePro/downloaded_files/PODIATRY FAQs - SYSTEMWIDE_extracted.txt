@@ -1,0 +1,18 @@
+
+=== Sheet: Sheet1 ===
+Department: Podiatry. Question: Do you offer telehealth appointments?. Answer: No we do not offer this service at any of our locations .
+Department: Podiatry. Question: Do you offer home visit services for patients?. Answer: No we do not offer this service at any of our locations .
+Department: Podiatry. Question: How long has a doctor been in practice?. Answer: ADD A SPREADSHEET TO KEEP TRACK OF GRADUATION YEARS.
+Department: Podiatry. Question: Do any of the doctors speak Spanish?. Answer: Yes, reference "DOCTOR DATA" sheet, medical assistants and app can help translate. we usually have one staff member in each office who can speak Spanish.
+Department: Podiatry. Question: I just had an ingrown procedure done when do I need to follow up with the doctor?. Answer: You will need to follow up 2 weeks after the date of service from the procedure..
+Department: Podiatry. Question: What are custom orthotics?. Answer: Custom molded orthotics are specially-made devices designed to support and comfort your feet. Prescription orthotics are crafted for you and no one else. They match the contours of your feet precisely and are designed for the way you move..
+Department: Podiatry. Question: Can patients use custom Foward Motion on top of their existing inserts that are provided with their shoes? . Answer: NO, pt has to remove insert that are in his / her shoes and replace with the custom ortho. Please make sure to follow break in instructions. .
+Department: Podiatry. Question: Can I use half length pre fabs in sneakers or boots?. Answer: No, they are only designed for dress style shoes.
+Department: Podiatry. Question: How long will be the recovery process? . Answer: Depends on the procedure and what doctor says.
+Department: Podiatry. Question: At home care request and process, is determined by? . Answer: Our doctors can write a script and patient needs to call their insurance to find out where they can go.
+Department: Podiatry. Question: What is Amerx?. Answer: A Wound Kit that gets delived to the Pts home and usually goes through INS.
+Department: Podiatry. Question: What's the difference between slim line and regular footsteps?. Answer: Slim Line Foot steps are able to fit in dress shoes, the Regular Foot steps fit in day to day closed toe shoes.
+Department: Podiatry. Question: If a patient needs a refill of medication, when do they need to be seen again? . Answer: If a pt is out of medication and requesting for a refil, pt will have to make an appt and be seen by the provider. .
+Department: Podiatry. Question: What is Amerx?. Answer: A Wound Kit that gets delived to the Pts home and usually goes through INS.
+Department: Podiatry. Question: What's the difference between slim line and regular footsteps?. Answer: Slim Line Foot steps are able to fit in dress shoes, the Regular Foot steps fit in day to day closed toe shoes.
+Department: Podiatry. Question: If a patient needs a refill of medication, when do they need to be seen again? . Answer: If a pt is out of medication and requesting for a refil, pt will have to make an appt and be seen by the provider. .

@@ -1,0 +1,67 @@
+{% extends "admin_base.html" %}
+{% load static %}
+{% block title %}
+Threads
+{% endblock%}
+{% block name %}
+Threads
+{% endblock %}
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+<section class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div>
+
+                    <a href="#" class="backBtn">
+                        <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back">
+                    </a>
+                    Back
+                </div>
+                <div class="viewProfContainer">
+                    <img src="{{ employee.img.url }}" class="empViewProImg" alt="profile">
+                    <div class="profileDetails w-100">
+                        <div class="viewProfHead">
+                            <h3 class="colorDarkBlack fontSize24 fw500 mb-0">Mathew Francesco</h3>
+                            <div class="statusToggle ms-auto">
+
+                                <label class="statusLabelTxt">Account Status</label>
+
+                                <input type="checkbox" >
+
+                            </div>
+                        </div>
+
+                        <div class="viewEmpProInfo">
+                        <div class="row">
+                                <div class="col-sm-4 mb-2">
+                                    <h3 class="fontSize16 fw400 colorGrey">Email Address</h3>
+                                    <p class="fontSize16 fw400 colorDarkBlack mb-0">@mathrwfrancescoband</p>
+                                </div>
+                                <div class="col-sm-3 mb-2">
+                                    <h3 class="fontSize16 fw400 colorGrey">Phone Number</h3>
+                                    <p class="fontSize16 fw400 colorDarkBlack mb-0">16140311131</p>
+                                </div>
+                                <div class="col-sm-3 mb-2">
+                                    <h3 class="fontSize16 fw400 colorGrey">Position</h3>
+                                    <p class="fontSize16 fw400 colorDarkBlack mb-0">Doctor</p> <!-- Adjust if your model has a position field -->
+                                </div>
+                                <div class="col-sm-2 mb-2">
+                                    <h3 class="fontSize16 fw400 colorGrey">Location</h3>
+                                    <p class="fontSize16 fw400 colorDarkBlack mb-0">Tampa</p> <!-- Adjust if your model has a location field -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

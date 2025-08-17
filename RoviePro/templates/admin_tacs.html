@@ -1,0 +1,43 @@
+{% extends "admin_base.html" %}
+{% load static %}
+{% block title %}
+Terms And Conditions
+{% endblock%}
+{% block name %}
+General
+{% endblock %}
+{% block active_tab %}
+{% with 'policies' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+<section class="main-content">
+    <div class="privacyTermsTabs mt-2">
+    <nav>
+        <div class="nav nav-tabs" id="nav-tab" role="tablist">
+          <button class="nav-link"  onclick="window.location.href='{% url 'admin_policy' %}'" id="nav-home-tab" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Privacy Policy</button>
+          <button class="nav-link active" onclick="window.location.href='{% url 'admin_tac' %}'"  type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Terms & Condition</button>
+          <button class="nav-link" type="button" role="tab" aria-controls="nav-profile" onclick="window.location.href='{% url 'admin_settings' %}'" aria-selected="false">Settings</button>
+          <button  onclick="window.location.href='{% url 'edit_tac' %}'" class="editBtn ms-auto"> <img src="{% static '/images/privacyEditBtnImg.svg' %}" alt="edit"  class="me-2" >EDIT</button>
+        </div>
+
+      </nav>
+      <div class="tab-content" id="nav-tabContent">
+        <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0">
+            <div class="privacyTermsBox">
+               <h4 class="fw600 fontSize32 colorDarkBlack">Terms & Condition</h4>
+               <p class="fontSize14 fw400 colorGrey mb-3">Last Updated: {{ tac.updated_at|date:"d-M-Y h:i a" }}</p>
+               <div>{{tac.content | safe}}</div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">
+            </div>
+
+      </div>
+    </div>
+</section>
+
+{% endblock %}

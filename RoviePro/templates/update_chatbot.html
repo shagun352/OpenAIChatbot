@@ -1,0 +1,124 @@
+{% extends "admin_base.html" %}
+{% load static %}
+{% block title %}
+Update Chat Bot
+{% endblock %}
+{% block name %}
+Update Chat Bot
+{% endblock %}
+
+{% block content %}
+<section class="main-content updateChatbotPage">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div>
+                    <a href="#" class="backBtn">
+                        <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back">
+                    </a>
+                    Back
+                </div>
+                <div class="viewProfContainer">
+                  <div class="chatbotProBox" id="chatbotProBox" style="background-color: {{ chatbot_color }};">
+                    <img src="{% static '/images/authLogo.png' %}" alt="">
+                </div>
+                    <div class="chatbotProInfoBox w-100">
+                        <div class="form-group w-100 position-relative">
+                            <label for="chatbotName" class="labelTxt">NAME</label>
+                            <input type="text" name="logo_color" id="chatbotName" class="inputBox ps-3">
+                            <img class="editIcon" src="{% static 'images/editIcon.svg' %}" alt="">
+                        </div>
+                        <div class="logoColorBox">
+                            <h5 class="fontSize14 fw400 colorBlack mb-3">Pick a Logo Color</h5>
+                            <div class="color-options">
+                                <button class="color-btn" data-color="#FF0000" style="background-color: #FF0000;"></button>
+                                <button class="color-btn" data-color="#0000FF" style="background-color: #0000FF;"></button>
+                                <button class="color-btn" data-color="#FFA500" style="background-color: #FFA500;"></button>
+                                <button class="color-btn" data-color="#008000" style="background-color: #008000;"></button>
+                                <button class="color-btn" data-color="#FFC0CB" style="background-color: #FFC0CB;"></button>
+                                <button class="color-btn" data-color="#800080" style="background-color: #800080;"></button>
+                                <div class="color-picker-box" id="colorPickerBox">
+                                    <img src="{% static 'images/colorPlusImg.svg' %}" alt="">
+                                    <input type="color" id="colorPicker">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-end">
+                    <button class="updateBtn" id="updateChatbotBtn">
+                       UPDATE
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JavaScript for Color Selection -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const chatbotProBox = document.getElementById('chatbotProBox');
+    const colorButtons = document.querySelectorAll('.color-btn');
+    const colorPicker = document.getElementById('colorPicker');
+    const updateButton = document.getElementById('updateChatbotBtn');
+    const chatbotNameInput = document.getElementById('chatbotName');
+
+    let selectedColor = '';
+
+    // Function to remove 'selected' class from buttons
+    function removeSelectedClass() {
+        colorButtons.forEach(button => button.classList.remove('selected'));
+    }
+
+    // Event listener for preset color buttons
+    colorButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            removeSelectedClass();
+            button.classList.add('selected');
+            selectedColor = button.getAttribute('data-color');
+            chatbotProBox.style.background = selectedColor;
+        });
+    });
+
+    // Event listener for color picker
+    colorPicker.addEventListener('input', function() {
+        selectedColor = this.value;
+        chatbotProBox.style.background = selectedColor;
+        removeSelectedClass(); // Remove selected class from preset buttons
+    });
+
+    // Trigger color picker on box click
+    document.getElementById('colorPickerBox').addEventListener('click', function() {
+        colorPicker.click();
+    });
+
+    // AJAX call to update chatbot details
+    updateButton.addEventListener('click', function() {
+        const name = chatbotNameInput.value.trim();
+
+        console.log("Sending update request with:", { name, color: selectedColor });
+
+        fetch("{% url 'update_chatbot' %}", {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRFToken': '{{ csrf_token }}'
+            },
+            body: JSON.stringify({ name: name, color: selectedColor })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log("Server Response:", data);
+            if (data.status === 'success') {
+                console.log(data.message);
+            } else {
+                console.log(`Error: ${data.message}`);
+            }
+        })
+        .catch(error => console.error('Error:', error));
+    });
+});
+</script>
+
+{% endblock %}

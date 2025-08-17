@@ -1,0 +1,14 @@
+
+=== Sheet: Offices ===
+Number: 25. Region: Houston. Lease: Executed. Status: Open. Construction status: Complete. May: Sugar Land.
+Number: 26. Region: Houston. Lease: Executed. Status: Integration in Process. Construction status: Complete. June: Cypress.
+Number: 27. Region: Orlando. Lease: Executed. Status: Integration in Process. Construction status: Complete. June: Clermont.
+Number: 28. Region: Palm Beach. Lease: Under Review. Status: Renovation Needed. Construction status: Expect Aug. June: Boynton Beach.
+Number: 29. Region: Tampa. Lease: Executed. Status: Under Construction. Construction status: Expect Jul 1. June: Port Richey.
+Number: 30. Region: Sarasota. Lease: Pending Lease. Status: Renovation Needed. Construction status: Expect Aug. June: Venice.
+Number: 31. Region: Houston. Lease: Executed. Status: Under Construction. Construction status: Expect Sep. August: Katy.
+Number: 32. Region: Houston. Lease: Executed. Status: Under Construction. Construction status: Expect Sep. August: Pearland.
+Number: 33. Region: Orlando. Lease: Executed. Status: Under Construction. Construction status: Expect Oct. October: Ocoee.
+Number: 34. Region: Tampa. Lease: Executed. Status: Under Construction. Construction status: Expect Nov. October: University (Vein Lab & Ultrasound).
+Number: 35. Region: Palm Beach. Lease: Executed. Status: Under Construction. Construction status: Expect Nov 1. November: Delray Beach.
+Number: 36. Region: Tampa. Lease: Pending Lease. Status: Under Construction. Construction status: Expect Nov. November: Brooksville.

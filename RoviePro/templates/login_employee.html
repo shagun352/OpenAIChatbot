@@ -1,0 +1,151 @@
+{% extends 'base.html' %}
+{% load socialaccount %}
+
+{% load static %}
+{% block title %}
+Login
+{% endblock%}
+{% block content %}
+    <section class="auth-section">
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="authLeftSection text-center">
+                        <img src="{% static '/images/authLogo.png' %}" alt="logo" class="img-fluid authLogoImg">
+                        <img src="{% static '/images/authKeyboard.png' %}" alt="logo" class="img-fluid keyBoardImg">
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    {% if messages %}
+                        <ul id="messages">
+                            {% for message in messages %}
+                                <li style="color: red; text-align: center;">{{ message }}</li>
+                            {% endfor %}
+                        </ul>
+                        <script>
+                            setTimeout(function() {
+                                // Hide the messages container after 12 seconds
+                                var messages = document.getElementById("messages");
+                                if (messages) {
+                                    messages.style.display = "none";
+                                }
+                            }, 2000);
+                        </script>
+                    {% endif %}
+
+                    <div class="form-container">
+                        <h3 class="fontSize28 fw600 text-center colorDarkBlack">Sign in to your Account</h3>
+                        <p class="fontSize16 fw400 text-center colorLightBlack mb-0">Enter your login details below.</p>
+                        <div class="authForm">
+                            <form action="{% url 'login_employee' %}" method="post">
+                                {% csrf_token %}
+                                <div class="form-group position-relative marginBottom">
+                                    <label class="labelTxt" for="">EMAIL</label>
+                                    <input id="email" class="inputBox" type="email" name="email" placeholder="Enter Email" oninput="clearErr('email_error')">
+
+                                    <div id="email_error" class="validationTxt"></div>
+
+                                    <img src="{% static '/images/usernameLabel.svg' %}" alt="logo"
+                                        class="authInputIcon">
+
+                                        <div class="invalid-feedback fontSize12 fw400">
+                                            <img src="{% static '/images/validationIconImg.svg' %}" alt="validation">
+
+                                        </div>
+
+                                </div>
+                                <div class="form-group position-relative">
+                                    <label class="labelTxt" for="password">PASSWORD</label>
+                                    <input id="password"  class="inputBox  {% if errors.password %} errorInput {% endif %}" oninput="clearErr('password_error')"  type="password" name = "password" placeholder="Enter Password" value="">
+                                    <img src="{% static '/images/labelLock.svg' %}" alt="logo" class="authInputIcon">
+                                    <i class="fa-regular fa-eye-slash eyeIcon" id="togglePassword" onclick="togglePasswordVisibility()"></i>
+                                    <div id="password_error" class="validationTxt"></div>
+                                </div>
+                                <a href="{% url 'forgot_employee' %}" class="d-block text-end fontSize14 fw400 colorRed mt-2">Forgot Password?</a>
+                                <button type="button" id="loginButton" class="authBtns">LOGIN</button>
+                                <p class="fontSize16 fw400 colorDarkBlack text-center">OR</p>
+                                <!-- <a href="{% provider_login_url 'google'  %}" class="btn btn-google">Sign in with Google</a> -->
+                                <a href="{% provider_login_url 'google'  %}" class="signWithGoogle">  <img src="{% static '/images/googleIcon.svg' %}" alt="logo" class="me-2"> LOGIN WITH GOOGLE</a>
+
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ {% endblock %}
+{% block script %}
+<script>
+    document.getElementById('loginButton').addEventListener('click', function () {
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value.trim();
+    const csrfToken = document.querySelector('[name=csrfmiddlewaretoken]').value;
+
+    // Clear previous errors
+    document.getElementById('email_error').innerText = '';
+    document.getElementById('password_error').innerText = '';
+
+    // Send the AJAX request
+    fetch("{% url 'login_employee' %}", {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+            'X-CSRFToken': csrfToken
+        },
+        body: new URLSearchParams({
+            email: email,
+            password: password
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            // Redirect to the specified URL
+            window.location.href = data.redirect_url;
+        } else {
+            // Display errors
+            if (data.errors.email) {
+                document.getElementById('email_error').innerText = data.errors.email;
+            }
+            if (data.errors.password) {
+                document.getElementById('password_error').innerText = data.errors.password;
+            }
+        }
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        alert('An unexpected error occurred. Please try again later.');
+    });
+});
+
+</script>
+
+
+    <script>
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('password');
+            const eyeIcon = document.getElementById('togglePassword');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.add('fa-eye');
+                eyeIcon.classList.remove('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.add('fa-eye-slash');
+                eyeIcon.classList.remove('fa-eye');
+            }
+        }
+        </script>
+
+<script>
+    function clearErr(elmId){
+        document.getElementById(elmId).innerHTML = ""
+    }
+</script>
+
+
+{% endblock %}

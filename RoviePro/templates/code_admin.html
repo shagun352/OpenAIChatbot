@@ -1,0 +1,136 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Verify Otp
+{% endblock%}
+{% block content %}
+
+    <section class="auth-section enterCode">
+        <div class="container">
+            <div class="row ">
+                <div class="col-md-6">
+                    <div class="authLeftSection text-center">
+                        <img src="{% static '/images/authLogo.png' %}" alt="logo" class="img-fluid authLogoImg">
+                        <img src="{% static '/images/authKeyboard.png' %}" alt="logo" class="img-fluid keyBoardImg">
+                    </div>
+                </div>
+                <div class="col-md-6">
+
+                    {% if success %}
+                        <div id="success-message" class="alert alert-success">
+                                <p>{{ success }}</p>
+                        </div>
+                        <script type="text/javascript">
+                            setTimeout(function() {
+                                var successMessage = document.getElementById("success-message");
+                                if (successMessage) {
+                                    successMessage.style.display = "none";
+                                }
+                            }, 166900);
+                        </script>
+                    {% endif %}
+
+                    <div class="form-container text-center">
+                        <img src="{% static '/images/authCode.png' %}" alt="forgot" class="mb-3">
+                        <h3 class="fontSize28 fw600 text-center  colorDarkBlack">Enter Code</h3>
+                        <p class="fontSize16 fw400 text-center colorLightBlack mb-0 descHeading">Enter the code that we just sent on <br> your email address</p>
+                        <div class="authForm">
+                            <form  id="otpForm" action="{% url 'verify_otp' %}" method="post">
+                                {% csrf_token %}
+                                <div class="form-group d-flex otpInputs" id="otp">
+                                    <input class="otp-input" type="text" name="otp1" oninput='digitValidate(this)' onkeyup="tabChange(event, 1)" maxlength=1>
+                                    <input class="otp-input" type="text" name="otp2" oninput='digitValidate(this)' onkeyup="tabChange(event, 2)" maxlength=1>
+                                    <input class="otp-input" type="text" name="otp3" oninput='digitValidate(this)' onkeyup="tabChange(event, 3)" maxlength=1>
+                                    <input class="otp-input" type="text" name="otp4" oninput='digitValidate(this)' onkeyup="tabChange(event, 4)" maxlength=1>
+                                </div>
+                                 {% if errors.otp %}
+                                <div class = "validationTxt justify-content-center"><img src="{% static 'images/validationIconImg.svg' %}"/> {{errors.otp}}</div>
+                                {% endif %}
+                                <input value="{{email}}" type="hidden" name="email" id="email" />
+                            </form>
+                                <form id="resendForm" action="{% url 'resend_code' %}" method="POST">
+                                    {% csrf_token %}
+                                    <button type="button" class="fontSize16 fw400 colorGrey mb-0 resendCodeTxt border-0" onclick="resendCode()">Didn't receive? <span class="colorBlue">Resend code</span></button>
+                                </form>
+
+                                <button type="submit" class="authBtns" onclick="submitForms(event)">
+                                    VERIFY
+                                </button>
+                                <a href="{% url 'admin_login' %}" class="d-block text-center backBtn"> <img
+                                        src="{% static '/images/authBackImg.svg' %}" alt="logo" class="me-2"> Back to Sign in</a>
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
+{% block script %}
+    <script>
+    function digitValidate(input) {
+    // Allow only digits
+    input.value = input.value.replace(/\D/g, '');
+
+    // Move to the next input if the current input is filled
+    if (input.value.length === 1) {
+        const nextInput = input.nextElementSibling;
+        if (nextInput) {
+            nextInput.focus();
+        }
+    }
+}
+
+function tabChange(event, index) {
+    const inputs = document.querySelectorAll('.otp-input');
+
+    // Check if backspace is pressed
+    if (event.key === 'Backspace' && inputs[index - 1].value === '') {
+        const prevInput = inputs[index - 2];
+        if (prevInput) {
+            prevInput.focus();
+        }
+    }
+}
+
+function submitForms(event) {
+        event.preventDefault(); // Prevent default form submission
+
+        // Get the forms
+        const otpForm = document.getElementById('otpForm');
+        const resendForm = document.getElementById('resendForm');
+
+        // Stop event propagation if needed
+        event.stopPropagation();
+
+        // Submit both forms
+        otpForm.submit();  // Submit the OTP form
+
+    }
+
+    function resendCode() {
+        const resendForm = document.getElementById('resendForm');
+        resendForm.submit();  // Submit the resend form
+    }
+
+</script>
+<!--<script>-->
+<!--        // Function to get query parameters-->
+<!--        function getQueryParam(param) {-->
+<!--            const urlParams = new URLSearchParams(window.location.search);-->
+<!--            return urlParams.get(param);-->
+<!--        }-->
+
+<!--        // Get the email query parameter-->
+<!--        const email = getQueryParam('email');-->
+
+<!--        // If the email parameter exists, append its value to the input-->
+<!--        if (email) {-->
+<!--            const emailInput = document.getElementById('email');-->
+<!--            emailInput.value = email; // Set the input value to the email-->
+<!--        }-->
+<!--    </script>-->
+{% endblock %}

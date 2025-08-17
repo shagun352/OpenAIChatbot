@@ -1,0 +1,733 @@
+
+=== Sheet: Roles ===
+Role in rippling: yes. Title (role): Claims Processor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Internal Billing Support. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Internal Processor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Patient Billing Coordinator. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - phone: X. It asset - headset: X. It asset - docking station: X. Voip - direct line: X?.
+Role in rippling: yes. Title (role): Medical Records Coordinator. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Med. Records. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Billing Supervisor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF3. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Billing Manager. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF4. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. Google group 2: Med. Records. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Claims Supervisor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF3. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Claims Auditor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF2. Location (rippling): Remote. T&a policy: Remote. Google group 1: Billing. It asset - laptop: X. It asset - phone: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Scribe Supervisor. Department (rippling): Operations. Sub-department (rippling): Billing. Level (rippling): CF3. Location (rippling): Hybrid. T&a policy: Remote. Google group 1: Billing. It asset - ipad: X.
+Role in rippling: yes. Title (role): Medical Assistant. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS1. Location (rippling): Office. T&a policy: Geolocation. Google group 1: Office.
+Role in rippling: yes. Title (role): Practice Coordinator. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS2. Location (rippling): Office. T&a policy: Geolocation. Google group 1: Office.
+Role in rippling: yes. Title (role): Medical Float. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS3. Location (rippling): Region. T&a policy: Geolocation. Google group 1: (region) Float. It asset - ipad: X.
+Role in rippling: yes. Title (role): Regional Supervisor. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS4. Location (rippling): Region. T&a policy: Geolocation. Google group 1: (region) Regional. Google group 2: Operations.
+Role in rippling: yes. Title (role): Regional Manager. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS5. Location (rippling): Region. T&a policy: ?. Google group 1: (region) Regional. Google group 2: Operations. Spaces: Applicable Doctors, Benefits Inquiry, Surgery Scheduling, Billing, Region Staff, Auth/Benefits, Clinical Coordinator, Benefits To Do, . It asset - laptop: X.
+Role in rippling: yes. Title (role): VP - Clinical Operations. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CS6. Location (rippling): State. T&a policy: Remote. It asset - laptop: X.
+Role in rippling: yes. Title (role): VP - Vascular Services. Department (rippling): Administration. Sub-department (rippling): Vascular Surgery. Level (rippling): A6. It asset - laptop: X. It asset - phone: APP. Voip - direct line: X.
+Role in rippling: yes. Title (role): Call Center Representative. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF2. Location (rippling): State. T&a policy: Remote. Google group 1: Call Center. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Clinical Coordinator. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF2. Location (rippling): State. T&a policy: Remote. Google group 1: Clinical Coord.. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Patient Intake Coordinator. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF2. Location (rippling): State. T&a policy: Remote. Google group 1: Online Patient Coord.. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Communications Coordinator. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF2. Location (rippling): State. T&a policy: Remote. Google group 1: ?. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Call Center Supervisor. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF3. Location (rippling): State. T&a policy: Remote. Google group 1: Call Center. Google group 2: Clinical Coord.. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Patient Intake Supervisor. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF3. Location (rippling): State. T&a policy: Remote. Google group 1: Online Patient Coord.. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Call Center Manager. Department (rippling): Operations. Sub-department (rippling): Communications. Level (rippling): CF4. Location (rippling): State. T&a policy: Remote. Google group 1: Call Center. Google group 2: Clinical Coord.. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Compliance Officer. Department (rippling): Administration. Sub-department (rippling): Compliance. Level (rippling): A2. Location (rippling): State. T&a policy: Remote. Google group 1: Compliance. Google group 2: HR. Google group 3: Payroll. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Compliance. Department (rippling): Administration. Sub-department (rippling): Compliance. Level (rippling): A5. Location (rippling): State. T&a policy: Remote. Google group 1: Compliance. Google group 2: HR. Google group 3: Payroll. It asset - laptop: X?. It asset - imac: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Integrations Coordinator. Department (rippling): Administration. Sub-department (rippling): Corporate Development. Level (rippling): A2. Location (rippling): State. T&a policy: Remote. Google group 1: Manager. Google group 2: Operations. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Mergers & Acquisitions Manager. Department (rippling): Administration. Sub-department (rippling): Corporate Development. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: Manager?. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Integrations Manager. Department (rippling): Administration. Sub-department (rippling): Corporate Development. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: Manager. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Corporate Development. Department (rippling): Administration. Sub-department (rippling): Corporate Development. Level (rippling): A5. Location (rippling): State. T&a policy: Remote. Google group 1: Manager?. It asset - imac: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Credentialing Coordinator. Department (rippling): Administration. Sub-department (rippling): Credentialing. Level (rippling): A2. Location (rippling): State. T&a policy: Remote. Google group 1: Credentialing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X. Voip - direct line: X.
+Role in rippling: yes. Title (role): Credentialing Supervisor. Department (rippling): Administration. Sub-department (rippling): Credentialing. Level (rippling): A3. Location (rippling): State. T&a policy: Remote. Google group 1: Credentialing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X. Voip - direct line: X.
+Role in rippling: yes. Title (role): Credentialing Manager. Department (rippling): Administration. Sub-department (rippling): Credentialing. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: Credentialing. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X. Voip - direct line: X.
+Role in rippling: yes. Title (role): Human Resources Assistant. Department (rippling): Administration. Sub-department (rippling): Human Resources. Family (rippling): Recruitment. Level (rippling): A1. Location (rippling): State. T&a policy: Remote. Google group 1: HR. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Recruitment Manager. Department (rippling): Administration. Sub-department (rippling): Human Resources. Family (rippling): Recruitment. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: Recruitment. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Recruitment Coordinator. Department (rippling): Administration. Sub-department (rippling): Human Resources. Family (rippling): Recruitment. Level (rippling): A2. Team (rippling): 18.0. Google group 1: Recruitment. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Human Resources Manager. Department (rippling): Administration. Sub-department (rippling): Human Resources. Family (rippling): Recruitment. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: HR. Google group 2: Payroll?. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Technical Support Specialist. Department (rippling): Administration. Sub-department (rippling): Information Technology. Level (rippling): A2. Location (rippling): State. T&a policy: Remote. Google group 1: IT/HelpDesk. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Information Technology Manager. Department (rippling): Administration. Sub-department (rippling): Information Technology. Level (rippling): A4. Location (rippling): State. T&a policy: Remote. Google group 1: Manager. Google group 2: IT/HelpDesk. It asset - laptop: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Information Techology. Department (rippling): Administration. Sub-department (rippling): Information Technology. Level (rippling): A5. Location (rippling): State. T&a policy: Remote. Google group 1: Manager. Google group 2: IT/HelpDesk. It asset - laptop: X?. It asset - imac: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Maintenance Technician. Department (rippling): Operations. Sub-department (rippling): Maintenance. Level (rippling): CF2. Location (rippling): Region. T&a policy: Geolocation.
+Role in rippling: yes. Title (role): Director - Site Operations. Department (rippling): Operations. Sub-department (rippling): Maintenance. Level (rippling): CF5. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Research & Education. Department (rippling): Administration. Sub-department (rippling): Podiatry. Family (rippling): Education. Level (rippling): A5. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Physician Recruitment. Department (rippling): Administration. Sub-department (rippling): Podiatry. Family (rippling): Recruitment. Level (rippling): A5. It asset - laptop: X?. It asset - imac: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Fellowship Director. Department (rippling): Administration. Sub-department (rippling): Podiatry. Family (rippling): Education. Level (rippling): A5. Location (rippling): Office. Google group 1: Doctor?. It asset - imac: X?. It asset - ipad: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Residency Director. Department (rippling): Administration. Sub-department (rippling): Podiatry. Family (rippling): Education. Level (rippling): A5. Location (rippling): Office. Google group 1: Doctor?. It asset - imac: X?. It asset - ipad: X?. It asset - phone: APP.
+Role in rippling: yes. Title (role): Director - Podiatry. Department (rippling): Administration. Sub-department (rippling): Podiatry. Family (rippling): Education/Recruitment. Level (rippling): A5. Location (rippling): Remote. Google group 1: Doctor?. It asset - imac: X?. It asset - ipad: X?. It asset - phone: APP. Voip - direct line: X?.
+Role in rippling: yes. Title (role): Podiatrist. Department (rippling): Operations. Sub-department (rippling): Podiatry. Level (rippling): P1-5. Location (rippling): Office. Google group 1: Doctor. It asset - ipad: X. It asset - phone: APP?.
+Role in rippling: yes. Title (role): Podiatrist - In-Training. Department (rippling): Operations. Sub-department (rippling): Podiatry. Level (rippling): P0.
+Role in rippling: yes. Title (role): Supply Chain Manager. Department (rippling): Operations. Sub-department (rippling): Procurement. Level (rippling): CF4. Google group 1: Manager. Google group 2: Purchasing. It asset - laptop: X. It asset - phone: X/APP. Voip - direct line: X?.
+Role in rippling: yes. Title (role): Quality Improvement Coordinator. Department (rippling): Operations. Sub-department (rippling): Quality Improvement. Level (rippling): CF2. Location (rippling): Remote. It asset - laptop: X.
+Role in rippling: yes. Title (role): Benefits Operator. Department (rippling): Operations. Sub-department (rippling): Surgery & Benefits. Level (rippling): CF1. Location (rippling): Remote. Google group 1: Benefits. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Authorizations Coordinator. Department (rippling): Operations. Sub-department (rippling): Surgery & Benefits. Level (rippling): CF2. Location (rippling): Remote. Google group 1: Benefits. It asset - laptop: X. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Benefits Coordinator. Department (rippling): Operations. Sub-department (rippling): Surgery & Benefits. Level (rippling): CF2. Location (rippling): Remote. Google group 1: Benefits. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Surgical Coordinator. Department (rippling): Operations. Sub-department (rippling): Surgery & Benefits. Level (rippling): CF2. Location (rippling): Remote. Google group 1: (region) Surgery. It asset - phone: X. It asset - headset: X. It asset - docking station: X.
+Role in rippling: yes. Title (role): Surgery & Benefits Manager. Department (rippling): Operations. Sub-department (rippling): Surgery & Benefits. Level (rippling): CF4. Location (rippling): Remote. Google group 1: (region) Surgery. It asset - phone: X. It asset - headset: X. It asset - docking station: X. Voip - direct line: X.
+Role in rippling: yes. Title (role): Vascular Surgeon. Department (rippling): Operations. Sub-department (rippling): Vascular Surgery. Level (rippling): VS0-5. Location (rippling): Office.
+Role in rippling: yes. Title (role): Director - Vascular Surgery. Department (rippling): Administration. Sub-department (rippling): Vascular Surgery. Family (rippling): Education/Recruitment. Level (rippling): A5.
+Role in rippling: yes. Title (role): Reputation Manager. Department (rippling): Administration. Sub-department (rippling): Marketing. Level (rippling): A4. Location (rippling): Remote.
+Role in rippling: yes. Title (role): VP - Marketing. Department (rippling): Administration. Sub-department (rippling): Marketing. Level (rippling): A6. Location (rippling): Remote. Google group 1: Manager. Google group 2: Marketing. It asset - imac: X. It asset - printer: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): VP - Clinical Facilitators. Department (rippling): Operations. Sub-department (rippling): Clinical. Level (rippling): CF6. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Chief of Staff. Department (rippling): Executive. Level (rippling): E1. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Executive Assistant. Department (rippling): Executive. Level (rippling): E1. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): COO. Department (rippling): Executive. Level (rippling): E1. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): CRO. Department (rippling): Executive. Level (rippling): E2. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): CFO. Department (rippling): Executive. Level (rippling): E2. Location (rippling): Remote. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): CEO. Department (rippling): Executive. Level (rippling): E3. Location (rippling): Remote. Google group 1: ALL. It asset - imac: X. It asset - phone: APP.
+Role in rippling: yes. Title (role): Consultant - Part-Time. Department (rippling): Administration. Sub-department (rippling): Information Technology.
+Role in rippling: yes. Title (role): General Counsel. Department (rippling): Administration. Sub-department (rippling): Legal. Level (rippling): A7.
+
+=== Sheet: Groups ===
+Group name: Accounting. Email: accounting@mfahealth.com. Tlg members: CFO.
+Group name: Administrators (TLG) . Email: administrators@mfahealth.com.
+Group name: Adobe Creative Cloud. Email: adobe@mfahealth.com. Purpose: Adobe Software.
+Group name: All Employees. Email: employees@mfahealth.com. Purpose: Company-wide communications. Future plan: Retain. Tlg members: All Roles.
+Group name: Amerx Orders. Email: amerxorders@mfahealth.com. Purpose: Amerx ordering.
+Group name: Authorizations FL Voicemail. Email: authflvm@mfahealth.com. Purpose: Unused at this time.
+Group name: Authorizations TX Voicemail. Email: authtxvm@mfahealth.com. Purpose: Unused at this time.
+Group name: Benefits Coordinator. Email: benefits@mfahealth.com
+. Purpose: Benefits group email.
+Group name: Billing. Email: billing@mfahealth.com. Purpose: Billing group email.
+Group name: Billing FL Voicemail. Email: billingflvm@mfahealth.com. Purpose: VM for Billing FL.
+Group name: Billing TX Voicemail. Email: billingtxvm@mfahealth.com. Purpose: VM for Billing TX.
+Group name: Butterfly - Houston. Email: houston.butterfly@mfahealth.com. Purpose: Butterfly.
+Group name: Butterfly - Orlando. Email: orlando.butterfly@mfahealth.com. Purpose: Butterfly.
+Group name: Butterfly - Sarasota. Email: sarasota.butterfly@mfahealth.com. Purpose: Butterfly.
+Group name: Butterfly - South FL. Email: southfl.butterfly@mfahealth.com. Purpose: Butterfly.
+Group name: Butterfly - Tampa. Email: tampa.butterfly@mfahealth.com. Purpose: Butterfly.
+Group name: Call Center (TLG). Email: call-center@mfahealth.com. Purpose: TLG for Call Center personnel.
+Group name: Call Center and Floats. Email: call-center-floats@mfahealth.com. Purpose: Group for Floats as well as Call Center.
+Group name: Call Center EN FL Voicemail. Email: callcenterenfl@mfahealth.com. Purpose: VM.
+Group name: Call Center EN TX Voicemail. Email: callcenterentx@mfahealth.com. Purpose: VM.
+Group name: Call Center SP FL Voicemail. Email: callcenterspfl@mfahealth.com
+. Purpose: VM.
+Group name: Call Center SP TX Voicemail
+. Email: callcentersptx@mfahealth.com
+. Purpose: VM.
+Group name: chatgpt. Email: chatgpt@mfahealth.com. Purpose: Chatgpt emails.
+Group name: Clinical Coordinator. Email: clinical.coordinator@mfahealth.com. Purpose: TLG for Clinical Coordinator.
+Group name: Clinical Coordinator VM. Email: clinical.coordinatorvm@mfahealth.com
+. Purpose: VM.
+Group name: Compliance. Email: compliance@mfahealth.com.
+Group name: Contact Us. Email: contact@mfahealth.com
+. Purpose: Contact Us.
+Group name: Content Submissions. Email: contentsubmissions@mfahealth.com
+.
+Group name: Credentialing. Email: credentialing@mfahealth.com
+. Purpose: Credentialing TLG.
+Group name: Credentialing FL. Email: credentialing.fl@mfahealth.com
+. Purpose: Credentialing FL.
+Group name: Credentialing TX. Email: credentialing.tx@mfahealth.com
+. Purpose: Credentialing TX.
+Group name: Doctors (TLG). Email: doctors@mfahealth.com. Purpose: Doctors TLG.
+Group name: Drchrono Status Updates. Email: drchrono@mfahealth.com
+. Purpose: Company wide.
+Group name: Education. Email: education@mfahealth.com
+. Purpose: ?.
+Group name: Employee Benefits. Email: employeebenefits@mfahealth.com
+.
+Group name: Floats - Orlando (TLG). Email: orlando-floats@mfahealth.com. Purpose: Orlando Floats.
+Group name: Floats - Tampa (TLG). Email: tampa-floats@mfahealth.com
+. Purpose: Tampa Floats.
+Group name: Forward Motion Admin. Email: fmadmin@mfahealth.com
+. Purpose: FM.
+Group name: Forward Motion Group. Email: mfafm@mfahealth.com
+. Purpose: FM Supergroup.
+Group name: Giving Back. Email: givingback@mfahealth.com
+. Purpose: ?.
+Group name: Human Resources. Email: hr@mfahealth.com
+. Purpose: HR TLG.
+Group name: Insurance Correspondence. Email: insurance@mfahealth.com
+.
+Group name: Insurance Overpayments. Email: overpayments@mfahealth.com
+. Purpose: Billing?.
+Group name: Intake Coordinator Voicemail. Email: intakevm@mfahealth.com
+. Purpose: Intake VM.
+Group name: IT Helpdesk. Email: it@mfahealth.com
+. Purpose: IT TLG.
+Group name: mailer reply. Email: no.reply@mfahealth.com
+.
+Group name: Management. Email: management@mfahealth.com
+. Purpose: Weekly Management Email.
+Group name: Marketing. Email: marketing@mfahealth.com
+. Purpose: Marketing TLG.
+Group name: Medical Records. Email: records@mfahealth.com
+.
+Group name: Medical Records Voicemail. Email: medicalrecsvm@mfahealth.com.
+Group name: MFA Domain. Email: domains@mfahealth.com
+. Purpose: Domain.
+Group name: Modern Foot & Ankle - All Offices. Email: mfateam@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Bellaire. Email: bellaire@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Brandon. Email: brandon@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Casselberry. Email: casselberry@mfahealth.com.
+Group name: Modern Foot & Ankle - Celebration. Email: celebration@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Hunter's Creek. Email: hunterscreek@mfahealth.com.
+Group name: Modern Foot & Ankle - Jupiter. Email: jupiter@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Katy. Email: katy@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lake Mary. Email: lakemary@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lake Nona. Email: lakenona@mfahealth.com.
+Group name: Modern Foot & Ankle - Lake Worth. Email: lakeworth@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Largo. Email: largo@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lutz. Email: lutz@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Oviedo. Email: oviedo@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Pleasant Hill. Email: pleasanthill@mfahealth.com.
+Group name: Modern Foot & Ankle - Post Oak. Email: postoak@mfahealth.com.
+Group name: Modern Foot & Ankle - Sarasota. Email: sarasota@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring. Email: spring@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring Branch. Email: springbranch@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring Hill. Email: springhill@mfahealth.com.
+Group name: Modern Foot & Ankle - St. Pete. Email: stpete@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Tampa (Habana)
+. Email: tampahabana@mfahealth.com.
+Group name: Modern Foot & Ankle - Tampa (MLK). Email: tampa@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Universal. Email: orlando.universal@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Wesley Chapel. Email: wesleychapel@mfahealth.com.
+Group name: Modern Foot & Ankle - Westchase. Email: westchase@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Willowbrook. Email: willowbrook@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Winter Garden. Email: wintergarden@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Winter Park. Email: winterpark@mfahealth.com
+.
+Group name: Online Patient Coordinator. Email: online.coordinator@mfahealth.com. Purpose: Patient Coordinators.
+Group name: Operations. Email: operations@mfahealth.com
+. Purpose: Ops TLG?.
+Group name: Partners. Email: partners@mfahealth.com
+. Future plan: Delete?.
+Group name: Payroll. Email: payroll@mfahealth.com
+. Purpose: Payroll TLG?.
+Group name: Print-Orders. Email: print-orders@mfahealth.com.
+Group name: Prior Authorization - Orlando. Email: orlandopa@mfahealth.com
+. Purpose: Prior Auth emails for Clinical Coords..
+Group name: Prior Authorization - Tampa. Email: tampapa@mfahealth.com
+. Purpose: Prior Auth emails for Clinical Coords..
+Group name: Prior Authorization - Texas. Email: texaspa@mfahealth.com
+. Purpose: Prior Auth emails for Clinical Coords..
+Group name: Purchasing. Email: purchasing@mfahealth.com
+. Purpose: Purchasing TLG?.
+Group name: PW - Brandon. Email: brandon.pw@mfahealth.com.
+Group name: PW - Casselberry. Email: casselberry.pw@mfahealth.com.
+Group name: PW - Celebration. Email: celebrationpw@mfahealth.com.
+Group name: PW - Habana. Email: habanapw@mfahealth.com.
+Group name: PW - Jupiter. Email: jupiterpw@mfahealth.com.
+Group name: PW - Kissimmee. Email: kissimmeepw@mfahealth.com.
+Group name: PW - Lake Mary. Email: lakemarypw@mfahealth.com.
+Group name: PW - Lake Nona. Email: lakenonapw@mfahealth.com.
+Group name: PW - Lake Worth. Email: lakeworthpw@mfahealth.com.
+Group name: PW - Largo. Email: largopw@mfahealth.com.
+Group name: PW - Lutz. Email: lutzpw@mfahealth.com.
+Group name: PW - Marketing
+. Email: marketingpw@mfahealth.com.
+Group name: PW - Oviedo. Email: oviedopw@mfahealth.com
+.
+Group name: PW - Post Oak. Email: postoakpw@mfahealth.com.
+Group name: PW - Sarasota. Email: sarasotapw@mfahealth.com.
+Group name: PW - Spring. Email: springpw@mfahealth.com.
+Group name: PW - Spring Hill. Email: springhillpw@mfahealth.com.
+Group name: PW - St Pete. Email: stpetepw@mfahealth.com
+.
+Group name: PW - Universal. Email: universalpw@mfahealth.com
+.
+Group name: PW - Wesley Chapel
+. Email: wesleychapelpw@mfahealth.com.
+Group name: PW - Westchase
+. Email: westchasepw@mfahealth.com
+.
+Group name: PW - Winter Garden
+. Email: wintergardenpw@mfahealth.com
+.
+Group name: PW - Winter Park
+. Email: winterparkpw@mfahealth.com
+.
+Group name: Queue voicemails
+. Email: queue-voicemails@mfahealth.com.
+Group name: Queue Voicemails Texas
+. Email: queue-voicemails-tx@mfahealth.com.
+Group name: Receipts - Florida
+. Email: receipts.fl@mfahealth.com
+. Purpose: Receipts.
+Group name: Receipts - MSO
+. Email: receipts.mso@mfahealth.com. Purpose: Receipts.
+Group name: Receipts - Texas
+. Email: receipts.tx@mfahealth.com. Purpose: Receipts.
+Group name: Recruitment
+. Email: recruitment@mfahealth.com
+.
+Group name: Regionals - Orlando (TLG)
+. Email: orlando-regionals@mfahealth.com
+. Purpose: Orlando Regionals TLG.
+Group name: Regionals - Tampa (TLG)
+. Email: tampa-regionals@mfahealth.com
+. Purpose: Tampa Regionals TLG.
+Group name: Reimbursements
+. Email: reimbursements@mfahealth.com
+. Purpose: Reimbursements.
+Group name: Ring Admin Florida
+. Email: ring@mfahealth.com
+. Purpose: Ring FL TLG.
+Group name: Ring Admin Texas
+. Email: ringtx@mfahealth.com. Purpose: Ring TX TLG.
+Group name: Scansnap
+. Email: scansnap@mfahealth.com. Purpose: Scansnap. Future plan: Do not delete.
+Group name: SEMRUSH
+. Email: semrush@mfahealth.com
+. Purpose: ?.
+Group name: Shipping & Tracking
+. Email: shipping@mfahealth.com. Purpose: Shipping.
+Group name: Spanish Voicemails
+. Email: spanish-voicemails@mfahealth.com. Purpose: Spanish VM.
+Group name: Square
+. Email: square@mfahealth.com
+. Purpose: ?. Future plan: Delete?.
+Group name: Staff
+. Email: staff@mfahealth.com
+.
+Group name: Staff Recruitment (Non-Physician)
+. Email: jobs@mfahealth.com.
+Group name: Supply Chain
+. Email: supplychain@mfahealth.com.
+Group name: Surgery - Houston
+. Email: surgery.houston@mfahealth.com
+. Purpose: Surgery Houston TLG.
+Group name: Surgery - Orlando
+. Email: surgery.orlando@mfahealth.com
+. Purpose: Surgery Orlando TLG.
+Group name: Surgery - Palm Beach
+. Email: surgery.palmbeach@mfahealth.com
+. Purpose: Surgery PB TLG.
+Group name: Surgery - Sarasota
+. Email: surgery.sarasota@mfahealth.com. Purpose: Surgery Sarasota TLG.
+Group name: Surgery - Tampa
+. Email: surgery@mfahealth.com
+. Purpose: Surgery Tampa TLG.
+Group name: Surgery FL Voicemail
+. Email: surgeryflvm@mfahealth.com
+. Purpose: VM.
+Group name: Surgery TX Voicemail
+. Email: surgerytxvm@mfahealth.com
+. Purpose: VM.
+Group name: TOG
+. Email: tog@mfahealth.com
+.
+Group name: Tricare Authorizations. Email: tricare.authorizations@mfahealth.com
+.
+Group name: trizetto
+. Email: trizetto@mfahealth.com.
+Group name: Urgent Message
+. Email: urgentmessage@mfahealth.com
+. Purpose: ?.
+
+
+
+
+
+
+
+
+
+
+
+
+Group name: * New groups - make all positions a "role" group and change all locations to a "location" group.
+
+Group name: Modern Foot & Ankle - Winter Garden. Future plan: Change to "Location - Winter Garden".
+Group name: Modern Foot & Ankle - .... Future plan: Change to "Location - ...".
+
+Group name: Role - Medical Assistant.
+Group name: Role - Practice Coordinator.
+Group name: Role - Medical Float.
+Group name: Role - Regional Supervisor.
+Group name: Role - Regional Manager.
+Group name: Etc. for all roles in RBAC sheet.
+
+=== Sheet: Aliases ===
+Group name: Accounting. Group email: accounting@mfahealth.com. Alias: accounting.tx@mfahealth.com
+accounting.fl@mfahealth.com
+accounting.mso@mfahealth.com.
+Group name: Administrators (TLG) . Group email: administrators@mfahealth.com.
+Group name: Adobe Creative Cloud. Group email: adobe@mfahealth.com.
+Group name: All Employees. Group email: employees@mfahealth.com.
+Group name: Amerx Orders. Group email: amerxorders@mfahealth.com. Alias: amerx-orders@mfahealth.com
+amerx.orders@mfahealth.com.
+Group name: Authorizations FL Voicemail. Group email: authflvm@mfahealth.com.
+Group name: Authorizations TX Voicemail. Group email: authtxvm@mfahealth.com.
+Group name: Benefits Coordinator. Group email: benefits@mfahealth.com
+. Alias: benefits-coordinator@mfahealth.com
+.
+Group name: Billing. Group email: billing@mfahealth.com.
+Group name: Billing FL Voicemail. Group email: billingflvm@mfahealth.com.
+Group name: Billing TX Voicemail. Group email: billingtxvm@mfahealth.com.
+Group name: Butterfly - Houston. Group email: houston.butterfly@mfahealth.com.
+Group name: Butterfly - Orlando. Group email: orlando.butterfly@mfahealth.com.
+Group name: Butterfly - Sarasota. Group email: sarasota.butterfly@mfahealth.com.
+Group name: Butterfly - South FL. Group email: southfl.butterfly@mfahealth.com.
+Group name: Butterfly - Tampa. Group email: tampa.butterfly@mfahealth.com.
+Group name: Call Center (TLG). Group email: call-center@mfahealth.com.
+Group name: Call Center and Floats. Group email: call-center-floats@mfahealth.com.
+Group name: Call Center EN FL Voicemail. Group email: callcenterenfl@mfahealth.com.
+Group name: Call Center EN TX Voicemail. Group email: callcenterentx@mfahealth.com.
+Group name: Call Center SP FL Voicemail. Group email: callcenterspfl@mfahealth.com
+.
+Group name: Call Center SP TX Voicemail
+. Group email: callcentersptx@mfahealth.com
+.
+Group name: chatgpt. Group email: chatgpt@mfahealth.com.
+Group name: Clinical Coordinator. Group email: clinical.coordinator@mfahealth.com. Alias: clinical.coordinators@mfahealth.com.
+Group name: Clinical Coordinator VM. Group email: clinical.coordinatorvm@mfahealth.com
+.
+Group name: Compliance. Group email: compliance@mfahealth.com.
+Group name: Contact Us. Group email: contact@mfahealth.com
+. Alias: info@mfahealth.com
+correspondence@mfahealth.com.
+Group name: Content Submissions. Group email: contentsubmissions@mfahealth.com
+. Alias: content-submissions@mfahealth.com
+content.submissions@mfahealth.com.
+Group name: Credentialing. Group email: credentialing@mfahealth.com
+. Alias: harmony.taylor@mfahealth.com
+michaele@mfahealth.com.
+Group name: Credentialing FL. Group email: credentialing.fl@mfahealth.com
+.
+Group name: Credentialing TX. Group email: credentialing.tx@mfahealth.com
+.
+Group name: Doctors (TLG). Group email: doctors@mfahealth.com.
+Group name: Drchrono Status Updates. Group email: drchrono@mfahealth.com
+.
+Group name: Education. Group email: education@mfahealth.com
+.
+Group name: Employee Benefits. Group email: employeebenefits@mfahealth.com
+. Alias: employee-benefits@mfahealth.com
+employee.benefits@mfahealth.com.
+Group name: Floats - Orlando (TLG). Group email: orlando-floats@mfahealth.com.
+Group name: Floats - Tampa (TLG). Group email: tampa-floats@mfahealth.com
+.
+Group name: Forward Motion Admin. Group email: fmadmin@mfahealth.com
+.
+Group name: Forward Motion Group. Group email: mfafm@mfahealth.com
+. Alias: (location)fm@mfahealth.com.
+Group name: Giving Back. Group email: givingback@mfahealth.com
+. Alias: giving-back@mfahealth.com
+giving.back@mfahealth.com.
+Group name: Human Resources. Group email: hr@mfahealth.com
+.
+Group name: Insurance Correspondence. Group email: insurance@mfahealth.com
+.
+Group name: Insurance Overpayments. Group email: overpayments@mfahealth.com
+.
+Group name: Intake Coordinator Voicemail. Group email: intakevm@mfahealth.com
+.
+Group name: IT Helpdesk. Group email: it@mfahealth.com
+.
+Group name: mailer reply. Group email: no.reply@mfahealth.com
+.
+Group name: Management. Group email: management@mfahealth.com
+.
+Group name: Marketing. Group email: marketing@mfahealth.com
+.
+Group name: Medical Records. Group email: records@mfahealth.com
+.
+Group name: Medical Records Voicemail. Group email: medicalrecsvm@mfahealth.com.
+Group name: MFA Domain. Group email: domains@mfahealth.com
+. Alias: domain@mfahealth.com.
+Group name: Modern Foot & Ankle - All Offices. Group email: mfateam@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Bellaire. Group email: bellaire@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Brandon. Group email: brandon@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Casselberry. Group email: casselberry@mfahealth.com.
+Group name: Modern Foot & Ankle - Celebration. Group email: celebration@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Hunter's Creek. Group email: hunterscreek@mfahealth.com.
+Group name: Modern Foot & Ankle - Jupiter. Group email: jupiter@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Katy. Group email: katy@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lake Mary. Group email: lakemary@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lake Nona. Group email: lakenona@mfahealth.com.
+Group name: Modern Foot & Ankle - Lake Worth. Group email: lakeworth@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Largo. Group email: largo@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Lutz. Group email: lutz@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Oviedo. Group email: oviedo@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Pleasant Hill. Group email: pleasanthill@mfahealth.com.
+Group name: Modern Foot & Ankle - Post Oak. Group email: postoak@mfahealth.com.
+Group name: Modern Foot & Ankle - Sarasota. Group email: sarasota@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring. Group email: spring@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring Branch. Group email: springbranch@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Spring Hill. Group email: springhill@mfahealth.com.
+Group name: Modern Foot & Ankle - St. Pete. Group email: stpete@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Tampa (Habana)
+. Group email: tampahabana@mfahealth.com.
+Group name: Modern Foot & Ankle - Tampa (MLK). Group email: tampa@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Universal. Group email: orlando.universal@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Wesley Chapel. Group email: wesleychapel@mfahealth.com.
+Group name: Modern Foot & Ankle - Westchase. Group email: westchase@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Willowbrook. Group email: willowbrook@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Winter Garden. Group email: wintergarden@mfahealth.com
+.
+Group name: Modern Foot & Ankle - Winter Park. Group email: winterpark@mfahealth.com
+.
+Group name: Online Patient Coordinator. Group email: online.coordinator@mfahealth.com.
+Group name: Operations. Group email: operations@mfahealth.com
+.
+Group name: Partners. Group email: partners@mfahealth.com
+.
+Group name: Payroll. Group email: payroll@mfahealth.com
+.
+Group name: Print-Orders. Group email: print-orders@mfahealth.com. Alias: printorders@mfahealth.com
+print.orders@mfahealth.com.
+Group name: Prior Authorization - Orlando. Group email: orlandopa@mfahealth.com
+.
+Group name: Prior Authorization - Tampa. Group email: tampapa@mfahealth.com
+.
+Group name: Prior Authorization - Texas. Group email: texaspa@mfahealth.com
+.
+Group name: Purchasing. Group email: purchasing@mfahealth.com
+. Alias: Many Aliases.
+Group name: PW - Brandon. Group email: brandon.pw@mfahealth.com.
+Group name: PW - Casselberry. Group email: casselberry.pw@mfahealth.com.
+Group name: PW - Celebration. Group email: celebrationpw@mfahealth.com.
+Group name: PW - Habana. Group email: habanapw@mfahealth.com.
+Group name: PW - Jupiter. Group email: jupiterpw@mfahealth.com.
+Group name: PW - Kissimmee. Group email: kissimmeepw@mfahealth.com.
+Group name: PW - Lake Mary. Group email: lakemarypw@mfahealth.com.
+Group name: PW - Lake Nona. Group email: lakenonapw@mfahealth.com.
+Group name: PW - Lake Worth. Group email: lakeworthpw@mfahealth.com.
+Group name: PW - Largo. Group email: largopw@mfahealth.com.
+Group name: PW - Lutz. Group email: lutzpw@mfahealth.com.
+Group name: PW - Marketing
+. Group email: marketingpw@mfahealth.com.
+Group name: PW - Oviedo. Group email: oviedopw@mfahealth.com
+.
+Group name: PW - Post Oak. Group email: postoakpw@mfahealth.com.
+Group name: PW - Sarasota. Group email: sarasotapw@mfahealth.com.
+Group name: PW - Spring. Group email: springpw@mfahealth.com.
+Group name: PW - Spring Hill. Group email: springhillpw@mfahealth.com.
+Group name: PW - St Pete. Group email: stpetepw@mfahealth.com
+.
+Group name: PW - Universal. Group email: universalpw@mfahealth.com
+.
+Group name: PW - Wesley Chapel
+. Group email: wesleychapelpw@mfahealth.com.
+Group name: PW - Westchase
+. Group email: westchasepw@mfahealth.com
+.
+Group name: PW - Winter Garden
+. Group email: wintergardenpw@mfahealth.com
+.
+Group name: PW - Winter Park
+. Group email: winterparkpw@mfahealth.com
+.
+Group name: Queue voicemails
+. Group email: queue-voicemails@mfahealth.com.
+Group name: Queue Voicemails Texas
+. Group email: queue-voicemails-tx@mfahealth.com.
+Group name: Receipts - Florida
+. Group email: receipts.fl@mfahealth.com
+. Alias: receipts@mfahealth.com
+.
+Group name: Receipts - MSO
+. Group email: receipts.mso@mfahealth.com.
+Group name: Receipts - Texas
+. Group email: receipts.tx@mfahealth.com.
+Group name: Recruitment
+. Group email: recruitment@mfahealth.com
+.
+Group name: Regionals - Orlando (TLG)
+. Group email: orlando-regionals@mfahealth.com
+.
+Group name: Regionals - Tampa (TLG)
+. Group email: tampa-regionals@mfahealth.com
+.
+Group name: Reimbursements
+. Group email: reimbursements@mfahealth.com
+. Alias: reimbursement@mfahealth.com
+reimbursement.fl@mfahealth.com
+reimbursement.tx@mfahealth.com
+reimbursements.tx@mfahealth.com
+reimbursements.fl@mfahealth.com.
+Group name: Ring Admin Florida
+. Group email: ring@mfahealth.com
+.
+Group name: Ring Admin Texas
+. Group email: ringtx@mfahealth.com.
+Group name: Scansnap
+. Group email: scansnap@mfahealth.com.
+Group name: SEMRUSH
+. Group email: semrush@mfahealth.com
+.
+Group name: Shipping & Tracking
+. Group email: shipping@mfahealth.com.
+Group name: Spanish Voicemails
+. Group email: spanish-voicemails@mfahealth.com.
+Group name: Square
+. Group email: square@mfahealth.com
+.
+Group name: Staff
+. Group email: staff@mfahealth.com
+.
+Group name: Staff Recruitment (Non-Physician)
+. Group email: jobs@mfahealth.com.
+Group name: Supply Chain
+. Group email: supplychain@mfahealth.com.
+Group name: Surgery - Houston
+. Group email: surgery.houston@mfahealth.com
+.
+Group name: Surgery - Orlando
+. Group email: surgery.orlando@mfahealth.com
+.
+Group name: Surgery - Palm Beach
+. Group email: surgery.palmbeach@mfahealth.com
+.
+Group name: Surgery - Sarasota
+. Group email: surgery.sarasota@mfahealth.com.
+Group name: Surgery - Tampa
+. Group email: surgery@mfahealth.com
+. Alias: surgery.tampa@mfahealth.com.
+Group name: Surgery FL Voicemail
+. Group email: surgeryflvm@mfahealth.com
+.
+Group name: Surgery TX Voicemail
+. Group email: surgerytxvm@mfahealth.com
+.
+Group name: TOG
+. Group email: tog@mfahealth.com
+.
+Group name: Tricare Authorizations. Group email: tricare.authorizations@mfahealth.com
+.
+Group name: trizetto
+. Group email: trizetto@mfahealth.com.
+Group name: Urgent Message
+. Group email: urgentmessage@mfahealth.com
+.
+
+=== Sheet: Drives ===
+Drive name: ACCOUNTING. Members (can only be tlg): Adam, Mike D., Partners.
+Drive name: AI DATABASE.
+Drive name: BILLING COORDINATOR. Members (can only be tlg): Admin, Edmara, Billing, Partners.
+Drive name: BILLING SERVICE / GEMCAPS. Members (can only be tlg): Adam, Billing, MFA Gemcaps, Partners, Riana., Rica.
+Drive name: CLINICAL COORDINATOR. Members (can only be tlg): Clinical Coord., Adam, Mike D. .
+Drive name: COMPLIANCE. Members (can only be tlg): Compliance, Admin, Ops, Hakky.
+Drive name: CREDENTIALING. Members (can only be tlg): Tati's Team, Admin, Sheik.
+Drive name: DEPARTMENT - CALL CENTER. Members (can only be tlg): Call Center Team, Clinical Coords., Admin.
+Drive name: DEPARTMENT - FL - BRANDON. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - CASSELBERRY. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - CELEBRATION. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - HUNTER'S CREEK. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - JUPITER. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - LAKE MARY. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - LAKE NONA. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - LAKE WORTH. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - LARGO. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - LUTZ. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - OVIEDO. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - PLEASANT HILL. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - SARASOTA. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - SPRING HILL. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - ST PETE. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - TAMPA (HABANA). Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - TAMPA (MLK). Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - UNIVERSAL. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - WESLEY CHAPEL. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - WESTCHASE. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - WINTER GARDEN. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - FL - WINTER PARK. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - BELLAIRE. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - KATY. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - POST OAK. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - SPRING. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - SPRING BRANCH. Members (can only be tlg): Office.
+Drive name: DEPARTMENT - TX - WILLOWBROOK. Members (can only be tlg): Office.
+Drive name: DOCTOR. Members (can only be tlg): Doctors TLG.
+Drive name: DOCTORS (SOURCE FOR LOCATIONS). Members (can only be tlg): Vivek, Adam, Mike D. (Admin).
+Drive name: EXPANSION PLANNING.
+Drive name: FLOFAC. Members (can only be tlg): Mike D., D. Cottom.
+Drive name: LEGAL.
+Drive name: HUMAN RESOURCES. Members (can only be tlg): Compliance, HR, Marketing, Regionals, Admin.
+Drive name: MAILBOX - FL. Members (can only be tlg): Riana's Team, Admin.
+Drive name: MAILBOX - TX. Members (can only be tlg): Riana's Team, Admin.
+Drive name: MARKETING - COLLATERAL. Members (can only be tlg): Vivek, Bethany, Mike D..
+Drive name: MFAS - BOARD EYES ONLY. Members (can only be tlg): Vivek, Hakky, Adam, Mike D..
+Drive name: OPERATIONS - STAFF. Members (can only be tlg): Vivek, Adam, Hakky, Mike D., Ops, Regionals.
+Drive name: STAFF (SOURCE FOR LOCATIONS). Members (can only be tlg): Admin, Carrie, Cherrie, Klea, Kyril, Marketing, Part..
+Drive name: SUPPLY MANAGEMENT & VENDOR AGREEMENTS. Members (can only be tlg): Adam, Admin, Ops, Partners.
+Drive name: SURGERY & BENEFITS - FL. Members (can only be tlg): Admin, Juli's Team.
+Drive name: SURGERY & BENEFITS - TX. Members (can only be tlg): Juli's Team? (Need to Clean up!).
+Drive name: TECHNOLOGY. Members (can only be tlg): Admin, IT.
+Drive name: VASCULAR.
+
+=== Sheet: Chat Spaces ===
+Chat space name: Adamov Channel.
+Chat space name: Appointment Makers.
+Chat space name: Auth & Benefits/Surgery/Billing - Internal Staff.
+Chat space name: Baddaloo Channel.
+Chat space name: Baker Channel.
+Chat space name: Beckman Channel.
+Chat space name: Benefits Inquiry - All Offices.
+Chat space name: Benefits To Do - Coordinators Only.
+Chat space name: Billing Tasks - Doctors.
+Chat space name: Clinical Coordinator.
+Chat space name: Company Updates.
+Chat space name: Cottom Channel.
+Chat space name: Derby Channel.
+Chat space name: Doctors.
+Chat space name: Esmeral Channel.
+Chat space name: Felix Channel.
+Chat space name: FL - Billing Questions - Staff.
+Chat space name: FL Management/Floats.
+Chat space name: Haaksma Channel.
+Chat space name: Haverstrom Channel.
+Chat space name: Huffman Channel.
+Chat space name: Huynh Channel.
+Chat space name: Internal Billing Department - FL and TX.
+Chat space name: Ivey Channel.
+Chat space name: Jalpen Patel Channel.
+Chat space name: JFF - Just For Fun.
+Chat space name: Marquez Channel.
+Chat space name: Mehta Channel.
+Chat space name: Moore Channel.
+Chat space name: Nemeroff Channel.
+Chat space name: Orlando Region - Staff.
+Chat space name: Practice Coordinators.
+Chat space name: Prutch Channel.
+Chat space name: Roma Patel Channel.
+Chat space name: Sarasota Region - Staff.
+Chat space name: Shah Channel.
+Chat space name: Siegel Channel.
+Chat space name: Sorrento Channel.
+Chat space name: Surgery & Benefits Department.
+Chat space name: Surgery Scheduling - Orlando.
+Chat space name: Surgery Scheduling - Palm Beach Region.
+Chat space name: Surgery Scheduling - Sarasota Region.
+Chat space name: Surgery Scheduling - Tampa.
+Chat space name: Surgery Scheduling - Texas.
+Chat space name: Talbert Channel.
+Chat space name: Tampa Region - Staff.
+Chat space name: Texas Region - Staff.
+Chat space name: Vanisaben Patel Channel.
+Chat space name: Verdoni Channel.
+Chat space name: Wilson Channel.
+Chat space name: Zuri Channel.

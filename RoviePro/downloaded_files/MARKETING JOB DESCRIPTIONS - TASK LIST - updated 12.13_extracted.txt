@@ -1,0 +1,29 @@
+
+=== Sheet: Marketing Tasks ===
+Task: Website design. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: SEO. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Local SEO. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: GBP profile management. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Executive support - design services for pitch decks, speeches, AV assistance, etc.. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Reputation management. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Social media - Instagram, Facebook, LinkedIn. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Third party review sites - healthgrades, Yelp, etc.. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Reputation Management. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Website development. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Website content (in conjunction with CEO). Title/position: VP - Marketing. Department: Marketing.
+Task: Google Analytics data review and management. Title/position: VP - Marketing. Department: Marketing.
+Task: Doctor to doctor network management - POPL. Title/position: VP - Marketing. Department: Marketing.
+Task: Site and doctor visits. Title/position: VP - Marketing. Department: Marketing.
+Task: Review forensics (in conjunction with operations). Title/position: QA/QI Officer. Department: Marketing. Ratio: VP of Marketing.
+Task: Photography. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Signage (internal and external). Title/position: VP - Site Operations. Department: Marketing. Ratio: VP of Marketing.
+Task: Print collateral - design. Department: Marketing. Ratio: VP of Marketing.
+Task: Print collateral - production. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Promotional materials - design and production. Department: Marketing. Ratio: VP of Marketing.
+Task: Swag materials - design and production. Department: Marketing. Ratio: VP of Marketing.
+Task: Branding boxes - design, production, assembly, storage, and distribution logistics. Department: Marketing. Ratio: VP of Marketing.
+Task: Events - internal (Holiday), luncheons, rep sponsorships, referring clinician dinners, etc.. Department: Marketing. Ratio: VP of Marketing.
+Task: Events - external. Department: Marketing. Ratio: VP of Marketing.
+Task: Association meetings, vendor booths, etc.. Department: Marketing. Ratio: VP of Marketing.
+Task: Sponsorships. Department: Marketing. Ratio: VP of Marketing.
+Task: Community service. Department: Marketing. Ratio: VP of Marketing.

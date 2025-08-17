@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+Privacy Policy
+{% endblock%}
+{% block name %}
+Privacy Policy
+{% endblock %}
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+
+    <section class="employeeContent">
+        <div class="priTermsContainer">
+            <div class="container-fluid">
+                <div>
+                    <a href="/new_employee_chat" class="backBtn">
+                        <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back">
+                    </a>
+                    Back
+                </div>
+
+                <div class="privacytermsBox">
+                    {{p.content|safe}}
+            </div>
+        </div>
+
+    </section>
+
+
+{% endblock %}

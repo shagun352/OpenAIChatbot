@@ -1,0 +1,47 @@
+
+=== Sheet: Human Resource Tasks ===
+Task: Onboarding List. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Post Job Listings. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Pre-screen questions via chat. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Approve Time Off (This also needs communicated to the regionals for coverage). Title/position: HR Assistant. Department: Human Resources. Employee: Marissa. Ratio: This also needs communicated to the regionals for coverage.
+Task: Employee and Doctors headshots - obtain, add background, upload to Rippling. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Ring Security Codes. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Insurance Logins - Avality, Oscar, Sunshine, UHC/UMR. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Hybrent Login. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Dr. Chrono Login. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Order Scrubs / white coat. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Chekr (if we do it). Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Interview Candidates . Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Hire on Rippling - Included Google Workspace Accounts. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Welcome Email. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: I-9 Paperwork & E-verify. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Enrollment Benefits. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Shopping for coverage. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Reimbursements. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Deductions. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Run Payroll. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Create Rx Pads. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Call References or past employer. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Manually enter Doctor's Pay. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Dispense Keys. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Approve / Edit Time & Attendance. Title/position: HR Manager. Department: Human Resources. Employee: Both. Ratio: Needs to most likely be done daily to ensure breaks and no missed clock outs.
+Task: Apps - Nectar, Tranual, 15five. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Welcome Packages for Doctors. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Offboarding list. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Offboard on Rippling. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Chrono. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Insurance Portals - Avality, Oscar, Sunshine, UHC. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Ring Code. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Hybrent. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deduct for scrubs (if less than 90 days). Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Deduct for x-ray conference or exam (if less than 90 days after certification or exam). Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Deactivate any app accounts. Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Collect Keys. Title/position: HR Assistant. Department: Human Resources. Employee: Both.
+Task: Collect Credit Card if manager. Title/position: HR Assistant. Department: Human Resources. Employee: Both.
+Task: Congratulatory communications and gifts to employees. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: Annual update of employee handbook. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: Annual update of reference manual. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: Pay 1099 subcontractors. Title/position: HR Manager. Department: Human Resources.
+Task: Mail out paper W2s by January 15. Title/position: HR Manager. Department: Human Resources.
+Task: Assist with doctor hiring process. Title/position: HR Manager. Department: Human Resources.
+Task: Sort through mail. Title/position: HR Manager. Department: Human Resources.

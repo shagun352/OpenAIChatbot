@@ -1,0 +1,14 @@
+
+=== Sheet: Sheet1 ===
+Facility: Memorial Hermann The Woodlands. Facility type: Hospital. Npi: 1275564858.0. Tin/ein (tax id): 74-1152597. Address: 9250 Pinecroft Drive. City: The Woodlands. State: TX. Zip code: 77380.0.
+Facility: Memorial Hermann Ortho OR. Facility type: Hospital. Npi: 1740299782.0. Tin/ein (tax id): 74-1152597. Address: 929 Gessner Rd. City: Houston. State: TX. Zip code: 77024.0.
+Facility: Memorial Herman OP OR. Facility type: Hospital. Npi: 1740299782.0. Tin/ein (tax id): 74-1152597. Address: 920 Frostwood . City: Houston. State: TX. Zip code: 77024.0.
+Facility: Methodist West Houston Hospital. Facility type: Hospital. Npi: 1083937593.0. Tin/ein (tax id): 76-0545192. Address: 18500 Katy Freeway. City: Houston. State: TX. Zip code: 77094.0.
+Facility: HCA Houston Healthcare West. Facility type: Hospital. System: HCA. Npi: 1275580938.0. Tin/ein (tax id): 62-1801363. Address: 12424 Richmond Ave. City: Houston. State: TX. Zip code: 77082.0.
+Facility: Heights Hospital. Facility type: Hospital. System: HCA. Npi: 1275177032.0. Tin/ein (tax id): 74-1761309. Address: 1917 Ashland Street. City: Houston . State: TX. Zip code: 77008.0.
+Facility: River Oaks Hospital. Facility type: Hospital. Npi: 1528603115.0. Tin/ein (tax id): 64-0626728. Address: 4200 Twelve Oaks Drive. Unit, suite, etc.: 600.0. City: Houston. State: TX. Zip code: 77027.0.
+
+Facility: TOPS Surgical Specialty Hospital. Facility type: ASC. Npi: 1144203662.0. Tin/ein (tax id): 76-0246499. Address: 17080 Red Oak Drive. City: Houston. State: TX. Zip code: 77090.0.
+Facility: Memorial Village Surgery Center. Facility type: ASC. Npi: 1598096802.0. Tin/ein (tax id): 26-4276930. Address: 1120 Business Center Drive. Unit, suite, etc.: 101.0. City: Houston . State: TX. Zip code: 77043.0.
+Facility: Inov8 Surgical. Facility type: ASC. Npi: 475640889.0. Tin/ein (tax id): 47-5640889. Address: 10496 Katy Freeway. Unit, suite, etc.: 105.0. City: Houston. State: TX. Zip code: 77043.0.
+Facility: Cy-Fair Surgical Center. Facility type: ASC. Npi: 1639195217.0. Tin/ein (tax id): 76-0386971. Address: 11250 Fallbrook Drive. City: Houston. State: TX. Zip code: 77064.0.

@@ -1,0 +1,172 @@
+/* start responsive css  */
+/* @media only screen and (max-width: 1696px) {
+    .dashboardCard {
+        width: 18.7%;
+}
+}
+
+@media only screen and (max-width: 1591px) {
+    .dashboardCard {
+        width: 18.6%;
+}
+}
+@media only screen and (max-width: 1501px) {
+    .dashboardCard {
+        width: 18.5%;
+}
+}
+@media only screen and (max-width: 1424px) {
+    .dashboardCard {
+        width: 18.4%;
+}
+}
+@media only screen and (max-width: 1424px) {
+    .dashboardCard {
+        width: 18.3%;
+}
+} */
+
+@media only screen and (max-width: 1400px) {
+    .dashboardCard{
+        padding: 10px;
+    }
+    .dashUpGrowTxt {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+    .dashDownGrowTxt{
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+    .dashCardDayTxt {
+      font-size: 10px;
+    }
+    .dashCardHeading {
+        font-size: 12px;
+    }
+}
+@media only screen and (max-width: 1200px) {
+    .sidebar-section{
+        display: none;
+    }
+    .sidebar-section.active {
+        display: block; /* Show when active */
+    }
+    .main-content {
+        margin-left: 0px;
+        padding: 117px 25px 35px 25px;
+    }
+
+    /* start header responsive css */
+    .header-section {
+       left: 0px;
+    }
+
+    /* start employee responsive css */
+    .emplChatLeftconatiner{
+        display: none;
+        border-radius: 0px;
+        height: 100vh;
+        left: 0px;
+        top: 0px;
+        z-index: 9;
+    }
+    .chatContainer{
+        margin: 0;
+    }
+    .employeeHeader {
+        padding: 22px 25px 22px 25px;
+    }
+    .employeeHeader .sidebarToggleBTn{
+        display: block !important;
+        margin-bottom: 0;
+        font-size: 24px;
+        z-index: 1;
+    }
+    .emplChatLeftconatiner::before {
+       display: none;
+    }
+    .emplChatLeftconatiner.is-visible{
+        display: block !important;
+    }
+    .priTermsContainer {
+        padding: 0 ;
+    }
+   
+}
+@media only screen and (max-width: 992px) {
+    /* start employee responsive css */
+   
+    .contactLeft .fontSize16  br{
+        display: none;
+    }
+    .contactRytForm {
+        margin: 20px auto;
+    }
+    
+}
+
+@media only screen and (max-width: 767px) {
+    .auth-section {
+        display: block;
+        overflow: auto;
+        padding: 30px 0px;
+    }
+
+    /* .form-container{
+        margin-top: -40px;
+    }  */
+    /* start employee responsive css */
+    
+    .contactLeft .fontSize42{
+        font-size: 24px;
+    }
+    .contactLeft .fontSize16 {
+        font-size: 14px;
+    }
+    .chatBody .fontSize34 {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    .authLogoImg {
+        width: 100px;
+        /* margin-bottom: 20px; */
+    }
+
+    .keyBoardImg {
+        display: none;
+    }
+
+    /* start employee responsive css */
+    .emplHeadLogoImg {
+        width: 30px;
+        height: 30px;
+        margin-left: 2px;
+    }
+    .headerProfImg {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+    }
+    .employeeHeader {
+        padding: 20px 20px 20px 20px;
+    }
+    .notificationProfile {
+        gap: 5px;
+    }
+    .notificationProfile .profileName {
+        font-size: 16px;
+    }
+    .employeeHeader .headHeading {
+       display: none;
+    }
+    .employeeContent {
+        padding-top: 100px;
+    }
+    .privacytermsBox {
+        height: calc(100vh - 200px);
+    }
+   
+}

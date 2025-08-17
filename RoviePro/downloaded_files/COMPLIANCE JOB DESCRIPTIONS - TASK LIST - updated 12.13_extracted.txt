@@ -1,0 +1,14 @@
+
+=== Sheet: Compliance Tasks ===
+Task: HIPAA trainings. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Biomedical waste training. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X - Ray Machine Registrations. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X - Ray Assistant Certificates. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X-ray assistant certificate registration. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Business Tax Receipt - new and renew. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Biomedical waste permits - new and renew. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Worker comps posters. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Tangible Property Tax. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Bio Medical Waste Manifests. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Audits - x-ray machine, biomedical waste, health department. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Sexual harassment training -- Is this compliance or HR since there's no requirement? . Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.

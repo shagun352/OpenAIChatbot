@@ -1,0 +1,57 @@
+Doctor Zuri is available in Tampa - Habana (Tampa) on Monday from 830a - 5p.
+Doctor Esmeral is available in Tampa - Habana (Tampa) on Monday from 9a - 6p.
+Doctor Derby is available in Tampa - Habana (Tampa) on Tuesday from 8a - 4p.
+Doctor Esmeral is available in Tampa - Habana (Tampa) on Tuesday from 8a - 4p.
+Doctor Zuri is available in Tampa - Habana (Tampa) on Wednesday from 830a - 5p.
+Doctor Derby is available in Tampa - Habana (Tampa) on Wednesday from 8a - 4p.
+Doctor Baker is available in Tampa - Habana (Tampa) on Thursday from 8a - 4p.
+Doctor Esmeral is available in Tampa - Habana (Tampa) on Thursday from 8a - 4p.
+Doctor Zuri is available in Tampa - Habana (Tampa) on Friday from 830a - 330p.
+Doctor Derby is available in Tampa - Habana (Tampa) on Friday from 8a - 4p.
+Doctor Sorrento is available in Brandon (Tampa) on Monday from 8a - 4p.
+Doctor Sorrento is available in Brandon (Tampa) on Tuesday from 9a - 6p.
+Doctor Esmeral is available in Brandon (Tampa) on Wednesday from 8a - 4p.
+Doctor Zuri is available in Brandon (Tampa) on Thursday from 830a - 4p.
+Doctor Esmeral is available in Brandon (Tampa) on Friday from 8a - 4p.
+Doctor Prutch is available in Westchase (Tampa) on Monday from 8a - 4p.
+Doctor Shah is available in Westchase (Tampa) on Tuesday from 10a - 7p.
+Doctor Shah is available in Westchase (Tampa) on Wednesday from 8a - 4p.
+Doctor Shah is available in Westchase (Tampa) on Thursday from 730a - 3p.
+Doctor Prutch is available in Westchase (Tampa) on Friday from 8a - 4p.
+Doctor Hurchik is available in Wesley Chapel (Tampa) on Monday from 8a - 4p.
+Doctor Haaksma is available in Wesley Chapel (Tampa) on Tuesday from 9a - 6p.
+Doctor Sorrento is available in Wesley Chapel (Tampa) on Wednesday from 8a - 4p.
+Doctor Sorrento is available in Wesley Chapel (Tampa) on Thursday from 8a - 12p.
+Doctor Hurchik is available in Wesley Chapel (Tampa) on Thursday from 1p - 5p.
+Doctor Hurchik is available in Wesley Chapel (Tampa) on Friday from 8a - 4p.
+Doctor Shah is available in Lutz (Tampa) on Monday from 8a - 4p.
+Doctor Haaksma is available in Lutz (Tampa) on Monday from 8a - 4p.
+Doctor Baker is available in Lutz (Tampa) on Tuesday from 8a - 4p.
+Doctor Prutch is available in Lutz (Tampa) on Tuesday from 8a - 4p.
+Doctor Baker is available in Lutz (Tampa) on Wednesday from 8a - 4p.
+Doctor Prutch is available in Lutz (Tampa) on Wednesday from 9a - 6p.
+Doctor Haaksma is available in Lutz (Tampa) on Thursday from 8a - 4p.
+Doctor Prutch is available in Lutz (Tampa) on Thursday from 8a - 4p.
+Doctor Shah is available in Lutz (Tampa) on Friday from 8a - 4p.
+Doctor Haaksma is available in Lutz (Tampa) on Friday from 8a - 4p.
+Doctor Adamov is available in Spring Hill (Tampa) on Monday from 9a - 6p.
+Doctor Adamov is available in Spring Hill (Tampa) on Tuesday from 9a - 5p.
+Doctor Adamov is available in Spring Hill (Tampa) on Wednesday from 9a - 5p.
+Doctor Adamov is available in Spring Hill (Tampa) on Thursday from 9a - 5p.
+Doctor Sorrento is available in Spring Hill (Tampa) on Friday from 8a - 4p.
+Doctor Haverstrom is available in Largo (Tampa) on Monday from 8a - 4p.
+Doctor Haverstrom is available in Largo (Tampa) on Tuesday from 8a - 12p.
+Doctor Haverstrom is available in Largo (Tampa) on Wednesday from 9a - 6p.
+Doctor Haverstrom is available in Largo (Tampa) on Thursday from 8a - 4p.
+Doctor Haverstrom is available in Largo (Tampa) on Friday from 8a - 12p.
+Doctor Derby is available in St. Petersburg (Tampa) on Monday from 8a - 4p.
+Doctor Derby is available in St. Petersburg (Tampa) on Thursday from 9a - 6p.
+Doctor Shah is available in Surgery (Tampa) on Monday from PM.
+Doctor Prutch is available in Surgery (Tampa) on Monday from AM.
+Doctor Esmeral is available in Surgery (Tampa) on Monday from AM.
+Doctor Zuri is available in Surgery (Tampa) on Tuesday from AM + PM.
+Doctor Haaksma is available in Surgery (Tampa) on Wednesday from AM + PM.
+Doctor Derby is available in Surgery (Tampa) on Wednesday from PM.
+Doctor Sorrento is available in Surgery (Tampa) on Thursday from PM.
+Doctor Haverstrom is available in Surgery (Tampa) on Friday from PM.
+Doctor Adamov is available in Surgery (Tampa) on Friday from AM + PM.

@@ -1,0 +1,536 @@
+{% extends "admin_base.html" %}
+{% load custom_filters %}
+{% load static %}
+{% block title %}
+Threads
+{% endblock%}
+{% block name %}
+Threads
+{% endblock %}
+{% block active_tab %}
+{% with 'thread' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+
+<section class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="threadFilterBox mb-4">
+                  <ul class="filterLists">
+                    <li class="filter_list">
+                        <a href="?status=all{% if search_query %}&search={{ search_query }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}" class="filterBtn {% if not status_filter or status_filter == 'all' %}active{% endif %}">
+                            All
+                        </a>
+                    </li>
+                    <li class="filter_list">
+                        <a href="?status=pending{% if search_query %}&search={{ search_query }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}" class="filterBtn {% if status_filter == 'pending' %}active{% endif %}">
+                            Pending
+                        </a>
+                    </li>
+                    <li class="filter_list">
+                        <a href="?status=Reviewed{% if search_query %}&search={{ search_query }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}" class="filterBtn {% if status_filter == 'Reviewed' %}active{% endif %}">
+                            Reviewed
+                        </a>
+                    </li>
+                </ul>
+
+                </div>
+                <div class="tableSearchParent">
+
+                    <div class="tableHeader">
+                        <div class="form-group position-relative w-100">
+                            <form method="GET" id="search-form" action="{% url 'admin_threads' %}">
+                            <input type="text" name="search" id="search-input" class="searchInput" placeholder="Search by Name or  Email..." value="{{ request.GET.search }}">
+                             <input type="hidden" name="status" value="{{ request.GET.status }}">
+                            <i class="fa-solid fa-magnifying-glass fa-xl searchGlassIcon"></i>
+                            <!-- <img class="filterImg" onclick="window.location.href='{% url 'admin_employee' %}?page={{page_obj.number}}&sort_by={{sort_by}}'"  src="{% static '/images/Filter.svg' %}" alt="filter"> -->
+                            </form>
+                        </div>
+
+                        {% if status_filter == "all" or status_filter == None %}
+                        <div class="threadSortBox position-relative">
+                          <button class="tableSortSeclect text-start" onclick="toggleSortList()" id="sortButton">
+                            {% if sort %} {{ sort }} {% else %} Sort {% endif %}
+                        </button>
+
+                          <div class="sortListBox" id="sortListBox" style="display: none;">
+                              <h6 class="fontSize18 fw500 colorBlack mb-3">Sort</h6>
+                              <h6 class="fontSize14 fw500 colorBlack mb-3">Threads</h6>
+                              <ul class="sortListParent">
+                                <li class="sortList {% if sort == 'Last 7 Days' %}active{% endif %}" onclick="applySort('Last 7 Days')">Last 7 Days</li>
+                                <li class="sortList {% if sort == 'Last 30 Days' %}active{% endif %}" onclick="applySort('Last 30 Days')">Last 30 Days</li>
+                                <li class="sortList {% if sort == 'Last 60 Days' %}active{% endif %}" onclick="applySort('Last 60 Days')">Last 60 Days</li>
+                                <li class="sortList {% if sort == 'Older than 60 Days' %}active{% endif %}" onclick="applySort('Older than 60 Days')">Older than 60 Days</li>
+
+                              </ul>
+                          </div>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="tableContainer threadIndexTable">
+                        <table class="w-100">
+
+                            <thead>
+                                <tr>
+                                    <th class="tableHeading">Employee </th>
+                                    <!-- <th class="tableHeading ">Thread</th> -->
+                                    <th class="tableHeading">Date/Time</th>
+                                    <th class="tableHeading text-center ps-0">Rating</th>
+                                    <th class="tableHeading">Status</th>
+                                    <th class="tableHeading text-center">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                              {% if get_all_users_and_thread %}
+                              {% for employee in get_all_users_and_thread %}
+                                <tr>
+                                    <td class="tableData">
+                                        <img  src= "{% if employee.user.img %} {{ employee.user.img.url }} {% else %} {% static 'images/default_pic.jpg' %} {% endif %}" alt="profile-img" class="employeeProfileImg">{{employee.user.first_name}} {{employee.user.last_name}}
+                                    </td>
+                                    <!-- <td class="tableData">
+                                        #A690HN
+                                    </td> -->
+                                    <td class="tableData">
+                                        {{employee.created_at | date:"d M, H:i"}}
+                                    </td>
+
+                                    <td class="tableData ratingData text-center">
+                                      {% if employee.rating|to_int > 0 %}
+                                      {% for i in stars %}
+                                          {% if i <= employee.rating|to_int %}
+                                              <img src="{% static '/images/StarFilledIcon.svg' %}" alt="Filled Star">
+                                          {% else %}
+                                              <img src="{% static '/images/StarOutlinedIcon.svg' %}" alt="Outlined Star">
+                                          {% endif %}
+                                      {% endfor %}
+                                      {% else %}
+                                      <p class="mb-0 fontSize12 fw400 colorGrey text-center">-</p>
+                                      {% endif %}
+
+                                      {% if employee.rating_by == 'Employee' %}
+                                      <p class="mb-0 fontSize12 fw400 colorGrey text-center">By {{employee.rating_by}}</p>
+                                      {% elif employee.rating_by == 'Admin' %}
+                                      <p class="mb-0 fontSize12 fw400 colorGrey text-center">By {{employee.rating_by}}</p>
+
+                                      {% endif %}
+                                  </td>
+
+                                  <td class="tableData statusData">
+                                    <div class="statCustDropdown">
+                                        <div class="dropdown">
+                                            {% if employee.rating == '5' and employee.rating_by == 'Employee' %}
+                                            <!-- Auto Reviewed State -->
+                                            <div class="dropdown" data-bg="#EAF6FF" data-text="#398CCA" style="background-color: #EAF6FF; color: #398CCA; padding: 6px 12px; border-radius: 6px;font-size: 14px;">
+                                                Auto Reviewed
+                                            </div>
+                                            {% elif  employee.rating_by == 'Admin'%}
+                                            <div class="reviewedTxt">
+                                              Reviewed
+                                          </div>
+                                            {% else %}
+                                            <!-- Custom Dropdown -->
+                                            <div class="dropdown-select" onclick="toggleDropdown(this)"
+                                                 data-bg="{% if employee.status == 'Reviewed' %}#30902B0F{% else %}#E48D2A0F{% endif %}"
+                                                 data-text="{% if employee.status == 'Reviewed' %}#30902B{% else %}#DF851E{% endif %}"
+                                                 style="background-color: {% if employee.status == 'Reviewed' %}#30902B0F{% else %}#E48D2A0F{% endif %};
+                                                        color: {% if employee.status == 'Reviewed' %}#30902B{% else %}#DF851E{% endif %};">
+                                                {{ employee.status }}
+                                            </div>
+                                            <!-- Dropdown Options -->
+                                            <div class="dropdown-options">
+                                                <div class="dropdown-item {% if employee.status == 'Reviewed' %}selected{% endif %}"
+                                                     onclick="selectOption(this, '{{ employee.id }}')"
+                                                     data-value="Reviewed"
+                                                     data-bg="#30902B0F"
+                                                     data-text="#30902B">
+                                                    Reviewed
+                                                </div>
+                                                <div class="dropdown-item {% if employee.status == 'Pending' %}selected{% endif %}"
+                                                     onclick="selectOption(this, '{{ employee.id }}')"
+                                                     data-value="Pending"
+                                                     data-bg="#E48D2A0F"
+                                                     data-text="#DF851E">
+                                                    Pending
+                                                </div>
+                                            </div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </td>
+                                    <td class="tableData text-center">
+                                        <a href="{% url 'admin_chat' employee.id %}" ><img src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                            {% endfor %}
+                            {% else %}
+                            <tr>
+                                <td colspan="5" class="text-center py-4">No Threads found.</td>
+                            </tr>
+                            {% endif %}
+
+
+                        </table>
+
+
+                    </div>
+
+                </div>
+                {% if get_all_users_and_thread %}
+                <div class="tablePagination">
+
+                  <nav aria-label="Page navigation example">
+                      <ul class="pagination justify-content-center">
+
+                          <!-- Previous Page -->
+                          <li class="page-item {% if not get_all_users_and_thread.has_previous %}disabled{% endif %}">
+                              <a class="page-link" href="{% if get_all_users_and_thread.has_previous %}?page={{ get_all_users_and_thread.previous_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}{% else %}#{% endif %}">
+                                  <i class="fa-solid fa-chevron-left"></i>
+                              </a>
+                          </li>
+
+                          <!-- Page Numbers -->
+                          {% for num in get_all_users_and_thread.paginator.page_range %}
+                              {% if num == get_all_users_and_thread.number %}
+                                  <li class="page-item active" aria-current="page">
+                                      <span class="page-link">{{ num }}</span>
+                                  </li>
+                              {% else %}
+                                  <li class="page-item">
+                                      <a class="page-link" href="?page={{ num }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}">{{ num }}</a>
+                                  </li>
+                              {% endif %}
+                          {% endfor %}
+
+                          <!-- Next Page -->
+                          <li class="page-item {% if not get_all_users_and_thread.has_next %}disabled{% endif %}">
+                              <a class="page-link" href="{% if get_all_users_and_thread.has_next %}?page={{ get_all_users_and_thread.next_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}{% else %}#{% endif %}">
+                                  <i class="fa-solid fa-chevron-right"></i>
+                              </a>
+                          </li>
+
+                      </ul>
+                  </nav>
+
+              </div>
+               {% endif %}
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+</section>
+<script>
+    function toggleDropdown(dropdown) {
+      const parent = dropdown.parentElement;
+      const dropdownOptions = parent.querySelector('.dropdown-options');
+      const allDropdowns = document.querySelectorAll('.dropdown');
+
+      // Close all other dropdowns
+      allDropdowns.forEach(d => {
+        if (d !== parent) {
+          d.classList.remove('active');
+          const options = d.querySelector('.dropdown-options');
+          if (options) {
+            options.style.display = 'none';
+          }
+        }
+      });
+
+      // Toggle the clicked dropdown
+      if (parent.classList.contains('active')) {
+        parent.classList.remove('active');
+        dropdownOptions.style.display = 'none';
+      } else {
+        parent.classList.add('active');
+
+        // Calculate position for fixed dropdown
+        const rect = dropdown.getBoundingClientRect();
+    const parentRect = parent.getBoundingClientRect();
+    dropdownOptions.style.position = 'absolute';
+    dropdownOptions.style.top = `${dropdown.offsetHeight}px`;
+    dropdownOptions.style.left = '0';
+    dropdownOptions.style.width = `${parentRect.width}px`;
+    dropdownOptions.style.display = 'block';
+      }
+    }
+
+    function selectOption(option, employeeId) {
+      const dropdown = option.closest('.dropdown');
+      const dropdownSelect = dropdown.querySelector('.dropdown-select');
+      const allOptions = dropdown.querySelectorAll('.dropdown-options div');
+
+      // Remove "selected" class from all options
+      allOptions.forEach(opt => opt.classList.remove('selected'));
+
+      // Add "selected" class to the clicked option
+      option.classList.add('selected');
+
+      // Update the main dropdown text
+      dropdownSelect.textContent = option.textContent;
+
+      // Dynamically update the background and text color
+      const newBgColor = option.getAttribute('data-bg');
+      const newTextColor = option.getAttribute('data-text');
+      dropdownSelect.style.backgroundColor = newBgColor;
+      dropdownSelect.style.color = newTextColor;
+
+      // Close the dropdown
+      const dropdownOptions = dropdown.querySelector('.dropdown-options');
+      dropdown.classList.remove('active');
+      dropdownOptions.style.display = 'none';
+
+      // Send the selected value to the backend
+      const selectedValue = option.getAttribute('data-value');
+      sendToBackend(employeeId, selectedValue);
+    }
+
+    // Function to send data to the backend
+    function sendToBackend(employeeId, selectedValue) {
+      fetch('/update-rating/', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': getCSRFToken(), // Include CSRF token if needed
+        },
+        body: JSON.stringify({
+          employeeId: employeeId,
+          status: selectedValue
+        })
+      })
+      .then(response => {
+        if (response.ok) {
+          return response.json();
+        } else {
+          throw new Error('Failed to update rating.');
+        }
+      })
+      .then(data => {
+        console.log('Success:', data);
+        location.reload();
+      })
+      .catch(error => {
+        console.error('Error:', error);
+      });
+    }
+
+    // Helper function to get CSRF token (for Django or other CSRF-protected backends)
+    function getCSRFToken() {
+      const cookieValue = document.cookie
+        .split('; ')
+        .find(row => row.startsWith('csrftoken='))
+        ?.split('=')[1];
+      return cookieValue || '';
+    }
+    // Close dropdown if clicking outside
+    document.addEventListener('click', function (e) {
+      const dropdowns = document.querySelectorAll('.dropdown');
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove('active');
+          const dropdownOptions = dropdown.querySelector('.dropdown-options');
+          if (dropdownOptions) {
+            dropdownOptions.style.display = 'none';
+          }
+        }
+      });
+    });
+
+    // Initialize dropdown with selected styles
+    function initializeDropdown() {
+      const dropdowns = document.querySelectorAll('.dropdown');
+      dropdowns.forEach(dropdown => {
+        const selectedOption = dropdown.querySelector('.dropdown-item.selected');
+        const dropdownSelect = dropdown.querySelector('.dropdown-select');
+
+        if (selectedOption) {
+          const newBgColor = selectedOption.getAttribute('data-bg');
+          const newTextColor = selectedOption.getAttribute('data-text');
+          dropdownSelect.style.backgroundColor = newBgColor;
+          dropdownSelect.style.color = newTextColor;
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', initializeDropdown);
+  </script>
+<!-- <script>
+  function toggleDropdown(dropdown) {
+  const parent = dropdown.parentElement;
+  const dropdownOptions = parent.querySelector('.dropdown-options');
+  const allDropdowns = document.querySelectorAll('.dropdown');
+
+  // Close all other dropdowns
+  allDropdowns.forEach(d => {
+    if (d !== parent) {
+      d.classList.remove('active');
+      const options = d.querySelector('.dropdown-options');
+      if (options) {
+        options.style.display = 'none';
+      }
+    }
+  });
+
+  // Toggle the clicked dropdown
+  if (parent.classList.contains('active')) {
+    parent.classList.remove('active');
+    dropdownOptions.style.display = 'none';
+  } else {
+    parent.classList.add('active');
+
+    // Calculate position for absolute dropdown
+    const rect = dropdown.getBoundingClientRect();
+    const parentRect = parent.getBoundingClientRect();
+    dropdownOptions.style.position = 'absolute';
+    dropdownOptions.style.top = `${dropdown.offsetHeight}px`;
+    dropdownOptions.style.left = '0';
+    dropdownOptions.style.width = `${parentRect.width}px`;
+    dropdownOptions.style.display = 'block';
+  }
+}
+
+function selectOption(option) {
+  const dropdown = option.closest('.dropdown');
+  const dropdownSelect = dropdown.querySelector('.dropdown-select');
+  const allOptions = dropdown.querySelectorAll('.dropdown-options div');
+
+  // Remove "selected" class from all options
+  allOptions.forEach(opt => opt.classList.remove('selected'));
+
+  // Add "selected" class to the clicked option
+  option.classList.add('selected');
+
+  // Update the main dropdown text
+  dropdownSelect.textContent = option.textContent;
+
+  // Dynamically update the background and text color
+  const newBgColor = option.getAttribute('data-bg');
+  const newTextColor = option.getAttribute('data-text');
+  dropdownSelect.style.backgroundColor = newBgColor;
+  dropdownSelect.style.color = newTextColor;
+
+  // Close the dropdown
+  const dropdownOptions = dropdown.querySelector('.dropdown-options');
+  dropdown.classList.remove('active');
+  dropdownOptions.style.display = 'none';
+}
+
+// Close dropdown if clicking outside
+document.addEventListener('click', function (e) {
+  const dropdowns = document.querySelectorAll('.dropdown');
+  dropdowns.forEach(dropdown => {
+    if (!dropdown.contains(e.target)) {
+      dropdown.classList.remove('active');
+      const dropdownOptions = dropdown.querySelector('.dropdown-options');
+      if (dropdownOptions) {
+        dropdownOptions.style.display = 'none';
+      }
+    }
+  });
+});
+
+// Initialize dropdown with selected styles
+function initializeDropdown() {
+  const dropdowns = document.querySelectorAll('.dropdown');
+  dropdowns.forEach(dropdown => {
+    const selectedOption = dropdown.querySelector('.dropdown-item.selected');
+    const dropdownSelect = dropdown.querySelector('.dropdown-select');
+
+    if (selectedOption) {
+      const newBgColor = selectedOption.getAttribute('data-bg');
+      const newTextColor = selectedOption.getAttribute('data-text');
+      dropdownSelect.style.backgroundColor = newBgColor;
+      dropdownSelect.style.color = newTextColor;
+    }
+  });
+}
+
+document.addEventListener('DOMContentLoaded', initializeDropdown);
+
+</script> -->
+
+<!--seach form-->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+     const searchForm = document.getElementById('search-form');
+     const searchInput = document.getElementById('search-input');
+     let debounceTimeout;
+     if (searchInput) {
+         searchInput.addEventListener('keyup', function() {
+             clearTimeout(debounceTimeout);
+             debounceTimeout = setTimeout(() => {
+                 searchForm.submit();
+             }, 1000);
+         })
+     }
+ })
+</script>
+
+<!--sort form-->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const sortForm = document.getElementById('sort-form');
+
+    if (sortForm) {
+        const sortSelect = sortForm.querySelector('select');
+
+        if (sortSelect) {
+            // Add a change event listener to the dropdown
+            sortSelect.addEventListener('change', function() {
+                sortForm.submit(); // Automatically submit the form when the sort option changes
+            });
+        }
+    }
+});
+
+</script>
+
+<!-- script for sort by filter -->
+<script>
+  // Toggles the visibility of the sort list box
+  function toggleSortList() {
+      const sortListBox = document.getElementById('sortListBox');
+      if (sortListBox.style.display === 'none' || sortListBox.style.display === '') {
+          sortListBox.style.display = 'block';
+      } else {
+          sortListBox.style.display = 'none';
+      }
+  }
+
+  // Updates the button text and hides the dropdown
+  function updateButtonText(element) {
+      const button = document.getElementById('sortButton');
+      button.textContent = element.textContent; // Update the button text with the selected list item's text
+      toggleSortList(); // Hide the dropdown after selecting an item
+  }
+</script>
+
+
+
+<script>
+  function applySort(sortValue) {
+      const urlParams = new URLSearchParams(window.location.search);
+      urlParams.set('sort', sortValue); // Set the sort query parameter
+      window.location.search = urlParams.toString(); // Reload the page with updated parameters
+  }
+  </script>
+
+
+
+
+
+
+{% endblock %}

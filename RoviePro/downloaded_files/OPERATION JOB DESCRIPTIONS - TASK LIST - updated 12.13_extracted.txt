@@ -1,0 +1,84 @@
+
+=== Sheet: Operation Tasks ===
+Task: Track trends in patient satisfaction/complaints. Title/position: VP - Staff Operations. Department: Operations.
+Task: Communicate protocol and procedures changes to managers, supervisors and staff. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Adjust physician schedules/breaks. Title/position: VP - Staff Operations. Department: Operations.
+Task: Resolve interpersonal issues with doctors and staff. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Work with HR / Billing / Call Center with updates/suggestions. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Coordinate new physician/office schedules. Title/position: VP - Staff Operations. Department: Operations.
+Task: Develop and track QA/PI measures R/T operations. Title/position: VP - Staff Operations. Department: Operations.
+Task: Monitor and address staffing needs. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure Policies and Protocols are updated. Title/position: VP - Staff Operations. Department: Operations.
+Task: Performance Reviews of Regional Managers. Title/position: VP - Staff Operations. Department: Operations.
+Task: Facilitate positive office culture. Title/position: VP - Staff Operations. Department: Operations.
+Task: Respond to general inquiry emails. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure effective onboarding and continual education programs for staff. Title/position: VP - Staff Operations. Department: Operations.
+Task: Train/Oversee Regional Managers. Title/position: VP - Staff Operations. Department: Operations.
+Task: Enhance office profitability. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure staff at new sites are ready for open. Title/position: VP/Regional Manager. Department: Operations. Employee: Site Ops.
+Task: Follow up on patient complaints/grievances. Title/position: VP/Regional Manager. Department: Operations. Employee: Regional Manager.
+Task: Respond to questions in Management Spaces. Title/position: VP/Regional Manager. Department: Operations.
+Task: Communicate supply chain issues. Title/position: VP/Regional Manager. Department: Operations.
+Task: Decisions R/T staff terminations. Title/position: VP/Regional Manager. Department: Operations. Employee: V, M.
+Task: Site ops issues added to Asana. Title/position: VP/Regional Manager. Department: Operations. Employee: V.
+Task: Staffing complaints with office / protocols. Title/position: VP/Regional Manager. Department: Operations. Employee: M,C,T.
+Task: Review Dr Chrono schedule - ensure proper input staff. Title/position: Regional Manager. Department: Operations. Employee: V.
+Task: Bank runs as needed. Title/position: Regional Manager. Department: Operations. Employee: Supervisor.
+Task: Monthly office visits. Title/position: Regional Manager. Department: Operations.
+Task: Inventory - MA/PC will assess but RM will place Amazon orders. Title/position: Regional Manager. Department: Operations.
+Task: Complete Monthly Supervisor Reviews. Title/position: Regional Manager. Department: Operations. Employee: V,M.
+Task: Ensure Supervisors complete Asana tasks and employee audits. Title/position: Regional Manager. Department: Operations.
+Task: Maintain open communication with physicians. Title/position: Regional Manager. Department: Operations.
+Task: Quarterly reviews for Supervisors. Title/position: Regional Manager. Department: Operations.
+Task: Train/Oversee Supervisors. Title/position: Regional Manager. Department: Operations.
+Task: Ensure offices have marketing supplies. Title/position: Regional Manager. Department: Operations. Employee: Supervisor.
+Task: Make schedule for Supervisors/Floats. Title/position: Regional Manager. Department: Operations.
+Task: Provide coverage for staff as needed. Title/position: Regional Manager/Regional Supervisor. Department: Operations.
+Task: 2nd Interviews. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: V.
+Task: Staff write ups. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: M,V.
+Task: Make schedule for staffing, dealing with call outs, coverage for office,vacations. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Address staff issues and questions. Title/position: Regional Manager/ Regional Supervisor. Department: Operations. Employee: Supervisor.
+Task: DME returns or defective DME. Title/position: Regional Supervisor. Department: Operations. Employee: M.
+Task: Training new hires MA, PC, and floats. Title/position: Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Weekly office visit. Title/position: Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Initial address of patient complaints. Title/position: Regional Supervisor. Department: Operations. Employee: V, M.
+Task: Complete Monthly Employee Audits. Title/position: Regional Supervisor. Department: Operations. Employee: V,M.
+Task: Complete Quarterly Employee Reviews. Title/position: Regional Supervisor. Department: Operations.
+Task: Inventory - MA/PC will order, but approval through supervisor in Hybrent . Title/position: Regional Supervisor. Department: Operations. Employee: T,C,M.
+Task: Complete PC/MA chart reviews - New patients. Title/position: Regional Supervisor. Department: Operations.
+Task: Ensure PC/MAs complete task on Chrono / PC channel. Title/position: Regional Supervisor. Department: Operations. Employee: M,T,C.
+Task: Complete patient check in. Title/position: Practice Coordinator. Department: Operations.
+Task: Address patient requests while in office. Title/position: Practice Coordinator. Department: Operations.
+Task: Ensure insurance information is verified and correct. Title/position: Practice Coordinator. Department: Operations.
+Task: Schedule patient appointments. Title/position: Practice Coordinator. Department: Operations.
+Task: Collect patient payments for good and services. Title/position: Practice Coordinator. Department: Operations.
+Task: Ensure accuracy of patient chart. Title/position: Practice Coordinator. Department: Operations.
+Task: Monitor orders of shoes/inserts and notify patients of arrival. Title/position: Practice Coordinator. Department: Operations.
+Task: Monitor office email. Title/position: Practice Coordinator. Department: Operations.
+Task: Retrieve and scan office email. Title/position: Practice Coordinator. Department: Operations.
+Task: Complete and scan end of day log. Title/position: Practice Coordinator. Department: Operations.
+Task: Send end of day email to Supervisor, RM & VP. Title/position: Practice Coordinator. Department: Operations.
+Task: Complete tasks in Chrono and Google. Title/position: Practice Coordinator. Department: Operations.
+Task: Set up for in office procedures. Title/position: Medical Assistant. Department: Operations.
+Task: Maintain x-ray assistant licensure. Title/position: Medical Assistant. Department: Operations.
+Task: Set up needed equipment for appointments. Title/position: Medical Assistant. Department: Operations.
+Task: Sterilize instruments. Title/position: Medical Assistant. Department: Operations.
+Task: Maintain autoclave per manufacturer recommendations. Title/position: Medical Assistant. Department: Operations.
+Task: Turn over exam rooms . Title/position: Medical Assistant. Department: Operations.
+Task: Complete Inventory and enter supply orders . Title/position: Medical Assistant. Department: Operations.
+Task: Assist with fitting DME, inserts and shoes. Title/position: Medical Assistant. Department: Operations.
+Task: Verify patient information is complete and correct. Title/position: Medical Assistant. Department: Operations.
+Task: Ensure exam rooms are fully stocked . Title/position: Medical Assistant. Department: Operations.
+Task: Clean and maintain office equipment, notify Supervisor of any repairs needed. Title/position: Medical Assistant. Department: Operations.
+Task: Place orders for orthotics/shoes. Title/position: Medical Assistant. Department: Operations.
+Task: Ensure all consents are complete. Title/position: Medical Assistant. Department: Operations.
+Task: Assisting staff with Hybrent - placing and receiving orders, log in/password issues. Title/position: Supply Chain Manager. Department: Operations.
+Task: Review item requests monthly. Title/position: Supply Chain Manager. Department: Operations.
+Task: Order and distributing Marketing supplies. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.
+Task: Maintaing ordering systems and accounts - Hybrent, McKesson, Staples, Amazon. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.
+Task: Manage lab and pathology accounts and access - LabCorp, Quest, Bako. Title/position: Supply Chain Manager. Department: Operations.
+Task: Answer staff questions related to ordering lab supplies. Title/position: Supply Chain Manager. Department: Operations.
+Task: Order new instrumetns or arrange repair . Title/position: Supply Chain Manager. Department: Operations.
+Task: Coordinate replacing or repairing dremels and autoclaves. Title/position: Supply Chain Manager. Department: Operations.
+Task: Facilitate returns of faulty DME or supplies. Title/position: Supply Chain Manager. Department: Operations.
+Task: Managing distribution of medications on back order. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.

@@ -1,0 +1,603 @@
+
+=== Sheet: COMPOSITE OF ALL ===
+Task: Help Desk - Freshdesk ticketing system (x-ray and IT troubleshooting). Title/position: IT - all personnel. Department: IT.
+Task: Conversational and generative AI - database and learning management. Title/position: Director - IT. Department: IT.
+Task: DrChrono product owner. Title/position: EMR Manager. Department: IT.
+Task: EMR integrations (Nimblr.ai, etc.). Title/position: EMR Manager. Department: IT.
+Task: Programming - printers, Echo dots, alarm system. Title/position: IT Installation Coordinator. Department: IT.
+Task: Installation - all IT equipment in new and integration offices, x-ray machine. Title/position: IT Installation Coordinator. Department: IT.
+Task: Onsite hardware troubleshooting. Title/position: IT Installation Coordinator. Department: IT.
+Task: Signature Satori product owner (Rippling workflow). Title/position: IT Manager. Department: IT.
+Task: Google Workspace product owner. Title/position: IT Manager. Department: IT.
+Task: Doctor orientation - Google Chat and Drives. Title/position: IT Manager. Department: IT.
+Task: RPass product owner. Title/position: Director - IT. Department: IT.
+Task: Ubiquiti network product owner and monitoring. Title/position: IT Manager. Department: IT.
+Task: Ordering - computers/laptops, tablets, headsets, printers, scanners, phones, alarm system, Echo dots, etc.. Title/position: IT Manager. Department: IT.
+Task: Programming - computers/laptops, tablets, scanners, phones, network equipment. Title/position: IT Manager. Department: IT.
+Task: Rippling MDM product owner. Title/position: IT Manager. Department: IT.
+Task: Onsip product owner. Title/position: Telecommunications Coordinator. Department: IT.
+Task: Ring product owner (Rippling workflow). Title/position: Telecommunications Coordinator. Department: IT.
+Task: Track trends in patient satisfaction/complaints. Title/position: VP - Staff Operations. Department: Operations.
+Task: Communicate protocol and procedures changes to managers, supervisors and staff. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Adjust physician schedules/breaks. Title/position: VP - Staff Operations. Department: Operations.
+Task: Resolve interpersonal issues with doctors and staff. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Work with HR / Billing / Call Center with updates/suggestions. Title/position: VP - Staff Operations. Department: Operations. Employee: VP Ops.
+Task: Coordinate new physician/office schedules. Title/position: VP - Staff Operations. Department: Operations.
+Task: Develop and track QA/PI measures R/T operations. Title/position: VP - Staff Operations. Department: Operations.
+Task: Monitor and address staffing needs. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure Policies and Protocols are updated. Title/position: VP - Staff Operations. Department: Operations.
+Task: Performance Reviews of Regional Managers. Title/position: VP - Staff Operations. Department: Operations.
+Task: Facilitate positive office culture. Title/position: VP - Staff Operations. Department: Operations.
+Task: Respond to general inquiry emails. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure effective onboarding and continual education programs for staff. Title/position: VP - Staff Operations. Department: Operations.
+Task: Train/Oversee Regional Managers. Title/position: VP - Staff Operations. Department: Operations.
+Task: Enhance office profitability. Title/position: VP - Staff Operations. Department: Operations.
+Task: Ensure staff at new sites are ready for open. Title/position: VP/Regional Manager. Department: Operations. Employee: Site Ops.
+Task: Follow up on patient complaints/grievances. Title/position: VP/Regional Manager. Department: Operations. Employee: Regional Manager.
+Task: Respond to questions in Management Spaces. Title/position: VP/Regional Manager. Department: Operations.
+Task: Communicate supply chain issues. Title/position: VP/Regional Manager. Department: Operations.
+Task: Decisions R/T staff terminations. Title/position: VP/Regional Manager. Department: Operations. Employee: V, M.
+Task: Site ops issues added to Asana. Title/position: VP/Regional Manager. Department: Operations. Employee: V.
+Task: Staffing complaints with office / protocols. Title/position: VP/Regional Manager. Department: Operations. Employee: M,C,T.
+Task: Review Dr Chrono schedule - ensure proper input staff. Title/position: Regional Manager. Department: Operations. Employee: V.
+Task: Bank runs as needed. Title/position: Regional Manager. Department: Operations. Employee: Supervisor.
+Task: Monthly office visits. Title/position: Regional Manager. Department: Operations.
+Task: Inventory - MA/PC will assess but RM will place Amazon orders. Title/position: Regional Manager. Department: Operations.
+Task: Complete Monthly Supervisor Reviews. Title/position: Regional Manager. Department: Operations. Employee: V,M.
+Task: Ensure Supervisors complete Asana tasks and employee audits. Title/position: Regional Manager. Department: Operations.
+Task: Maintain open communication with physicians. Title/position: Regional Manager. Department: Operations.
+Task: Quarterly reviews for Supervisors. Title/position: Regional Manager. Department: Operations.
+Task: Train/Oversee Supervisors. Title/position: Regional Manager. Department: Operations.
+Task: Ensure offices have marketing supplies. Title/position: Regional Manager. Department: Operations. Employee: Supervisor.
+Task: Make schedule for Supervisors/Floats. Title/position: Regional Manager. Department: Operations.
+Task: Provide coverage for staff as needed. Title/position: Regional Manager/Regional Supervisor. Department: Operations.
+Task: 2nd Interviews. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: V.
+Task: Staff write ups. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: M,V.
+Task: Make schedule for staffing, dealing with call outs, coverage for office,vacations. Title/position: Regional Manager/Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Address staff issues and questions. Title/position: Regional Manager/ Regional Supervisor. Department: Operations. Employee: Supervisor.
+Task: DME returns or defective DME. Title/position: Regional Supervisor. Department: Operations. Employee: M.
+Task: Training new hires MA, PC, and floats. Title/position: Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Weekly office visit. Title/position: Regional Supervisor. Department: Operations. Employee: V,M,T,C.
+Task: Initial address of patient complaints. Title/position: Regional Supervisor. Department: Operations. Employee: V, M.
+Task: Complete Monthly Employee Audits. Title/position: Regional Supervisor. Department: Operations. Employee: V,M.
+Task: Complete Quarterly Employee Reviews. Title/position: Regional Supervisor. Department: Operations.
+Task: Inventory - MA/PC will order, but approval through supervisor in Hybrent . Title/position: Regional Supervisor. Department: Operations. Employee: T,C,M.
+Task: Complete PC/MA chart reviews - New patients. Title/position: Regional Supervisor. Department: Operations.
+Task: Ensure PC/MAs complete task on Chrono / PC channel. Title/position: Regional Supervisor. Department: Operations. Employee: M,T,C.
+Task: Complete patient check in. Title/position: Practice Coordinator. Department: Operations.
+Task: Address patient requests while in office. Title/position: Practice Coordinator. Department: Operations.
+Task: Ensure insurance information is verified and correct. Title/position: Practice Coordinator. Department: Operations.
+Task: Schedule patient appointments. Title/position: Practice Coordinator. Department: Operations.
+Task: Collect patient payments for good and services. Title/position: Practice Coordinator. Department: Operations.
+Task: Ensure accuracy of patient chart. Title/position: Practice Coordinator. Department: Operations.
+Task: Monitor orders of shoes/inserts and notify patients of arrival. Title/position: Practice Coordinator. Department: Operations.
+Task: Monitor office email. Title/position: Practice Coordinator. Department: Operations.
+Task: Retrieve and scan office email. Title/position: Practice Coordinator. Department: Operations.
+Task: Complete and scan end of day log. Title/position: Practice Coordinator. Department: Operations.
+Task: Send end of day email to Supervisor, RM & VP. Title/position: Practice Coordinator. Department: Operations.
+Task: Complete tasks in Chrono and Google. Title/position: Practice Coordinator. Department: Operations.
+Task: Set up for in office procedures. Title/position: Medical Assistant. Department: Operations.
+Task: Maintain x-ray assistant licensure. Title/position: Medical Assistant. Department: Operations.
+Task: Set up needed equipment for appointments. Title/position: Medical Assistant. Department: Operations.
+Task: Sterilize instruments. Title/position: Medical Assistant. Department: Operations.
+Task: Maintain autoclave per manufacturer recommendations. Title/position: Medical Assistant. Department: Operations.
+Task: Turn over exam rooms . Title/position: Medical Assistant. Department: Operations.
+Task: Complete Inventory and enter supply orders . Title/position: Medical Assistant. Department: Operations.
+Task: Assist with fitting DME, inserts and shoes. Title/position: Medical Assistant. Department: Operations.
+Task: Verify patient information is complete and correct. Title/position: Medical Assistant. Department: Operations.
+Task: Ensure exam rooms are fully stocked . Title/position: Medical Assistant. Department: Operations.
+Task: Clean and maintain office equipment, notify Supervisor of any repairs needed. Title/position: Medical Assistant. Department: Operations.
+Task: Place orders for orthotics/shoes. Title/position: Medical Assistant. Department: Operations.
+Task: Ensure all consents are complete. Title/position: Medical Assistant. Department: Operations.
+Task: Assisting staff with Hybrent - placing and receiving orders, log in/password issues. Title/position: Supply Chain Manager. Department: Operations.
+Task: Review item requests monthly. Title/position: Supply Chain Manager. Department: Operations.
+Task: Order and distributing Marketing supplies. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.
+Task: Maintaing ordering systems and accounts - Hybrent, McKesson, Staples, Amazon. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.
+Task: Manage lab and pathology accounts and access - LabCorp, Quest, Bako. Title/position: Supply Chain Manager. Department: Operations.
+Task: Answer staff questions related to ordering lab supplies. Title/position: Supply Chain Manager. Department: Operations.
+Task: Order new instrumetns or arrange repair . Title/position: Supply Chain Manager. Department: Operations.
+Task: Coordinate replacing or repairing dremels and autoclaves. Title/position: Supply Chain Manager. Department: Operations.
+Task: Facilitate returns of faulty DME or supplies. Title/position: Supply Chain Manager. Department: Operations.
+Task: Managing distribution of medications on back order. Title/position: Supply Chain Manager. Department: Operations. Employee: V,M.
+Task: Review and task scanned mail to Billers (as it comes). Title/position: Communications Coordinator. Department: Communications. Non-domestic: HelloRache.
+Task: Download chrono task faxes (corresondences, EOB, EOPs) and upload to drive (daily). Title/position: Communications Coordinator. Department: Communications. Non-domestic: HelloRache.
+Task: Collect and organize case logs in the providers designated google drive folders based on MSO requirements . Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Review Asana daily for any upcoming tasks/due dates and notify appropriate parties (i.e. Jessica B. for TX tasks and Jessica T. for FL or general tasks).. Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Import documents, provider identifiers and demographics in google drive folders as well as asana. Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Complete malpratice applications for new providers. Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Complete pdf & spreadsheet applications for insurance networks. Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Update/maintain credentialing spreadsheets as providers onboard/disassociate(MFA roster, provider registration roster, etc.) . Title/position: Credentialing Coordinator. Department: Credentialing. Non-domestic: HelloRache. Employee: Blessedth Jo.
+Task: Complete TX applications for providers. Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Attest/maintain required portals for TX (CMS,PECOS,NPPES, Asana, Gainwell, Multiplan, Availity, etc.). Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Notifies credentialing coordinator/Hakky of any payments due for applications. Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Delegates/notifies credentialing assistant of new TX providers onboarding for malpratice applications. Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Update TX annual questionnaire for providers as needed / send to providers yearly in January. Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Send TX onboarding questionnaire/welcome email to new provider (cc credentialing email). Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Notify TX providers as needed for licenses expiring. Title/position: Credentialing Coordinator. Department: Credentialing. Employee: Jessica Benjamin.
+Task: Credentialing Payments (DEA, state licenses, ce broker portal, etc.). Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Virtual applications for FL providers (Parallon, MSOW,etc.). Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Train credentialing staff. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Attest/maintain required portals (CMS,PECOS,NPPES, Asana, Gainwell, Multiplan, Availity, etc.). Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Review pdf applications completed by credentialing assistant prior to submission. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Send/update FL annual questionnaire for providers. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Send FL onboarding questionnaire/welcome email to new provider. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Notify FL providers as needed for licenses expiring. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Notify credentialing dept. of updates as needed for FL & TX. Title/position: Credentialing Supervisor. Department: Credentialing. Employee: Jessica Titus.
+Task: Contacting patients to schedule surgery . Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Insurance calls for surgery benefits. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Explain surgery benefits to patients. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Obtain surgery auth. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Requesting Op reports (weekly). Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Collecting surgery deposits. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Updating surgery lists. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Inbound calls from patients to schedule surgery. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Call patients 3x, leave a vm each time and send an email after 3rd attempt. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Contacting pcp office to request pre op ppw. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Faxing pre op requirements to pcp. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Faxing ppw to facilities for surgery . Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Scheduling pre op and post op appts . Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Creating surgery flags . Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Scheduling surgery peer to peers (auth denials). Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Pre surgery info email to pts (template). Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: Patient voicemails - listen, fwd to surgery coordinator (daily). Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+
+Task: Confirming auths for surgery are being submitted same day benefits are checked. Title/position: Surgical Coordinator. Department: Surgery and Benefits. Employee: Pearl, Aixamarie, Selena.
+Task: New auth requests. Title/position: Authorizations Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Karla.
+Task: Follow up on auth status. Title/position: Authorizations Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Concepcion.
+Task: Auth denials / p2p appts. Title/position: Authorizations Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Concepcion, Karla.
+Task: Orlando / Texas Approvals. Title/position: Authorizations Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Concepcion.
+Task: Tampa / Palm Beach Approvals. Title/position: Authorizations Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Karla.
+Task: Chart flags for benefits based on sheet. Title/position: Benefits Coordinator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Rud Anne, Sheena.
+Task: Calling insurances for in-office benefits (DME). Title/position: Benefits Operator. Department: Surgery and Benefits. Non-domestic: HelloRache. Employee: Jake, Angelou.
+Task: Auditing upcoming surgeries . Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing doctors' surgery schedule . Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing surgery flags. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing  op reports are signed and in chart. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Individual meeting with surgical coordinators (monthly). Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Surgery protocol questions from staff . Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing on 'waiting on auth' - verify auth was requested or task/retask to Concepcion for auth (twice a week each region). Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing auth is submitted correctly. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Verify benefit verifications are done correctly. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Verify benefit info is in communication log/flags. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Reviewing surgery checklist is being done. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Requesting feedback from doctors about surgery and benefits candidates (once every other month). Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Training videos (coming soon). Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits. Employee: Julitza Bermudez.
+Task: Training new departmental employees. Title/position: Surgery and Benefits Manager. Department: Surgery and Benefits.
+Task: Onboarding List. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Post Job Listings. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Pre-screen questions via chat. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Approve Time Off (This also needs communicated to the regionals for coverage). Title/position: HR Assistant. Department: Human Resources. Employee: Marissa. Ratio: This also needs communicated to the regionals for coverage.
+Task: Employee and Doctors headshots - obtain, add background, upload to Rippling. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Ring Security Codes. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Insurance Logins - Avality, Oscar, Sunshine, UHC/UMR. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Hybrent Login. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Dr. Chrono Login. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Order Scrubs / white coat. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Chekr (if we do it). Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Interview Candidates . Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Hire on Rippling - Included Google Workspace Accounts. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Welcome Email. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: I-9 Paperwork & E-verify. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Enrollment Benefits. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Shopping for coverage. Title/position: HR Assistant. Department: Human Resources. Employee: Me.
+Task: Reimbursements. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Deductions. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Run Payroll. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Create Rx Pads. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Call References or past employer. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Manually enter Doctor's Pay. Title/position: HR Manager. Department: Human Resources. Employee: Me.
+Task: Dispense Keys. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Approve / Edit Time & Attendance. Title/position: HR Manager. Department: Human Resources. Employee: Both. Ratio: Needs to most likely be done daily to ensure breaks and no missed clock outs.
+Task: Apps - Nectar, Tranual, 15five. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Welcome Packages for Doctors. Title/position: HR Manager. Department: Human Resources. Employee: Both.
+Task: Offboarding list. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Offboard on Rippling. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Chrono. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Insurance Portals - Avality, Oscar, Sunshine, UHC. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Ring Code. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deactivate Hybrent. Title/position: HR Assistant. Department: Human Resources. Employee: Marissa.
+Task: Deduct for scrubs (if less than 90 days). Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Deduct for x-ray conference or exam (if less than 90 days after certification or exam). Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Deactivate any app accounts. Title/position: HR Assistant. Department: Human Resources. Employee: Ashley.
+Task: Collect Keys. Title/position: HR Assistant. Department: Human Resources. Employee: Both.
+Task: Collect Credit Card if manager. Title/position: HR Assistant. Department: Human Resources. Employee: Both.
+Task: Congratulatory communications and gifts to employees. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: Annual update of employee handbook. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: Annual update of reference manual. Title/position: HR Manager. Department: Human Resources. Employee: Ashley.
+Task: HIPAA trainings. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Biomedical waste training. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X - Ray Machine Registrations. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X - Ray Assistant Certificates. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: X-ray assistant certificate registration. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Business Tax Receipt - new and renew. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Biomedical waste permits - new and renew. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Worker comps posters. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Tangible Property Tax. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Bio Medical Waste Manifests. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Audits - x-ray machine, biomedical waste, health department. Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Sexual harassment training -- Is this compliance or HR since there's no requirement? . Title/position: Compliance Officer. Department: Compliance. Employee: Ashley.
+Task: Website design. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: SEO. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Local SEO. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: GBP profile management. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Executive support - design services for pitch decks, speeches, AV assistance, etc.. Title/position: Digital Marketing Specialist. Department: Marketing. Ratio: VP of Marketing.
+Task: Reputation management. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Social media - Instagram, Facebook, LinkedIn. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Third party review sites - healthgrades, Yelp, etc.. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Reputation Management. Title/position: Reputation Manager. Department: Marketing. Ratio: VP of Marketing.
+Task: Website development. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Website content (in conjunction with CEO). Title/position: VP - Marketing. Department: Marketing.
+Task: Google Analytics data review and management. Title/position: VP - Marketing. Department: Marketing.
+Task: Doctor to doctor network management - POPL. Title/position: VP - Marketing. Department: Marketing.
+Task: Site and doctor visits. Title/position: VP - Marketing. Department: Marketing.
+Task: Review forensics (in conjunction with operations). Title/position: QA/QI Officer. Department: Marketing. Ratio: VP of Marketing.
+Task: Photography. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Signage (internal and external). Title/position: VP - Site Operations. Department: Marketing. Ratio: VP of Marketing.
+Task: Print collateral - design. Department: Marketing. Ratio: VP of Marketing.
+Task: Print collateral - production. Title/position: VP - Marketing. Department: Marketing. Ratio: VP of Marketing.
+Task: Promotional materials - design and production. Department: Marketing. Ratio: VP of Marketing.
+Task: Swag materials - design and production. Department: Marketing. Ratio: VP of Marketing.
+Task: Branding boxes - design, production, assembly, storage, and distribution logistics. Department: Marketing. Ratio: VP of Marketing.
+Task: Events - internal (Holiday), luncheons, rep sponsorships, referring clinician dinners, etc.. Department: Marketing. Ratio: VP of Marketing.
+Task: Events - external. Department: Marketing. Ratio: VP of Marketing.
+Task: Association meetings, vendor booths, etc.. Department: Marketing. Ratio: VP of Marketing.
+Task: Sponsorships. Department: Marketing. Ratio: VP of Marketing.
+Task: Community service. Department: Marketing. Ratio: VP of Marketing.
+Task: Answering calls via designated queue(s), following script and SOP. Title/position: Call Center Representative. Department: Call Center.
+Task: Answering calls via designated queue(s), following script and SOP. Title/position: Call Center Representative - Bilingual. Department: Call Center. Employee: Anelise, Ashley, Lorell, Edzabel, Elizabeth, Katarina, Yarelis.
+Task: Contact patient to confirm patient data (demographic, insurance, PCP, pharmacy) prior to appointment. Title/position: Patient Intake Coordinator. Department: Call Center. Employee: Rachel, Hadji.
+Task: Referrals - contact patient to schedule appointment. Title/position: Patient Intake Coordinator. Department: Call Center.
+Task: Referrals - contact patient to schedule appointment. Title/position: Patient Intake Supervisor. Department: Call Center. Employee: Mary.
+Task: Oversight of patient intake coordinators, meetings and communications weekly. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Quality assurance for referral and intake process. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Quality assurance - listen in on patient intake coordinator calls. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Oversight of all call center representatives, meetings and communications weekly. Title/position: Call Center Supervisor. Department: Call Center. Employee: Yasmin.
+Task: Quality assurance - listen in on patient intake coordinator calls. Title/position: Call Center Supervisor. Department: Call Center.
+Task: Update all call center representatives with new doctors, offices, or change in schedules. Title/position: Call Center Supervisor. Department: Call Center.
+Task: Amerx - prescription faxes. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.
+Task: Patient / Physician Correspondance. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.
+Task: Priors Auths - messaging to Auths. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.
+Task: Quickbooks. Title/position: CFO. Department: Finance.
+Task: Federal tax returns and payments. Title/position: CFO. Department: Finance.
+Task: Tangible property tax filings and payments. Title/position: CFO. Department: Finance.
+Task: Sale tax filings and payments - MFA Realty - Winter Garden, LLC. Title/position: CFO. Department: Finance.
+Task: Legal - contract and lease review. Title/position: CFO. Department: Legal.
+Task: Melio payments. Title/position: CFO. Department: Finance.
+Task: Financial modeling and projections. Title/position: CFO. Department: Finance.
+Task: Budget. Title/position: CFO. Department: Finance.
+Task: Expense/Purchase Approval Process. Title/position: CFO. Department: Finance.
+Task: Pay 1099 subcontractors. Title/position: HR Manager. Department: Human Resources.
+Task: Mail out paper W2s by January 15. Title/position: HR Manager. Department: Human Resources.
+Task: Doctor hiring process, interviews, contract negotiation, etc.. Title/position: Director - Physician Recruitment.
+Task: Assist with doctor hiring process. Title/position: HR Manager. Department: Human Resources.
+Task: Doctor scheduling and PTO. Title/position: Director - Podiatry.
+Task: Managing Credentialing Coordinator . Title/position: Director - Podiatry.
+Task: Fielding associate complaints and questions, disciplinary action. Title/position: Director - Podiatry.
+Task: Ensuring associate protocols (billing, clinical) are followed. Title/position: Director - Podiatry.
+Task: Ensuring associate compliance. Title/position: Director - Podiatry.
+Task: On site meetings with doctors. Title/position: Director - Podiatry.
+Task: Associate PTO (until 7/31). Title/position: Director - Podiatry.
+Task: Following up on patient complaints concerning physicians. Title/position: Director - Podiatry.
+Task: Escalating credentialing issues to insurance or hospital system. Title/position: Director - Podiatry.
+Task: Overseeing Gemcaps (weekly meetings, quality analysis, updating SOP, meetings with Axel/Syed). Title/position: CRO.
+Task: Oversight of internal billing department. Title/position: CRO.
+Task: Claim analysis. Title/position: CRO.
+Task: Coding analysis for all associates. Title/position: CRO.
+Task: Enter collections-based income into Rippling monthly for applicable doctors. Title/position: CRO.
+Task: Quarterly meetings with associates (google meet). Title/position: CRO.
+Task: Auditing claims. Title/position: CRO.
+Task: AR Analysis. Title/position: CRO.
+Task: Overseeing patient collection process and evaluating ways to increase collections. Title/position: CRO.
+Task: Billing updates for practice. Title/position: CRO.
+Task: Insurance analysis (new insurances to accept, fee schedules, dropping insurances) and contract renegotiation. Title/position: CRO.
+Task: Insurance auditing (billing issues with specific insurances) - quarterly to ensure payers are in compliance with contract fee schedules. Title/position: CRO.
+Task: Updating drchrono templates (most up to date billing and verbiage). Title/position: CRO.
+Task: Developing new clinical protocols to increase insurance revenue. Title/position: CRO.
+Task: Oversight of credentialing department. Title/position: CRO.
+Task: Updating Benefits Sheet. Title/position: CRO.
+Task: Approving refunds to insurances. Title/position: CRO.
+Task: Communicating and following up with insurances about practice-wide billing issues (ie large scale under payments, contractural issues, etc). Title/position: CRO.
+Task: Managing insurance audits (diabetic shoes, DME). Title/position: CRO.
+Task: Managing and updating EFTs for all payers. Title/position: CRO.
+Task: Managing and updating ERA settings for all payers. Title/position: CRO.
+Task: Training new associates (drchrono, protocols), intro meetings, followups for first 6 months. Title/position: CRO.
+Task: Reviewing all claims for new docs for 1st 2 months of employment. Title/position: CRO.
+Task: Ongoing following up on clinical notes and protocols for all associates. Title/position: CRO.
+Task: Purchasing furniture from third parties (IKEA, BBB, etc.). Title/position: Supply Chain Manager.
+Task: Purchasing items from Henry Schein (autoclave, exam chairs, dremels) outside of procurement software. Title/position: Supply Chain Manager.
+Task: Facilitating RA's for such items if in need of repair - (dremel hose repair-most common issue- is usually $120 vs buying a new unit). Title/position: Supply Chain Manager.
+Task: Examination chair orders and logistics (Kano, other vendors). Title/position: Supply Chain Manager.
+Task: Creating lab accounts for new offices (Bako, Quest, Labcorp). Title/position: Supply Chain Manager.
+Task: Creating shipping accounts for offices (FedEx, UPS). Title/position: Supply Chain Manager.
+Task: Adding offices to vendor accounts (Hybrent, Anodyne, PowerSteps, FootSteps, Dr's Remedy). Title/position: Supply Chain Manager.
+Task: Ordering Cantharidin Plus. Title/position: Supply Chain Manager.
+Task: Re-Ordering of existing print material. Title/position: Supply Chain Manager.
+Task: Ordering and re-ordering prescription pads (Rxpads). Title/position: Supply Chain Manager.
+Task: Name tag orders. Title/position: Supply Chain Manager.
+Task: Apparel orders. Title/position: Supply Chain Manager.
+Task: Ordering scrubs/white coats. Title/position: Supply Chain Manager.
+Task: Warehouse inventory management. Title/position: Supply Chain Manager.
+Task: Approval of procurement software (Hybrent) orders. Title/position: Supply Chain Manager.
+Task: Adding new facilities to procurement software. Title/position: Supply Chain Manager.
+Task: Welcome packages for doctors - logistics. Title/position: Supply Chain Manager.
+Task: Mailbox access and keys. Title/position: Director - Site Operations.
+Task: Digital locks. Title/position: Director - Site Operations.
+Task: All keys for all offices. Title/position: Director - Site Operations.
+Task: Singage. Title/position: Director - Site Operations.
+Task: Stay on top of the Billers . Title/position: Billing Manager. Department: Billing.
+Task: General Biller questions/reminders/tasks of claims by email with Siegel CC'd (daily). Title/position: Billing Manager. Department: Billing.
+Task: GEMCAPS Team meetings (weekly). Title/position: Billing Manager. Department: Billing.
+Task: Billing Team Huddle meetings (weekly). Title/position: Billing Manager. Department: Billing.
+Task: Answer Level 2 Collectly Escalation messages (weekly FL and TX). Title/position: Billing Manager. Department: Billing.
+Task: Billing Coordinator Review Status in chrono. Title/position: Billing Manager. Department: Billing.
+Task: Post chrono refunds/approve voids . Title/position: Billing Manager. Department: Billing.
+Task: Send check refunds through Melio (PRN). Title/position: Billing Manager. Department: Billing.
+Task: TX Insurance Overpayment Refunds prior to 4/1/24. Title/position: Billing Manager. Department: Billing.
+Task: Handle ALL Medicare scanned mail correspondences . Title/position: Billing Manager. Department: Billing.
+Task: Waiting on Authorization - verify auth was originally requested or task/retask to Concepcion to followup (bi-weekly). Title/position: Billing Manager. Department: Billing.
+Task: Google meet with Internal Processor, Internal Support and Patient Billing Coordinators (weekly check-in). Title/position: Billing Manager. Department: Billing.
+Task: Review PIP Routine Care (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: Review PIP Appeal Denial (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Dx/Mod Claims (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Eligibility/COB claims (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP L3000 (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Misc (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Missing Auth (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Ultrasound  - uploading images & set to Pracice Reviewed / Please Appeal status (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: Incoming and Outgoing TX patient balance questions (daily). Title/position: Claims Processor . Department: Billing.
+Task: Respond to incoming patient billing tasks in Claims Processor channel (resubmissions). Title/position: Claims Processor . Department: Billing.
+Task: PC/call center questions through chat and email (daily/immediate). Title/position: Internal Billing Support . Department: Billing.
+Task: End of day questions and next day balance emails by 3pm from all PCs (daily). Title/position: Internal Billing Support . Department: Billing.
+Task: Doctor Signature Needed claims (email doctor with Siegel, Edmara, and Riana CC'd (monthly). Title/position: Internal Billing Support . Department: Billing.
+Task: Input "On Payment Plan" flags from Collectly to chrono (1st/2nd of the month). Title/position: Internal Billing Support . Department: Billing.
+Task: HG+ DME bill out tasks to doctors (PRN) . Title/position: Internal Billing Support . Department: Billing.
+Task: Run Insurance Credit Card Payments in drchrono (as it comes). Title/position: Internal Billing Support . Department: Billing.
+Task: Locate missing “Pt Checks Not Posted” - Billing Drive or from downloaded Chase Deposits (weekly - from Manager). Title/position: Internal Billing Support . Department: Billing.
+Task: Locate patient payments on Instamed and post to patient charts (weekly - FL and TX). Title/position: Internal Billing Support . Department: Billing.
+Task: Review tab of balances over $500 threshold in Collectly (monthly). Title/position: Internal Processor . Department: Billing.
+Task: Post patient checks sent by mail from drive (PRN). Title/position: Internal Processor . Department: Billing.
+Task: Assign virtual card (vpay) ins payments to Billers. Title/position: Internal Processor . Department: Billing.
+Task: Review and task scanned mail to Billers (daily). Title/position: Internal Processor . Department: Billing.
+Task: Download chrono tasked faxes (corresondences, EOB, EOPs) and upload to drive (daily). Title/position: Internal Processor . Department: Billing.
+Task: Incoming and Outgoing pt calls regarding refunds . Title/position: Internal Processor . Department: Billing.
+Task: Incoming and outgoing patient calls (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Answer transferred calls (daily - FL) . Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Outgoing calls to patients after follow up/escalated to manager (daily - FL) . Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Waiting for Patient Response Billing Status claims (bi-weekly to monthly). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Respond to patient emails (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Patient voicemails - listen, input into communication, contact patient or task to billing staff channel (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Answer Level 1 Collectly Escalation Questions (weekly - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Patient online Jotform requests (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Lawyer, Workers Comp, Auto Accident MR or Billing infor requests through email and fax (daily FL and TX) . Title/position: Medical Records Coordinator . Department: Billing.
+Task: Request op reports, add to chart documents, make billing note in claim (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Retrieve merged practice records per requests (PRN - FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: MR Voicemail line (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Waiting for Medical Records billing status (weekly FL and TX)) . Title/position: Medical Records Coordinator . Department: Billing.
+Task: Uploading op reports, making a billing note. Title/position: Medical Records Coordinator. Department: Billing. Employee: Pearl, Aixamarie, Selena.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Title/position: Add marketing sheet from Bethany.
+Title/position: Director - Research & Education.
+Title/position: Director - Integrations.
+Title/position: De Novo Site Coordinator.
+Title/position: Fellowship Director.
+Title/position: Director - Podiatry.
+Title/position: Chart Auditor.
+
+=== Sheet: Sheet5 ===
+Task: Run payroll. Current role: HR Manager. Future role: HR Manager.
+Task: Benefits open enrollment (including selection of carriers through Rippling). Current role: HR Manager. Future role: HR Manager. Oversight: CEO.
+Task: Reimbursement of company expenses. Current role: HR Manager. Future role: HR Manager. Oversight: CFO. Notes: Need a process of approval.
+Task: Job postings (management and non-management positions). Current role: HR Manager. Future role: HR Manager. Oversight: COO. Notes: Need standardized listing decriptions - Ziprecruiter, Indeed, LinkedIn.
+Task: Job interviews (non-management positions). Current role: HR Manager. Future role: HR Manager. Oversight: Regional Manager.
+Task: Sort through mail. Current role: HR Manager.
+Task: HIPAA compliance training. Current role: Compliance Officer.
+Task: Biomedical waste training. Current role: Compliance Officer.
+Task: Biomedical waste permit renewals. Current role: Compliance Officer.
+Task: Business tax receipt renewals. Current role: Compliance Officer.
+Task: X-ray machine registration renewals. Current role: Compliance Officer.
+Task: X-ray assistant certificates, renewals. Current role: Compliance Officer.
+Task: X-ray assistant certificate registration/fees and reimbursements. Current role: HR Manager.
+Task: Credentialing new doctors. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: Privileges for new doctors. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: Credentialing existing doctors. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: Privileges for existing doctors. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: Tracking doctor CME and education requirements. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: DEA renewals. Current role: Credentialing Coordinator. Oversight: CPO.
+Task: FL podiatric license renewals. Current role: Credentialing Coordinator.
+Task: Credential all new associates on insurances, Hosptials. Current role: Credentialing Coordinator.
+Task: Obtain all documents, licenses, certifications. Current role: Credentialing Coordinator.
+Task: Escalate issues to CPO. Current role: Credentialing Coordinator.
+Task: Followup with insurances and hospitals. Current role: Credentialing Coordinator.
+Task: Direct CFO to pay for any credentialing fees. Current role: Credentialing Coordinator.
+Task: Reach out to new associates for demographic data. Current role: Credentialing Coordinator.
+Task: Recredential all current associates for all insurances. Current role: Credentialing Coordinator.
+Task: Recredential group for Medicare/DMERC. Current role: Credentialing Coordinator.
+Task: Running weekly billing meetings. Current role: Billing Coordinator.
+Task: Ensuring Gemcaps receives timely response to billing inquiries (low to med priority). Current role: Billing Coordinator.
+Task: Keeping up with Pending Info Practice in drchrono. Current role: Billing Coordinator.
+Task: Obtaining Medical Records for pending claims. Current role: Billing Coordinator.
+Task: Answering billing questions from patients. Current role: Billing Coordinator.
+Task: Recording and receiving phone payments from patients via phone. Current role: Billing Coordinator.
+Task: Answering billing questions from patients on collectly. Current role: Billing Coordinator.
+Task: Responding to low to medium priority inquiries from staff. Current role: Billing Coordinator.
+Task: Escalate high priority patient issues to CRO. Current role: Billing Coordinator.
+Task: Escalate high priority Gemcaps issues to CRO. Current role: Billing Coordinator.
+Task: Escalate high priority Staff billing issues to CRO. Current role: Billing Coordinator.
+Task: Processing patient refunds via Melio. Current role: Billing Coordinator.
+Task: Processing billing related mail and directing any items to Gemcaps. Current role: Billing Coordinator.
+Task: Processing payments from mail. Current role: Billing Coordinator.
+Task: Reaching out to doctors concerning notes not signed or medical records incomplete/not yet billed. Current role: Billing Coordinator.
+Task: Following up on CRO directives to Gemcaps. Making sure they are following through. Current role: Billing Coordinator.
+Task: Firleding staff questions concerning low to medium priority billing questions (balance questions, insurance questions). Current role: Billing Coordinator.
+Task: Adjustment of claims at direction of CRO. Current role: Billing Coordinator.
+Task: Reprocessing of claims after escalation from Gemcaps. Current role: Billing Coordinator.
+Task: Uploading Butterfly IQ images to insurances (ultrasound). Current role: Billing Coordinator.
+Task: Create and update drchrono associate calendars in drchrono (needs to be precise). Current role: CTO.
+Task: Create new offices in drchrono. Set up iframe for website (needs to be precise). Current role: CTO.
+Task: Update Holly system with new associate and doctor information (our automated reminder software). Current role: CTO.
+Task: Create and update rebrandly urls for google reviews for holly, bio links, review placards. Current role: CTO.
+Task: Coordinating with drchrono about technical issues with our practice.. Current role: CTO.
+Task: Creating jotforms for various processes (evaluations, referrals, auth requests) that are used by staff. Current role: CTO.
+Task: Managing payer portals. Reaching out to payers to join portals. Current role: CTO.
+Task: Handling trademark stuff. Current role: Adam.
+Task: Sending out checks to insurances (cannot use melio for this often as it requires a physical copy of the invoice) - Riana not permitted to have access. Current role: Adam.
+Task: Responding to Ring alarms, even though this isnt my task anymore. If i didnt respond, police would show up. Current role: Adam.
+Task: Responding to urgent matters from VP of ops concerning clinics. Current role: Adam.
+Task: Train New Employees. Current role: Regional Manager.
+Task: Order Scrubs. Current role: Regional Manager.
+Task: Audit regional clinics. Current role: Regional Manager.
+Task: Covering Clinic positions if needed. Current role: Regional Manager.
+Task: Approving Employee PTO/UTO & Payroll hours. Current role: Regional Manager.
+Task: Employee Evaluations. Current role: Regional Manager.
+Task: Bi-weekly site visits. Current role: Regional Manager.
+Task: Bank Deposits. Current role: Regional Manager.
+Task: Create and update external messaging, website and print material copy (when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: GMB setup, content creation, and management (everything besides ads). Current role: CMO. Future role: CMO***. Oversight: CEO. Consultant: Utilize local keywords that are required to improve our ranking.
+Task: Create and distribute press releases. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Improve domain authority by reaching out directly as MFA representative. Future role: CMO. Oversight: CEO.
+Task: Create internal marketing handouts (content only when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Reputation management (i.e., respond to reviews, reach out to disgruntled patients directly, work with staff to resolve disputes). Current role: CMO. Oversight: CEO. Consultant: Respond to the review and then the complaint is handed off to Erika/me for resolution.
+Task: Reputation management - get doctor profiles on other sites and continuously monitor, respond to reviews, and report back negative PR - Yelp, healthgrades, vitals, RealPatientRatings, hospital affiliates sites, etc (utilize doctor bios to update). Future role: CMO. Oversight: CEO.
+Task: Update all reputation sites with current data (hours, locations, credentials, etc). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Create informational handouts, surgery packets (content only when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Create doctor bios and revise annually (content only). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Identify and secure advertising opportunities, partnerships with businesses, sports teams, and influencers. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Execute new associate onboarding regarding building brand equity: strategy, physician's duties, social photos and copy; organize visits with referring clinicians. Current role: CMO. Future role: CPO. Oversight: CEO. Consultant: Adam has requested to take this role.
+Task: Create original content for social media across all platforms. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Social media submissions (staff) - now requested through HR and dropped into a drive folder. Current role: CMO. Future role: CMO posts/HR collects. Oversight: CEO.
+Task: Social media submissions (doctors) - now requested through HR/admin and dropped into a drive folder. Current role: CMO. Future role: CMO posts, HR/admin collects. Oversight: CEO.
+Task: Doctor and staff LinkedIn accounts - setup; monitoring, request to take down if no longer an MFA employee, etc.. Current role: CMO. Future role: HR/admin. Oversight: CEO. Consultant: Becomes part of onboarding/offboarding workflows.
+Task: Written content for any policy, protocol, e-flyer, handbook, etc (as requested). Current role: CMO. Future role: CMO. Oversight: CEO. Consultant: Will continuously add to Asana project, as needed.
+
+
+Task: BILLING TO SORT THROUGH WITH RIANA.
+Task: Download chrono task faxes (corresondences, EOB, EOPs) and upload to drive (daily). Current role: yes . Oversight: Communications Coordinator.
+Task: Email op reports received from week to Billers, Elline, Pearl, and Juli - Billing Note - Op Note in Chart (every Friday). Current role: yes . Oversight: Surgery Department .
+Task: Waiting for Medical Records - tasking Elline and/or Pearl for consult notes or op reports (weekly). Current role: yes . Oversight: Surgery Department .
+Task: Waiting on Authorization - verify auth was requested or task/retask to Concepcion for auth (bi weekly). Current role: yes . Oversight: Benefits Department .
+Task: Occasional bill out tasks for DME with HG+. Current role: no . Oversight: Audits.

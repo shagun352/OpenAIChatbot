@@ -1,0 +1,11 @@
+
+=== Sheet: Texas ===
+Facility: Tops Specialty Surgical Hospital. Facility type: Hospital. Huynh: X.
+Facility: Memorial Hermann Memorial Village. Facility type: Hospital. Huynh: X.
+Facility: Memorial Hermann Memorial City. Facility type: Hospital. Huynh: X. Bajwa: X.
+Facility: Memorial Hermann Katy. Facility type: Hospital. Bajwa: X. Beckman: X.
+Facility: Memorial Hermann Cypress. Facility type: Hospital. Bajwa: X.
+Facility: Memorial Hermann Surgery Center-Katy. Facility type: ASC. Bajwa: X. Beckman: X.
+Facility: Memorial Hermann Surgery Center-Kingsland. Facility type: ASC. Bajwa: X. Beckman: X.
+Facility: Memorial Hermann Surgery Center-Park Ten. Facility type: ASC. Bajwa: X. Beckman: X.
+Facility: Memorial Hermann Rehabilitation Hospital-Katy. Facility type: Hospital. Bajwa: X. Beckman: X.

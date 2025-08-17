@@ -1,0 +1,359 @@
+{% extends 'admin_base.html' %}
+{% load static %}
+{% block title %}
+Dashboard
+{% endblock%}
+
+{% block name %}
+Dashboard
+{% endblock %}
+
+
+{% block active_tab %}
+{% with 'dashboard' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+<!-- start main content -->
+<section class="main-content">
+    <div class="dashCardsContainer">
+        <div class="dashboardCard">
+            <div class="dashCardHead">
+                <h3 class="dashCardHeading">Messages</h3>
+                <!-- <div class="dashHeaderIcons">
+                    <img src="{% static '/images/dashMsgsImg.svg' %}" alt="logo">
+                </div> -->
+            </div>
+            <p class="dashRatPriceTxt">{{ messages_data.today_messages }}<span class="ms-1 outOfTxt">/{{ messages_data.total_messages }}</span></p>
+             <div class="dashGrowDay">
+                {% load static %}
+
+                <p class="{% if messages_data.message_trend == 'up' %}dashUpGrowTxt{% elif messages_data.message_trend == 'down' %}dashDownGrowTxt{% else %}{% endif %} mb-0">
+                    {% if messages_data.message_trend == 'up' %}
+                        <img src="{% static 'images/arrow-up.svg' %}" alt="up">
+                    {% elif messages_data.message_trend == 'down' %}
+                        <img src="{% static 'images/arrow-down.svg' %}" alt="down">
+                    {% endif %}
+                    {{ messages_data.percentage_change|floatformat:1 }}%
+                </p>
+                <!-- <p class="dashCardDayTxt mb-0">from yesterday</p> -->
+            </div>
+
+        </div>
+        <div class="dashboardCard">
+            <div class="dashCardHead">
+                <h3 class="dashCardHeading">Current Cost</h3>
+                <!-- <div class="dashHeaderIcons">
+                    <img src="{% static '/images/dashCostIcon.svg' %}" alt="logo">
+                </div> -->
+            </div>
+            <p class="dashRatPriceTxt">${{total_cost.current_cost}}</p>
+            <div class="dashGrowDay">
+                {% load static %}
+                <p class="{% if total_cost.current_cost_trend == 'up' %}dashUpGrowTxt{% elif total_cost.current_cost_trend == 'down' %}dashDownGrowTxt{% else %}{% endif %} mb-0">
+                    {% if total_cost.current_cost_trend == 'up' %}
+                        <img src="{% static 'images/arrow-up.svg' %}" alt="up">
+                    {% elif total_cost.current_cost_trend == 'down' %}
+                        <img src="{% static 'images/arrow-down.svg' %}" alt="down">
+                    {% endif %}
+                    {{ total_cost.percentage_change|floatformat:1 }}%</p>
+                
+                    <!-- <p class="dashCardDayTxt mb-0">from yesterday</p> -->
+            </div>
+
+        </div>
+        <div class="dashboardCard">
+            <div class="dashCardHead">
+                <h3 class="dashCardHeading">Projected Cost</h3>
+                <!-- <div class="dashHeaderIcons">
+                    <img src="{% static '/images/dashCostIcon.svg' %}" alt="logo">
+                </div> -->
+            </div>
+            <p class="dashRatPriceTxt">${{project_cost.project_cost}}</p>
+            <div class="dashGrowDay">
+                {% load static %}
+                 <p class="{% if project_cost.project_cost_trend == 'up' %}dashUpGrowTxt{% elif project_cost.project_cost_trend == 'down' %}dashDownGrowTxt{% else %}{% endif %} mb-0">
+                    {% if project_cost.project_cost_trend == 'up' %}
+                        <img src="{% static 'images/arrow-up.svg' %}" alt="up">
+                    {% elif project_cost.project_cost_trend == 'down' %}
+                        <img src="{% static 'images/arrow-down.svg' %}" alt="down">
+                    {% endif %}
+                    {{ project_cost.percentage_change|floatformat:1 }}% </p>
+                    <!-- <p class="dashCardDayTxt mb-0">from yesterday</p> -->
+
+            </div>
+
+        </div>
+        <div class="dashboardCard">
+            <div class="dashCardHead">
+                <h3 class="dashCardHeading">Average Rating</h3>
+                <!-- <div class="dashHeaderIcons">
+                    <img src="{% static '/images/dashRatingImg.svg' %}" alt="logo">
+                </div> -->
+            </div>
+            <p class="dashRatPriceTxt">{{ rating_data.total_avg_rating }}</p>
+            <div class="dashGrowDay">
+                {% load static %}
+                <p class="{% if rating_data.rating_trend == 'up' %}dashUpGrowTxt{% elif rating_data.rating_trend == 'down' %}dashDownGrowTxt{% else %}{% endif %} mb-0">
+                    {% if rating_data.rating_trend == 'up' %}
+                        <img src="{% static 'images/arrow-up.svg' %}" alt="up">
+                    {% elif rating_data.rating_trend == 'down' %}
+                        <img src="{% static 'images/arrow-down.svg' %}" alt="down">
+                    {% endif %}
+                    {{ rating_data.percentage_change|floatformat:1 }}%</p>                   
+
+                 <!-- <p class="dashCardDayTxt mb-0">from yesterday</p> -->
+            </div>
+
+        </div>
+        <div class="dashboardCard ">
+            <div class="dashCardHead">
+                <h3 class="dashCardHeading">Active User</h3>
+                <!-- <div class="dashHeaderIcons">
+                    <img src="{% static '/images/dashActiveUsrImg.svg' %}" alt="logo">
+                </div> -->
+            </div>
+            <p class="dashRatPriceTxt">{{ users_data.total_active_users}}</p>
+            <div class="dashGrowDay">
+                {% load static %}
+                <p class="{% if users_data.active_trend == 'up' %}dashUpGrowTxt{% elif users_data.active_trend == 'down' %}dashDownGrowTxt{% else %}{% endif %} mb-0">
+                    {% if users_data.active_trend == 'up' %}
+                        <img src="{% static 'images/arrow-up.svg' %}" alt="up">
+                    {% elif users_data.active_trend == 'down' %}
+                        <img src="{% static 'images/arrow-down.svg' %}" alt="down">
+                    {% endif %}
+                    {{ users_data.percentage_change|floatformat:1 }}%</p>
+                    
+                    <!-- <p class="dashCardDayTxt mb-0">from yesterday</p> -->
+            </div>
+
+        </div>
+    </div>
+    <div class="dashboardGraph">
+
+        <!-- <img src="{% static '/images/dashGraphImg.png' %}" alt="graph"  > -->
+        <div class="chart-container" style="position: relative; width: 100%; height: 600px;padding: 23px 23px 60px;">
+            <div class="graphHeader">
+                <h4 class="fontSize24 fw500 colorBlack mb-0">Engagement History</h4>
+                <div class="toggle-buttons">
+                    <button id="daily" class="graphFilterBtn active">Daily</button>
+                    <button id="weekly" class="graphFilterBtn">Weekly</button>
+                    <button id="monthly" class="graphFilterBtn">Monthly</button>
+                    <button id="yearly" class="graphFilterBtn">Yearly</button>
+                </div>
+            </div>
+            <canvas id="engagementChart"></canvas>
+        </div>
+    </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const ctx = document.getElementById('engagementChart').getContext('2d');
+
+    // Data from Django context (ensure it's properly serialized)
+    const threadData = {{ threads|safe }};
+    if (!Array.isArray(threadData)) {
+        console.error('Thread data is not an array');
+    }
+
+    // Helper function to parse date into different time periods
+    function getPeriod(date, periodType) {
+        const d = new Date(date);
+        switch (periodType) {
+            case 'daily':
+                return d.toISOString().split('T')[0]; // YYYY-MM-DD
+            case 'weekly': {
+                const sunday = new Date(d);
+                sunday.setDate(d.getDate() - d.getDay());
+                const saturday = new Date(sunday);
+                saturday.setDate(sunday.getDate() + 6);
+                return `${sunday.toISOString().split('T')[0]} - ${saturday.toISOString().split('T')[0]}`;
+            }
+            case 'monthly':
+                return d.toLocaleString('default', { month: 'short' }); // Jan, Feb, etc.
+            case 'yearly':
+                return `${d.getFullYear()}`; // YYYY
+            default:
+                return null;
+        }
+    }
+
+    // Initialize period buckets dynamically 
+    const initializePeriods = () => {
+        const currentYear = new Date().getFullYear();
+        
+        // Get the latest year from the thread data 
+        const latestYear = Math.max(...threadData.map(thread => new Date(thread.created_at).getFullYear()), currentYear);
+
+        // Automatically extend 5 years beyond the latest year
+        const futureYears = 5;
+        const endYear = latestYear + futureYears;
+
+        return {
+            daily: {},
+            weekly: {},
+            monthly: Array.from({ length: 12 }, (_, i) => ({
+                month: new Date(0, i).toLocaleString('default', { month: 'short' }),
+                count: 0,
+            })),
+            yearly: Array.from({ length: endYear - currentYear + 1 }, (_, i) => ({
+                year: currentYear + i,
+                count: 0,
+            })),
+        };
+    };
+
+    const periods = initializePeriods();
+
+    // Process data into daily, weekly, monthly, and yearly buckets
+    threadData.forEach(thread => {
+        const { created_at } = thread;
+        const dailyPeriod = getPeriod(created_at, 'daily');
+        const weeklyPeriod = getPeriod(created_at, 'weekly');
+        const monthlyPeriod = getPeriod(created_at, 'monthly');
+        const yearlyPeriod = getPeriod(created_at, 'yearly');
+
+        // Count threads per period type
+        periods.daily[dailyPeriod] = (periods.daily[dailyPeriod] || 0) + 1;
+        periods.weekly[weeklyPeriod] = (periods.weekly[weeklyPeriod] || 0) + 1;
+
+        const monthlyIndex = periods.monthly.findIndex(item => item.month === monthlyPeriod);
+        if (monthlyIndex !== -1) {
+            periods.monthly[monthlyIndex].count += 1;
+        }
+
+        const yearlyIndex = periods.yearly.findIndex(item => item.year === parseInt(yearlyPeriod));
+        if (yearlyIndex !== -1) {
+            periods.yearly[yearlyIndex].count += 1;
+        }
+    });
+
+    // Function to generate chart data from periods
+    function generateChartData(type) {
+        if (type === 'monthly') {
+            const labels = periods.monthly.map(item => item.month);
+            const data = periods.monthly.map(item => item.count);
+            return { labels, data };
+        }
+
+        if (type === 'yearly') {
+            const labels = periods.yearly.map(item => item.year);
+            const data = periods.yearly.map(item => item.count);
+            return { labels, data };
+        }
+
+        const labels = Object.keys(periods[type]);
+        const data = labels.map(label => periods[type][label] || 0);
+        return { labels, data };
+    }
+
+    const datasets = {
+        daily: generateChartData('daily'),
+        weekly: generateChartData('weekly'),
+        monthly: generateChartData('monthly'),
+        yearly: generateChartData('yearly'),
+    };
+
+    // Initialize Chart.js
+    let engagementChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: datasets.daily.labels,
+            datasets: [{
+                label: 'Engagement History',
+                data: datasets.daily.data,
+                borderColor: '#5179B7',
+                tension: 0.3,
+                fill: false,
+            }],
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    display: false,
+                },
+                tooltip: {
+                    enabled: true,
+                    backgroundColor: 'rgba(81, 121, 183, 1)',
+                    titleColor: '#FFFFFF',
+                    bodyColor: '#FFFFFF',
+                    titleFont: {
+                        family: 'inherit',
+                        size: 15,
+                        weight: '500',
+                    },
+                    bodyFont: {
+                        family: 'inherit',
+                        size: 14,
+                        weight: 'bold',
+                    },
+                    displayColors: false,
+                    cornerRadius: 16,
+                    borderWidth: 0,
+                    padding: 10,
+                    callbacks: {
+                        label: (tooltipItem) => `${tooltipItem.raw} Threads`,
+                    },
+                },
+            },
+            scales: {
+                x: {
+                    title: {
+                        display: false,
+                        text: 'Time Period',
+                    },
+                    ticks: {
+                        color: '#888888',
+                        font: {
+                            size: 12,
+                            weight: '400',
+                            family: 'inherit',
+                        },
+                    },
+                    grid: {
+                        display: false,
+                    },
+                },
+                y: {
+                    title: {
+                        display: false,
+                        text: 'Engagement',
+                    },
+                    ticks: {
+                        color: '#888888',
+                        font: {
+                            size: 12,
+                            weight: '400',
+                            family: 'inherit',
+                        },
+                    },
+                    grid: {
+                        display: true,
+                        borderDash: [5, 5],
+                        color: 'rgba(136, 136, 136, 0.2)',
+                    },
+                },
+            },
+        },
+    });
+
+    // Event listeners for filtering data
+    document.getElementById('daily').addEventListener('click', () => updateChart('daily'));
+    document.getElementById('weekly').addEventListener('click', () => updateChart('weekly'));
+    document.getElementById('monthly').addEventListener('click', () => updateChart('monthly'));
+    document.getElementById('yearly').addEventListener('click', () => updateChart('yearly'));
+
+    function updateChart(type) {
+        engagementChart.data.labels = datasets[type].labels;
+        engagementChart.data.datasets[0].data = datasets[type].data;
+        engagementChart.update();
+
+        document.querySelectorAll('.toggle-buttons button').forEach(button => button.classList.remove('active'));
+        document.getElementById(type).classList.add('active');
+    }
+</script>
+{%endblock%}

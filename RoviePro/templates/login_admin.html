@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+
+
+{% load static %}
+{% block title %}
+Login
+{% endblock%}
+{% block content %}
+    <section class="auth-section">
+        <div class="container">
+            <div class="row ">
+                <div class="col-md-6">
+                    <div class="authLeftSection text-center">
+                        <img src="{% static '/images/authLogo.png' %}" alt="logo" class="img-fluid authLogoImg">
+                        <img src="{% static '/images/authKeyboard.png' %}" alt="logo" class="img-fluid keyBoardImg">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-container">
+                        <h3 class="fontSize28 fw600 text-center colorDarkBlack">Sign in to your Account</h3>
+                        <p class="fontSize16 fw400 text-center colorLightBlack mb-0">Enter your login details below.</p>
+                        <div class="authForm">
+                            <form action="{% url 'admin_login' %}" method="post">
+                                {% csrf_token %}
+                                <div class="form-group position-relative marginBottom">
+                                    <label class="labelTxt" for="">EMAIL</label>
+                                    <input class="inputBox {% if errors.email %} errorInput {% endif %}" oninput="clearErr('email_error')" type="email" name = "email" placeholder="Enter Email" oninput="clearError('email_error')" value="{{email}}">
+                                    {% if errors.email %}
+                                    <div id = "email_error" class="validationTxt"><img src="{% static 'images/validationIconImg.svg' %}"/> {{errors.email}}</div>
+                                    {% endif %}
+                                    <img src="{% static '/images/usernameLabel.svg' %}" alt="logo"
+                                        class="authInputIcon">
+
+                                        <div class="invalid-feedback fontSize12 fw400">
+                                            <img src="{% static '/images/validationIconImg.svg' %}" alt="validation">
+
+                                        </div>
+
+                                </div>
+                                <div class="form-group position-relative">
+                                    <label class="labelTxt" for="password">PASSWORD</label>
+                                    <input id="password"  class="inputBox  {% if errors.password %} errorInput {% endif %}" oninput="clearErr('password_error')"  type="password" name = "password" placeholder="Enter Password" oninput="clearError('password_error')" >
+                                    <img src="{% static '/images/labelLock.svg' %}" alt="logo" class="authInputIcon">
+                                    <i class="fa-regular fa-eye-slash eyeIcon" id="togglePassword" onclick="togglePasswordVisibility()"></i>
+                                    {% if errors.password %}
+                                     <div id = "password_error" class="validationTxt"><img src="{% static 'images/validationIconImg.svg' %}"/> {{errors.password}}</div>
+                                    {% endif %}
+                                </div>
+                                <a href="{% url 'forgot' %}" class="d-block text-end fontSize14 fw400 forgtPassTxt mt-2">Forgot Password</a>
+                                <button type="submit" class="authBtns">
+                                    LOGIN
+                                </button>
+
+
+<!--                                <a href="#" class="d-block text-center backBtn"> <img-->
+<!--                                        src="{% static '/images/authBackImg.svg' %}" alt="logo" class="me-2"> Back to Sign in</a>-->
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ {% endblock %}
+{% block script %}
+    <script>
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('password');
+            const eyeIcon = document.getElementById('togglePassword');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.add('fa-eye');
+                eyeIcon.classList.remove('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.add('fa-eye-slash');
+                eyeIcon.classList.remove('fa-eye');
+            }
+        }
+        </script>
+
+<script>
+    function clearErr(elmId){
+        document.getElementById(elmId).innerHTML = ""
+        if (elmId == 'password_error' ){
+         document.querySelector("input[name='password']").classList.remove('errorInput')
+        }else {
+         document.querySelector("input[name='email']").classList.remove('errorInput')
+        }
+
+    }
+</script>
+
+
+{% endblock %}

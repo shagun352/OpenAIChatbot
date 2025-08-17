@@ -1,0 +1,669 @@
+{% extends "base.html" %}
+{% load static %}
+{% load custom_filters %}
+{% block title %}Employee{% endblock %}
+
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+
+{% block content %}
+
+
+    <section class="employeeContent">
+        <div class="container-fluid">
+            <div class="emplChatLeftconatiner visibleClass">
+                <div class="history-header d-flex align-items-center justify-content-between">
+                    <h3 class="fontSize20 fw600 colorDarkBlack mb-0">History</h3>
+                    <!-- <div class="menu-dots" onclick="toggleMenu()">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div> -->
+
+                    <form method="post" action="{% url 'index' %}">
+                        {% csrf_token %}
+                        <!-- <div class="menu-popup" id="menuPopup"> -->
+                        <div class="newChatBtnContainer">
+                            <button type="submit" name="action" value="create_room" class="newChatBtn">
+                                <Img src="{% static 'images/newChatBtnImg.svg' %}"></Img>
+                                <div class="tooltip">New Chat</div>
+                            </button>
+                        </div>
+                        <!-- </div> -->
+                    </form>
+                </div>
+                <div class="empChatHistRooms">
+                    <!-- Chat Rooms List -->
+                    {% if today_rooms %}
+                    <h6 class="mt-3 fontSize16 fw400 colorDarkBlack">Today Chat</h6>
+                    {% for room in today_rooms %}
+                    <div class="chat-room ">
+                        <div>
+                            <ul class="chatHistoryLists">
+                                <li class="list-item  {% if room.id == room_id %} active{% endif %}">
+                                    <a href="?room_id={{ room.id }}" class="historyLink">
+                                        {{ room.messages.first.query}}
+                                    </a>
+                                    <!-- <button class="deleteLink" >
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </button>  -->
+                                    <div class="delLinkBtncontainer">
+                                        <button class="deleteLink">
+                                            <i class="fa-solid fa-ellipsis"></i>
+                                        </button>
+                                        <div class="dropdown">
+
+                                            <div class="dropdown-item" onclick="DeleteThread('{{room.id}}')">Delete</div>
+                                            {% if room.rating|to_int <= 0 %}
+                                            <div class="dropdown-item" data-bs-toggle="modal"
+                                                data-bs-target="#exampleModal" data-room-id="{{ room.id }}"
+                                                onclick="RatingStatus('{{ room.id }}')">Rate</div>
+                                                {% endif %}
+                                        </div>
+
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+
+                    {% if yesterday_rooms %}
+
+                    <h6 class="mt-3 fontSize16 fw400 colorDarkBlack">Yesterday Chat</h6>
+                    {% for room in yesterday_rooms %}
+                    <div class="chat-room">
+                        <div>
+                            <ul class="chatHistoryLists">
+                                <li class="list-item {% if room.id == room_id %} active{% endif %}">
+                                    <a href="?room_id={{ room.id }}" class="historyLink">
+                                        {{ room.messages.first.query}}
+                                    </a>
+                                    <div class="delLinkBtncontainer">
+                                        <button class="deleteLink">
+                                            <i class="fa-solid fa-ellipsis"></i>
+                                        </button>
+                                        <div class="dropdown">
+
+                                            <div class="dropdown-item" onclick="DeleteThread('{{room.id}}')">Delete</div>
+                                            {% if room.rating|to_int <= 0 %}
+                                            <div class="dropdown-item" data-bs-toggle="modal"
+                                                data-bs-target="#exampleModal" data-room-id="{{ room.id }}"
+                                                onclick="RatingStatus('{{ room.id }}')">Rate</div>
+                                                {% endif %}
+                                        </div>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    {% endfor %}
+
+                    {% endif %}
+
+                    {% if previous_rooms %}
+
+                    <h6 class="mt-3 fontSize16 fw400 colorDarkBlack">Previous Chat</h6>
+                    {% for room in previous_rooms %}
+                    <div class="chat-room">
+                        <div>
+                            <ul class="chatHistoryLists">
+                                <li class="list-item {% if room.id == room_id %} active{% endif %}">
+                                    <a href="?room_id={{ room.id }}" class="historyLink">
+                                        {{ room.messages.first.query}}
+                                    </a>
+                                    <div class="delLinkBtncontainer">
+                                        <button class="deleteLink">
+                                            <i class="fa-solid fa-ellipsis"></i>
+                                        </button>
+                                        <div class="dropdown">
+
+                                            <div class="dropdown-item" onclick="DeleteThread('{{room.id}}')">Delete</div>
+                                            {% if room.rating|to_int <= 0 %}
+                                            <div class="dropdown-item" data-bs-toggle="modal"
+                                                data-bs-target="#exampleModal" data-room-id="{{ room.id }}"
+                                                onclick="RatingStatus('{{ room.id }}')">Rate</div>
+                                                {% endif %}
+                                        </div>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+
+            <form method="post" action="{% url 'file-search' %}" id="searchForm">
+                {% csrf_token %}
+                <div class="chatContainer position-relative">
+                    <div class="chatBody" id="chatContainer">
+                        <h3 class="fontSize34 colorDarkBlack mb-4 fw600">Hello, <span
+                                class="colorBlue">{{request.user.first_name}} {{request.user.last_name}}!</span></h3>
+                        <div id="messagesContainer">
+                            {% for message in current_room.messages.all %}
+                            <div class="userChatMsgContainer">
+                                <div class="userChatContainer">
+                                    <p class="chatMsgPara mb-0">{{ message.query }}</p>
+                                </div>
+
+                            </div>
+                            <div class="adminChatContainer">
+                                <div class="chatAdminProImgParent">
+                                    <img src="{% static 'images/dummy.jpeg' %}" alt="user" class="chatUserProfImg">
+                                </div>
+                                <!-- <p class="adminChatMsg">{{ message.response|safe }}</p> -->
+                                <pre class="adminChatMsg">{{ message.response }}</pre>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    {% if not is_rating_done %}
+
+                    <div class="sendMsgContainer">
+                        <div class="position-relative">
+
+                            <input type="text" class="chatInputBox" placeholder="How can Rovi help you today?"
+                                name="search_query" id="searchQuery">
+                            <input type="hidden" name="room_id" value="{{ current_room.id }}">
+                            <button type="submit" class="sendMsgBtn">
+                                <img src="{% static '/images/sendMsgBtnicon.svg' %}" alt="logo" class="sendMsgIcon">
+                                <div class="loader" style="display: none;"></div>
+                            </button>
+                        </div>
+                    </div>
+
+                    {% endif %}
+
+
+                </div>
+            </form>
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const searchQueryInput = document.getElementById('searchQuery');
+                    const sendMsgBtn = document.querySelector('.sendMsgBtn');
+
+                    // Function to toggle the visibility of the send button
+                    function toggleSendMsgBtn() {
+                        if (searchQueryInput.value.trim() === '') {
+                            sendMsgBtn.style.display = 'none'; // Hide the send button
+                        } else {
+                            sendMsgBtn.style.display = 'inline-block'; // Show the send button
+                        }
+                    }
+
+                    // Prevent form submission when input is empty or just spaces
+                    searchQueryInput.addEventListener('keydown', function (event) {
+                        if (event.key === 'Enter') {
+                            // Check if the input is valid (not empty or just spaces)
+                            if (searchQueryInput.value.trim() === '') {
+                                event.preventDefault(); // Prevent the form submission
+
+                            }
+                            // Otherwise, let the form submission happen naturally
+                        }
+                    });
+
+                    // Initial state check
+                    toggleSendMsgBtn();
+
+                    // Add an input event listener to toggle the button dynamically
+                    searchQueryInput.addEventListener('input', toggleSendMsgBtn);
+                });
+            </script>
+
+
+
+
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const chatContainer = document.getElementById('chatContainer');
+                    let userScrollDisabled = false;
+
+
+
+                    function scrollToBottom() {
+                        console.log("sadasdasdasdsa")
+                            const chatContainer = document.getElementById('chatContainer');
+                            chatContainer.scrollTop = chatContainer.scrollHeight;
+                        }
+
+
+                    // Monitor user scroll
+                    chatContainer.addEventListener('scroll', function () {
+                        // Check if the user has scrolled up
+                        if (chatContainer.scrollHeight - chatContainer.scrollTop > chatContainer.clientHeight + 50) {
+                            userScrollDisabled = true; // Disable auto-scroll
+                        } else {
+                            userScrollDisabled = false; // Enable auto-scroll when near the bottom
+                        }
+                    });
+
+                    let isResponseInProgress = false;
+
+                    function toggleMenu() {
+                        const menu = document.getElementById('menuPopup');
+                        if (menu) {
+                            menu.style.display = menu.style.display === 'none' ? 'block' : 'none';
+                        }
+                    }
+
+                    // Close menu when clicking outside
+                    document.addEventListener('click', function (event) {
+                        const menu = document.getElementById('menuPopup');
+                        const menuDots = document.querySelector('.menu-dots');
+                        if (menu && !menu.contains(event.target) && !menuDots.contains(event.target)) {
+                            menu.style.display = 'none';
+                        }
+                    });
+
+                    // Handle search form submission
+                    document.getElementById('searchForm').addEventListener('submit', function (e) {
+                        e.preventDefault();
+                        if (isResponseInProgress) {
+                            // If a response is already in progress, prevent sending another request
+                            return;
+                        }
+                        const searchQuery = document.getElementById('searchQuery').value;
+                        const sendMsgBtn = document.querySelector('.sendMsgBtn');
+                        const loader = sendMsgBtn.querySelector('.loader');
+                        const roomId = document.querySelector('input[name="room_id"]').value;
+
+                        if (!searchQuery) {
+                            toastr.error("Please enter your query.");
+                            return;
+                        }
+
+                        // Disable the send button and show loader
+                        sendMsgBtn.style.display = 'none';
+                        loader.style.display = 'inline-block';
+
+                        // Clear input field
+                        document.getElementById('searchQuery').value = '';
+
+                        // User's message HTML
+                        const userMessageHTML = `
+            <div class="userChatMsgContainer">
+                <div class="userChatContainer">
+                    <p class="chatMsgPara mb-0">${searchQuery}</p>
+                </div>
+            </div>
+        `;
+                        // Append the user's message
+                        d = document.getElementById('messagesContainer').insertAdjacentHTML('beforeend', userMessageHTML);
+                        console.log(d,"dfsdfd")
+                        scrollToBottom();
+
+                        // Show the "Please wait..." message and spinner
+                        const waitMessageHTML = `
+                            <div class="adminChatContainer" id="pleaseWaitMessage">
+                                <div class="chatAdminProImgParent">
+                                    <img src="{% static 'images/dummy.jpeg' %}" alt="user" class="chatUserProfImg" style="width: 30px; height: 30px;">
+                                </div>
+                                <div class="typing-loader">
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                        `;
+                        document.getElementById('messagesContainer').insertAdjacentHTML('beforeend', waitMessageHTML);
+                        scrollToBottom();
+                        isResponseInProgress = true;
+
+                        // Prepare form data
+                        const formData = new FormData();
+                        formData.append('search_query', searchQuery);
+                        formData.append('room_id', roomId);
+                        formData.append('csrfmiddlewaretoken', document.querySelector('[name=csrfmiddlewaretoken]').value);
+
+                        // Send the request via fetch
+                        fetch('{% url "file-search" %}', {
+                            method: 'POST',
+                            body: formData,
+                        })
+                            .then(response => response.json())
+                            .then(data => {
+                                console.log(data, "ddddddddd")
+                                if (data.status === 401) {
+                                    window.location.href = '/';
+                                    return;
+                                }
+
+                                // Check if the response contains the expected data
+                                if (data && data.result && data.result.answer) {
+                                    // Remove the "Please wait..." message
+                                    const pleaseWaitMessage = document.getElementById('pleaseWaitMessage');
+                                    if (pleaseWaitMessage) {
+                                        pleaseWaitMessage.remove();
+                                    }
+
+                                    // Admin's message HTML (display the full message directly)
+                                    const adminMessageId = `adminMessage_${Date.now()}`;
+                                    const adminMessageHTML = `
+                                            <div class="adminChatContainer" id="${adminMessageId}">
+                                                <div class="chatAdminProImgParent">
+                                                    <img src="{% static 'images/dummy.jpeg' %}" alt="user" class="chatUserProfImg" style="width: 30px; height: 30px;">
+                                                </div>
+                                                <pre class="adminChatMsg">${data.result.answer}</pre>
+                                            </div>
+                                        `;
+                                    document.getElementById('messagesContainer').insertAdjacentHTML('beforeend', adminMessageHTML);
+                                    scrollToBottom();
+
+                                    // Re-enable the send button and hide loader
+                                    sendMsgBtn.style.display = 'inline-block';
+                                    loader.style.display = 'none';
+                                    isResponseInProgress = false;
+
+                                    // Update chat history (rooms)
+                                    updateChatHistory(data.result.rooms);
+                                    console.log(data, "data")
+                                    const roomId = data.result.room_id;
+                                    console.log(roomId, "rommiddd")
+                                    const currentUrl = new URL(window.location);
+                                    currentUrl.searchParams.set('room_id', roomId); // Set or update the room_id in the query string
+
+                                    // Use replaceState to update the URL without reloading the page
+                                    window.history.replaceState({}, '', currentUrl);
+
+                                } else {
+                                    console.error("Invalid response format:", data);
+                                    // Handle invalid response gracefully
+                                    const errorMessageHTML = `
+                                        <div class="adminChatContainer">
+                                            <div class="chatAdminProImgParent">
+                                                <img src="{% static 'images/dummy.jpeg' %}" alt="user" class="chatUserProfImg">
+                                            </div>
+                                            <p class="adminChatMsg">An error occurred while processing your request.</p>
+                                        </div>
+                                    `;
+                                    document.getElementById('messagesContainer').insertAdjacentHTML('beforeend', errorMessageHTML);
+                                    sendMsgBtn.style.display = 'inline-block';
+                                    loader.style.display = 'none';
+                                    isResponseInProgress = false;
+                                }
+                            })
+                            .catch(error => {
+                                console.error('Error:', error);
+
+                                // Remove the "Please wait..." message in case of error
+                                const pleaseWaitMessage = document.getElementById('pleaseWaitMessage');
+                                if (pleaseWaitMessage) {
+                                    pleaseWaitMessage.remove();
+                                }
+
+                                // Display error message from the admin
+                                const errorMessageHTML = `
+                                    <div class="adminChatContainer">
+                                        <div class="chatAdminProImgParent">
+                                            <img src="{% static 'images/dummy.jpeg' %}" alt="user" class="chatUserProfImg">
+                                        </div>
+                                        <p class="adminChatMsg">An error occurred while processing your request.</p>
+                                    </div>
+                                `;
+                                document.getElementById('messagesContainer').insertAdjacentHTML('beforeend', errorMessageHTML);
+
+                                // Re-enable the send button and hide loader
+                                sendMsgBtn.style.display = 'inline-block';
+                                loader.style.display = 'none';
+                                isResponseInProgress = false;
+                                scrollToBottom();
+                            });
+                    });
+
+                    // Update chat history
+                    function updateChatHistory(rooms) {
+                        const historyContainer = document.querySelector('.empChatHistRooms');
+                        historyContainer.innerHTML = ''; // Clear existing rooms
+
+                        // Loop through each room category (today, yesterday, previous)
+                        Object.keys(rooms).forEach(category => {
+                            const categoryRooms = rooms[category];
+
+                            if (categoryRooms.length > 0) {
+                                const categoryTitle = category.charAt(0).toUpperCase() + category.slice(1); // Capitalize category name
+
+                            const categoryHTML = `
+                            <h3 class="fontSize16 fw400 colorDarkBlack mt-3">${categoryTitle} Chat</h3>
+                            <div class="chat-rooms-category">
+                                ${categoryRooms.map(room => {
+                                    const roomRating = parseInt(room.rating, 10);
+                                    const rateOption = roomRating <= 0 ? `
+                            <div class="dropdown-item" data-bs-toggle="modal"
+                                data-bs-target="#exampleModal"
+                                data-room-id="${room.id}"
+                                onclick="RatingStatus('${room.id}')">Rate</div>
+                            ` : '';
+                                    // Check if messages exist and are non-empty
+                                    const roomMessage = room.messages.length > 0 ? room.messages[0].query : 'No messages yet';
+
+                                    return `
+                                <div class="chat-room">
+                                    <div>
+                                        <ul class="chatHistoryLists">
+                                            <li class="list-item">
+                                                <a href="?room_id=${room.id}" class="historyLink">
+                                                    ${roomMessage}
+                                                </a>
+                                                <div class="delLinkBtncontainer">
+                                                    <button class="deleteLink">
+                                                        <i class="fa-solid fa-ellipsis"></i>
+                                                    </button>
+                                                   <div class="dropdown">
+
+                                                    <div class="dropdown-item" onclick="DeleteThread('${room.id}')">Delete</div>
+                                                     ${rateOption}
+                                                </div>
+
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            `;
+                                }).join('')}
+                    </div>
+                `;
+                                historyContainer.insertAdjacentHTML('beforeend', categoryHTML);
+
+                            }
+                        });
+                    }
+                });
+
+
+            </script>
+<script>
+    // Add event listener to the deleteLink button
+    document.addEventListener('DOMContentLoaded', () => {
+    document.body.addEventListener('click', (event) => {
+        const button = event.target.closest('.deleteLink');
+
+        if (button) {
+            event.stopPropagation(); // Prevent event from propagating to document click listener
+
+            // Get the parent list item
+            const listItem = button.closest('.list-item');
+            const dropdown = listItem.querySelector('.dropdown');
+
+            if (!listItem || !dropdown) return; // Ensure elements exist
+
+            // Toggle the active class on the clicked list item
+            const isActive = listItem.classList.contains('active');
+
+            // Remove 'active' class from all list items and their dropdowns
+            document.querySelectorAll('.list-item.active').forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.dropdown')?.classList.remove('active');
+            });
+
+            // If it was not already active, activate the clicked one
+            if (!isActive) {
+                listItem.classList.add('active');
+                dropdown.classList.add('active');
+            }
+        } else {
+            // If clicking outside, remove all active dropdowns
+            document.querySelectorAll('.list-item.active').forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.dropdown')?.classList.remove('active');
+            });
+        }
+    });
+});
+
+</script>
+            <script>
+
+                function RatingStatus(roomId) {
+
+                    console.log('Room ID:', roomId);
+                }
+
+                document.addEventListener('DOMContentLoaded', function () {
+                    const modal = document.getElementById('exampleModal');
+
+                    if (modal) {
+                        // Delegate the event listener to the document for dynamically added buttons
+                        document.body.addEventListener('click', function (event) {
+                            // Check if the clicked element is the "Rate" button
+                            const button = event.target.closest('.dropdown-item[data-bs-toggle="modal"]');
+                            if (button && button.dataset.roomId) {
+                                const roomId = button.getAttribute('data-room-id'); // Get room ID
+                                console.log("Room ID passed to modal:", roomId);
+
+                                // Attach room ID to the modal's hidden input
+                                const form = modal.querySelector("form");
+                                let roomIdInput = form.querySelector("input[name='room_id']");
+                                if (!roomIdInput) {
+                                    roomIdInput = document.createElement("input");
+                                    roomIdInput.type = "hidden";
+                                    roomIdInput.name = "room_id";
+                                    form.appendChild(roomIdInput);
+                                }
+                                roomIdInput.value = roomId; // Update the hidden input with the room ID
+                            }
+                        });
+                    } else {
+                        console.error('Modal element not found!');
+                    }
+                });
+
+
+
+            </script>
+
+            <div class="modal chatRatingModal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+
+
+
+                    <div class="modal-content">
+                        <form action="{% url 'employee_thread' %}" method="post" id="ratingForm">
+                            {% csrf_token %}
+                            <div class="modal-header d-block">
+                                <h1 class="modal-title fontSize20 fw500 colorBlack text-center" id="exampleModalLabel">
+                                    Are
+                                    you sure you want to close this conversation?</h1>
+                                <p class="fontSize18 fw500 text-center colorGrey mb-0">Rate this conversation</p>
+                                <!-- <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> -->
+                            </div>
+
+                            <div class="modal-body">
+                                <div class="feedback">
+                                    <div class="rating">
+                                        <input type="radio" name="rating" id="rating-5" value="5">
+                                        <label for="rating-5"></label>
+                                        <input type="radio" name="rating" id="rating-4" value="4">
+                                        <label for="rating-4"></label>
+                                        <input type="radio" name="rating" id="rating-3" value="3">
+                                        <label for="rating-3"></label>
+                                        <input type="radio" name="rating" id="rating-2" value="2">
+                                        <label for="rating-2"></label>
+                                        <input type="radio" name="rating" id="rating-1" value="1" required>
+                                        <label for="rating-1"></label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="cancelBtn" data-bs-dismiss="modal">CANCEL</button>
+                                <button type="submit" class="submitBtn">SUBMIT</button>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+            <script>
+                function DeleteThread(threadId) {
+                    fetch(`/delete-thread/${threadId}/`, {
+                        method: 'DELETE',
+                        headers: {
+                            'X-CSRFToken': '{{ csrf_token }}',
+                            'Content-Type': 'application/json'
+                        }
+                    })
+                    .then(response => {
+                        if (response.ok) {
+                            window.location.reload();
+                        } else {
+                            alert('Failed to delete thread.');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        alert('An error occurred. Please try again.');
+                    });
+                }
+            </script>
+
+<script>
+    document.getElementById('ratingForm').addEventListener('submit', function (e) {
+        e.preventDefault(); // Prevent the default form submission behavior
+
+        const form = e.target;
+        const formData = new FormData(form);
+
+        fetch(form.action, {
+            method: 'POST',
+            headers: {
+                'X-CSRFToken': formData.get('csrfmiddlewaretoken'),
+            },
+            body: formData,
+        })
+        .then(response => response.json()) // Parse JSON response
+        .then(data => {
+            if (data.status === "success") {
+                toastr.success(data.message); // âœ… Show success message
+            } else {
+                toastr.error(data.message); // âœ… Show error message
+            }
+
+            // âœ… Reload page after 2 seconds (after message is displayed)
+            setTimeout(() => {
+                window.location.reload();
+            }, 2000);
+        })
+        .catch(error => {
+            console.error("Error:", error);
+
+
+            // âœ… Reload page after 2 seconds even on an error
+            setTimeout(() => {
+                window.location.reload();
+            }, 1500);
+        });
+    });
+</script>
+
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Verify Email
+{% endblock%}
+{% block content %}
+    <section class="auth-section">
+        <div class="container">
+            <div class="row ">
+                <div class="col-md-6">
+                    <div class="authLeftSection text-center">
+
+                            <img src="{% static '/images/authLogo.png' %}" alt="logo" class="img-fluid authLogoImg">
+
+
+                        <img src="{% static '/images/authKeyboard.png' %}" alt="logo" class="img-fluid keyBoardImg">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-container text-center">
+                        <img src="{% static '/images/authForgot.png' %}" alt="forgot" class="mb-3">
+                        <h3 class="fontSize28 fw600 text-center  colorDarkBlack">Forgot Password</h3>
+                        <p class="fontSize16 fw400 text-center colorLightBlack mb-0 descHeading">Enter the email address that  is <br> associated to your account</p>
+                        <div class="authForm">
+                            <form action="{% url 'forgot_employee' %}" method="post">
+                                {% csrf_token %}
+                                <div class="form-group position-relative ">
+                                    <label class="labelTxt" for="">EMAIL</label>
+                                    <input class="inputBox {% if errors.email %} errorInput {% endif %}"  oninput="clearErr('email_error')" type="email" name="email" placeholder="Enter Email" oninput="clearError('email_error')">
+                                    <img src="{% static '/images/usernameLabel.svg' %}" alt="logo"
+                                        class="authInputIcon">
+                                    {% if errors.email %}
+                                    <div id = "email_error" class = "validationTxt"><img src="{% static 'images/validationIconImg.svg' %}"/> {{errors.email}}</div>
+                                    {% endif %}
+                                        <div class="invalid-feedback fontSize12 fw400">
+                                            <img src="{% static '/images/validationIconImg.svg' %}" alt="validation"
+                                           >
+                                            Invalid username
+                                          </div>
+                                </div>
+
+
+                                <button type="submit" class="authBtns">
+                                    SUBMIT
+                                </button>
+                                <a href="{% url 'login_employee' %}" class="d-block text-center backBtn"> <img
+                                        src="{% static '/images/authBackImg.svg' %}" alt="logo" class="me-2"> Back to Sign in</a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<script>
+      function clearErr(elmId){
+        document.getElementById(elmId).innerHTML = ""
+        if (elmId == 'email_error' ){
+         document.querySelector("input[name='email']").classList.remove('errorInput')
+        }else {
+         document.querySelector("input[name='confirm_password']").classList.remove('errorInput')
+        }
+
+    }
+</script>
+{% endblock %}
+

@@ -1,0 +1,46 @@
+
+=== Sheet: Sheet1 ===
+Facility: Advent Hospital Carrollwood. Facility type: Hospital. System: AdventHealth. Npi: 1427068345.0. Tin/ein (tax id): 59-1113901. Address: 7171 N. Dale Mabry Hwy. City: Tampa. State: FL. Zip code: 33614.0.
+Facility: Advent Hospital Wesley Chapel. Facility type: Hospital. System: AdventHealth. Npi: 1073893020.0. Tin/ein (tax id): 20-8488713. Address: 2600 Bruce B Downs Blvd. City: Wesley Chapel. State: FL. Zip code: 33544.0.
+Facility: Largo Medical Center. Facility type: Hospital. Npi: 1144274879.0. Tin/ein (tax id): 62-1026428. Address: 201 14th St SW. City: Largo. State: FL. Zip code: 33770.0.
+Facility: Baycare Morton Plant Mease. Facility type: Hospital. System: Baycare. Npi: 1376529743.0. Tin/ein (tax id): 59-0624462. Address: 300 Pinellas Street. City: Clearwater. State: FL. Zip code: 33756.0.
+Facility: Baycare St. Joseph's Main. Facility type: Hospital. System: Baycare. Npi: 1881632818.0. Tin/ein (tax id): 59-0774199. Address: 3001 W. Martin Luther King Blvd. City: Tampa. State: FL. Zip code: 33607.0.
+Facility: Baycare St. Joseph's North. Facility type: Hospital. System: Baycare. Npi: 1457623233.0. Tin/ein (tax id): 59-0774199. Address: 4211 Van Dyke Road. City: Lutz. State: FL. Zip code: 33558.0.
+Facility: Baycare Wesley Chapel. Facility type: Hospital. System: Baycare. Npi: 1518604693.0. Tin/ein (tax id): 83-2099849. Address: 4501 Bruce B Downs Blvd. City: Wesley Chapel. State: FL. Zip code: 33544.0.
+Facility: Tampa General Hospital. Facility type: Hospital. Npi: 1235196510.0. Tin/ein (tax id): 59-3458145. Address: 1 Tampa General Circle. City: Tampa. State: FL. Zip code: 33606.0.
+Facility: Northside Hospital (HCA). Facility type: Hospital. System: HCA. Npi: 1205880945.0. Tin/ein (tax id): 61-0947837. Address: 6000 49th St N. City: St. Petersburg. State: FL. Zip code: 33709.0.
+Facility: Advent Wellswood Surgery Center. Facility type: ASC. System: AdventHealth. Npi: 1588260343.0. Tin/ein (tax id): 85-4111089. Address: 5013 N. Armenia Ave. City: Tampa. State: FL. Zip code: 33603.0.
+Facility: Bardmoor Surgery Center. Facility type: ASC. Npi: 1730500935.0. Tin/ein (tax id): 20-4385452. Address: 8787 Bryan Dairy Road. City: Seminole. State: FL. Zip code: 33777.0.
+Facility: Westchase Surgery Center. Facility type: ASC. Npi: 1285874065.0. Tin/ein (tax id): 47-3620923. Address: 10901 Sheldon Road. City: Tampa. State: FL. Zip code: 33626.0.
+Facility: Brandon Surgery Center. Facility type: ASC. Npi: 1215307012.0. Tin/ein (tax id): 47-4961128. Address: 516 Vonderburg Drive. City: Brandon. State: FL. Zip code: 33511.0.
+Facility: CASS. Facility type: ASC. Npi: 1538664644.0. Tin/ein (tax id): 59-3210851. Address: 11911 N Dale Mabry Hwy. City: Tampa. State: FL. Zip code: 33614.0.
+Facility: Midtown. Facility type: ASC. Npi: 1396796249.0. Tin/ein (tax id): 59-3210857. Address: 2727 W. Dr Martin Luther King Blvd. City: Tampa. State: FL. Zip code: 33607.0.
+Facility: ASC New Tampa. Facility type: ASC. Npi: 1144964165.0. Tin/ein (tax id): 87-1390521. Address: 18051 Highwoods Preserve Pkwy. City: Tampa. State: FL. Zip code: 33647.0.
+Facility: Medical Village Surgery Center. Facility type: ASC. Npi: 1750331500.0. Tin/ein (tax id): 27-0946506 . Address: 2333 W Hillsborough Ave. Unit, suite, etc.: Suite 120. City: Tampa. State: FL. Zip code: 33603.0.
+Facility: Long Leaf Surgery Center. Facility type: ASC. Npi: 1831525112.0. Tin/ein (tax id): 46-2421622. Address: 3010 Starkey Blvd. City: New Port Richey. State: FL. Zip code: 34655.0.
+
+
+Facility: AdventHealth East Orlando. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 7727 Lake Underhill Road. City: Orlando. State: FL. Zip code: 32822.0.
+Facility: AdventHealth Orlando. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 601 E. Rollins Street. City: Orlando. State: FL. Zip code: 32822.0.
+Facility: AdventHealth Altamonte Springs. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 601 E. Altamonte Drive. City: Altamonte Springs. State: FL. Zip code: 32701.0.
+Facility: AdventHealth Celebration. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 420 Celebration Place. City: Celebration. State: FL. Zip code: 34747.0.
+Facility: AdventHealth Kissimmee. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 2450 N. Orange Blossom Trail. City: Kissimmee. State: FL. Zip code: 34747.0.
+Facility: AdventHealth Winter Park. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-2170012. Address: 200 N. Lakemont Avenue. City: Winter Park. State: FL. Zip code: 32792.0.
+Facility: AdventHealth Apopka. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 2100 Ocoee Apopka Rd. City: Apopka. State: FL. Zip code: 32703.0.
+Facility: AdventHealth Winter Garden. Facility type: Hospital. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 2000 Fowler Grove Blvd. City: Winter Garden. State: FL. Zip code: 34787.0.
+Facility: Orlando Regional Medical Center. Facility type: Hospital. System: Orlando Health. Npi: 1184709057.0. Tin/ein (tax id): 59-1726273. Address: 52 W. Underwood Street. City: Orlando. State: FL. Zip code: 32806.0.
+Facility: Orlando Health Winnie Palmer. Facility type: Hospital. System: Orlando Health. Npi: 1184709057.0. Tin/ein (tax id): 59-1726273. Address: 83 W. Miller Street. City: Orlando. State: FL. Zip code: 32806.0.
+Facility: Orlando Health Arnold Palmer. Facility type: Hospital. System: Orlando Health. Npi: 1356694400.0. Tin/ein (tax id): 59-1726273. Address: 92 W. Miller Street. City: Orlando. State: FL. Zip code: 32806.0.
+Facility: Orlando Health Dr. P. Phillips Hospital. Facility type: Hospital. System: Orlando Health. Npi: 1043416944.0. Tin/ein (tax id): 59-1726273. Address: 9401 Turkey Lake Road. City: Orlando. State: FL. Zip code: 32819.0.
+Facility: Orlando Health Horizon West. Facility type: Hospital. System: Orlando Health. Npi: 1033475959.0. Tin/ein (tax id): 80-0764192. Address: 17000 Porter Rd. City: Winter Garden. State: FL. Zip code: 34787.0.
+Facility: Oviedo Medical Center. Facility type: Hospital. Npi: 1245785567.0. Tin/ein (tax id): 46-4660005. Address: 8300 Bug Lake Road. City: Oviedo. State: FL. Zip code: 32765.0.
+Facility: Maitland Surgery Center. Facility type: ASC. Npi: 1730401571.0. Tin/ein (tax id): 26-2389638. Address: 790 Concourse Parkway South. Unit, suite, etc.: Suite 100. City: Maitland. State: FL. Zip code: 32751.0.
+Facility: Orlando Health ACC. Facility type: ASC. System: Orlando Health. Npi: 1184709057.0. Tin/ein (tax id): 59-1726273. Address: 22 W Underwood St. City: Orlando. State: FL. Zip code: 32806.0.
+Facility: Orlando Center for Outpatient Surgery. Facility type: ASC. Npi: 1861463259.0. Tin/ein (tax id): 59-3125869. Address: 1405 S. Orange Ave. City: Orlando. State: FL. Zip code: 32806.0.
+Facility: Park Place Surgery Center. Facility type: ASC. Npi: 1306866173.0. Tin/ein (tax id): 72-1567148. Address: 2450 Maitland Center Pkwy. Unit, suite, etc.: Suite 100. City: Maitland. State: FL. Zip code: 32751.0.
+Facility: Endo Surgery Center. Facility type: ASC. Npi: 1356654510.0. Tin/ein (tax id): 27-2047909. Address: 100 N Dean Rd. City: Orlando. State: FL. Zip code: 32825.0.
+Facility: Advent East Orlando Outpatient. Facility type: ASC. System: AdventHealth. Npi: 1306938071.0. Tin/ein (tax id): 59-0724459. Address: 258 S. Chicksaw Trail. Unit, suite, etc.: Suite 100. City: Orlando. State: FL. Zip code: 32822.0.
+
+Facility: Advanced Surgery Center of Sarasota. Facility type: ASC. Npi: 1861740508.0. Tin/ein (tax id): 45-4909647. Address: 2621 Cattlemen Road. Unit, suite, etc.: Suite 100. City: Sarasota. State: FL. Zip code: 34232.0.
+Facility: Lakewood Ranch Medical Center. Facility type: Hospital. Npi: 1730179714.0. Tin/ein (tax id): 06-1719766. Address: 8330 Lakewood Ranch Blvd. City: Lakewood Ranch. State: FL. Zip code: 34202.0.
+Facility: Doctors Hospital of Sarasota. Facility type: Hospital. Npi: 1003862053.0. Tin/ein (tax id): 61-1258724. Address: 5731 Bee Ridge Road. City: Sarasota. State: FL. Zip code: 34233.0.

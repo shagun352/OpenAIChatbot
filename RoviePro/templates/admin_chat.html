@@ -1,0 +1,238 @@
+{% extends "admin_base.html" %}
+{% load custom_filters %}
+{% load static %}
+{% block title %}
+Threads
+{% endblock%}
+{% block name %}
+Threads
+{% endblock %}
+{% block active_tab %}
+{% with 'thread' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+<section class="main-content threadChatSection">
+  <div class="container-fluid pe-0">
+
+
+    <div class="adminSideChatParent d-flex">
+
+      <div class="w-100 adminChatContainer">
+        <div class="backBtnBox mt-3 ps-4">
+          <a href="{% url 'admin_threads' %}" class="backBtn">
+            <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back">
+          </a>
+          Back
+        </div>
+        <div class="adminSideChatBox">
+
+          {% for message in thread %}
+          <div class="userMsgParent">
+            <div class="user_chat_info">
+              <img class="user_prof_img" src="{% if message.user.img %} {{message.user.img.url}} {% else %} {% static 'images/default_pic.jpg' %} {% endif %}" alt="">
+              <div class="userMsgInfo">
+                <h6 class="fontSize14 fw500 colorBlack">{{message.user.first_name}}</h6>
+                <p class="user_chat_Txt">{{message.query}}</p>
+                <p class="user_time_txt">{{message.query_created_at | date:"d M, H:i"}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="botMsgParent">
+            <div class="bot_chat_info">
+              <div class="botMsgInfo">
+                <h6 class="fontSize14 fw500 colorBlack text-end">Rovi</h6>
+                <p class="bot_chat_Txt">{{message.response}}</p>
+                <p class="user_time_txt text-end">{{message.response_created_at | date:"d M, H:i"}}</p>
+              </div>
+              <div class="bot_img_box">
+                <img class="bot_prof_img" src="{% static 'images/sidebarLogo.png' %}" alt="">
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="peopleActTabBox">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane"
+              type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">People</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane"
+              type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Activity</button>
+          </li>
+
+        </ul>
+        <div class="tab-content" id="myTabContent">
+          <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab"
+            tabindex="0">
+            <h6 class="fontSize12 fw400 colorGrey">Started By</h6>
+            <div class="userInformationBox">
+              <div class="userInfoHeader">
+                <img class="userImage" src="{% static '/images/StarFilledIcon.svg' %}" alt="">
+                <div class="usrDetailsBox">
+                  <h6 class="fontSize14 fw500 colorBlack">{{unique_thread.user.first_name}}</h6>
+                  <p class="colorGrey fontSize12 fw400 mb-0">{{unique_thread.user.first_name}}
+                    {{unique_thread.user.last_name}} <span class="ms-2">{% if unique_thread.user.postion%}{{unique_thread.user.postion}}{% endif %}</span></p>
+                </div>
+
+                <a href="{% url 'view_employee' unique_thread.user.id %}" class="ms-auto"><img
+                    src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+              </div>
+
+              <div class="adminRateBox">
+                {% if unique_thread.chat_room.rating_by == 'Admin' %}
+                  <h4 class="fontSize12 fw400 colorLightGrey mb-0">Interaction <br> Performance by {{unique_thread.chat_room.rating_by}}</h4>
+                  {% elif unique_thread.chat_room.rating_by == 'Employee' %}
+                  <h4 class="fontSize12 fw400 colorLightGrey mb-0">Interaction <br> Performance by User</h4>
+                  {% else %}
+                  <h4 class="fontSize12 fw400 colorLightGrey mb-0">Interaction <br> Performance </h4>
+                  {% endif %}
+                {% if not unique_thread.chat_room.is_rating_done %}
+                  <button class="rateBtn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Rate Conversation
+                  </button>
+                {% else %}
+
+                  <div class="rateImgsBox ms-auto">
+                    {% for i in stars %}
+                      {% if i <= unique_thread.chat_room.rating|to_int %} <img
+                        src="{% static '/images/StarFilledIcon.svg' %}" alt="Filled Star">
+                        {% else %}
+                        <img src="{% static '/images/StarOutlinedIcon.svg' %}" alt="Outlined Star">
+                      {% endif %}
+                    {% endfor %}
+
+                </div>
+                {% endif %}
+
+              </div>
+
+              </div>
+              {% if not unique_thread.chat_room.interaction_feedback %}
+              <div class="adminFeedbackTxtBox">
+
+                <form method="POST" action="{% url 'admin_feedback' %}">
+                  {% csrf_token %}
+                  <input type="hidden" name="room_id" value="{{ unique_thread.chat_room.id }}">
+                <textarea class="textBox" name="feedback" rows="8" id=""
+                  placeholder="Enter here any feedback on the interaction to continue to teach and improve Rovi. Be specific.">{{request.session.feedback}}</textarea>
+                  {% if messages %}
+                  <div id="error-message" class="alert p-0">
+                      {% for message in messages %}
+                          <p class="colorRed text-danger mb-0">{{ message }}</p>
+                      {% endfor %}
+                  </div>
+
+                  <script>
+                      setTimeout(function() {
+                          document.getElementById("error-message").style.display = "none";
+                      }, 2000);  // 12000 milliseconds = 12 seconds
+                  </script>
+                  {% endif %}
+                <button class="submitBtn">SUBMIT</button>
+              </form>
+              </div>
+              {% else %}
+              <div class="adminFeedbackShowBox mt-4">
+               <h5 class="fontSize16 fw500 colorLightGrey">Feedbacks</h5>
+               <p class="fontSize14 fw400 colorBlack">{{unique_thread.chat_room.interaction_feedback}}</p>
+              </div>
+              {% endif %}
+          </div>
+          <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+            <div class="activTabBox">
+              <h4 class="fontSize12 fw400 colorLightGrey">Thread Started on</h4>
+              <p class="fontSize14 mb-0 fw500 colorBlack"> {{ unique_thread.created_at | date:"D, d M Y | h:i A" }}</p>
+            </div>
+            <div class="activTabBox">
+              <h4 class="fontSize12 fw400 colorLightGrey">Last Interacted on</h4>
+
+              <p class="fontSize14 mb-0 fw500 colorBlack">{{last_thread.response_created_at | date:"D, d M Y | h:i A"}}</p>
+
+            </div>
+            <div class="activTabBox">
+              <h4 class="fontSize12 fw400 colorLightGrey">Thread Interactions</h4>
+              <p class="fontSize14 mb-0 fw500 colorBlack">{{total_count}}</p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="modal chatRatingModal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <form action="{% url 'admin_rate_thread' %}" method="post" id="ratingForm">
+        {% csrf_token %}
+        <input type="hidden" name="room_id" value="{{ unique_thread.chat_room.id }}">
+        <div class="modal-header d-block">
+          <h1 class="modal-title fontSize20 fw500 colorBlack text-center mb-0" id="exampleModalLabel">
+            Rate this conversation</h1>
+          <!-- <p class="fontSize18 fw500 text-center colorGrey mb-0">Rate this conversation</p> -->
+          <!-- <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> -->
+        </div>
+        <div class="modal-body">
+          <div class="feedback">
+              <div class="rating">
+                  <input type="radio" name="rating" id="rating-5" value="5">
+                  <label for="rating-5"></label>
+                  <input type="radio" name="rating" id="rating-4" value="4">
+                  <label for="rating-4"></label>
+                  <input type="radio" name="rating" id="rating-3" value="3">
+                  <label for="rating-3"></label>
+                  <input type="radio" name="rating" id="rating-2" value="2">
+                  <label for="rating-2"></label>
+                  <input type="radio" name="rating" id="rating-1" value="1" required>
+                  <label for="rating-1"></label>
+              </div>
+          </div>
+      </div>
+        <div class="modal-footer">
+          <button type="button" class="cancelBtn" data-bs-dismiss="modal">CANCEL</button>
+          <button type="submit" class="submitBtn">CONFIRM</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('ratingForm').addEventListener('submit', function (e) {
+      e.preventDefault(); // Prevent the default form submission behavior
+
+      const form = e.target;
+      const formData = new FormData(form);
+
+      fetch(form.action, {
+          method: 'POST',
+          headers: {
+              'X-CSRFToken': formData.get('csrfmiddlewaretoken'),
+          },
+          body: formData,
+      })
+      .then(response => {
+          if (response.ok) {
+              // Reload the page after successful submission
+              window.location.reload();
+          } else {
+              alert('Please rate the conversation');
+          }
+      })
+      .catch(error => {
+          console.error('Error:', error);
+          alert('An error occurred. Please try again.');
+      });
+  });
+
+</script>
+
+{% endblock %}

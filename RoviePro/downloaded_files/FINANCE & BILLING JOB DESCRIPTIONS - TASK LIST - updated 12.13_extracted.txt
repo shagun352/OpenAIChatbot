@@ -1,0 +1,66 @@
+
+=== Sheet: Finance & Billing Tasks ===
+Task: Quickbooks. Title/position: CFO. Department: Finance.
+Task: Federal tax returns and payments. Title/position: CFO. Department: Finance.
+Task: Tangible property tax filings and payments. Title/position: CFO. Department: Finance.
+Task: Sale tax filings and payments - MFA Realty - Winter Garden, LLC. Title/position: CFO. Department: Finance.
+Task: Melio payments and refunds. Title/position: CFO. Department: Finance.
+Task: Financial modeling and projections. Title/position: CFO. Department: Finance.
+Task: Budget. Title/position: CFO. Department: Finance.
+Task: Expense/Purchase Approval Process. Title/position: CFO. Department: Finance.
+Task: Stay on top of the Billers . Title/position: Billing Manager. Department: Billing.
+Task: General Biller questions/reminders/tasks of claims by email with Siegel CC'd (daily). Title/position: Billing Manager. Department: Billing.
+Task: GEMCAPS Team meetings (weekly). Title/position: Billing Manager. Department: Billing.
+Task: Billing Team Huddle meetings (weekly). Title/position: Billing Manager. Department: Billing.
+Task: Answer Level 2 Collectly Escalation messages (weekly FL and TX). Title/position: Billing Manager. Department: Billing.
+Task: Billing Coordinator Review Status in chrono. Title/position: Billing Manager. Department: Billing.
+Task: Post chrono refunds/approve voids . Title/position: Billing Manager. Department: Billing.
+Task: Send check refunds through Melio (PRN). Title/position: Billing Manager. Department: Billing.
+Task: TX Insurance Overpayment Refunds prior to 4/1/24. Title/position: Billing Manager. Department: Billing.
+Task: Handle ALL Medicare scanned mail correspondences . Title/position: Billing Manager. Department: Billing.
+Task: Waiting on Authorization - verify auth was originally requested or task/retask to Concepcion to followup (bi-weekly). Title/position: Billing Manager. Department: Billing.
+Task: Google meet with Internal Processor, Internal Support and Patient Billing Coordinators (weekly check-in). Title/position: Billing Manager. Department: Billing.
+Task: Review PIP Routine Care (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: Review PIP Appeal Denial (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Dx/Mod Claims (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Eligibility/COB claims (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP L3000 (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Misc (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Missing Auth (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: PIP Ultrasound  - uploading images & set to Pracice Reviewed / Please Appeal status (FL and TX - daily). Title/position: Claims Processor . Department: Billing.
+Task: Incoming and Outgoing TX patient balance questions (daily). Title/position: Claims Processor . Department: Billing.
+Task: Respond to incoming patient billing tasks in Claims Processor channel (resubmissions). Title/position: Claims Processor . Department: Billing.
+Task: PC/call center questions through chat and email (daily/immediate). Title/position: Internal Billing Support . Department: Billing.
+Task: End of day questions and next day balance emails by 3pm from all PCs (daily). Title/position: Internal Billing Support . Department: Billing.
+Task: Doctor Signature Needed claims (email doctor with Siegel, Edmara, and Riana CC'd (monthly). Title/position: Internal Billing Support . Department: Billing.
+Task: Input "On Payment Plan" flags from Collectly to chrono (1st/2nd of the month). Title/position: Internal Billing Support . Department: Billing.
+Task: HG+ DME bill out tasks to doctors (PRN) . Title/position: Internal Billing Support . Department: Billing.
+Task: Run Insurance Credit Card Payments in drchrono (as it comes). Title/position: Internal Billing Support . Department: Billing.
+Task: Locate missing “Pt Checks Not Posted” - Billing Drive or from downloaded Chase Deposits (weekly - from Manager). Title/position: Internal Billing Support . Department: Billing.
+Task: Locate patient payments on Instamed and post to patient charts (weekly - FL and TX). Title/position: Internal Billing Support . Department: Billing.
+Task: Review tab of balances over $500 threshold in Collectly (monthly). Title/position: Internal Processor . Department: Billing.
+Task: Post patient checks sent by mail from drive (PRN). Title/position: Internal Processor . Department: Billing.
+Task: Assign virtual card (vpay) ins payments to Billers. Title/position: Internal Processor . Department: Billing.
+Task: Review and task scanned mail to Billers (daily). Title/position: Internal Processor . Department: Billing.
+Task: Download chrono tasked faxes (corresondences, EOB, EOPs) and upload to drive (daily). Title/position: Internal Processor . Department: Billing.
+Task: Incoming and Outgoing pt calls regarding refunds . Title/position: Internal Processor . Department: Billing.
+Task: Incoming and outgoing patient calls (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Answer transferred calls (daily - FL) . Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Outgoing calls to patients after follow up/escalated to manager (daily - FL) . Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Waiting for Patient Response Billing Status claims (bi-weekly to monthly). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Respond to patient emails (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Patient voicemails - listen, input into communication, contact patient or task to billing staff channel (daily - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Answer Level 1 Collectly Escalation Questions (weekly - FL). Title/position: Patient Billing Coordinator. Department: Billing.
+Task: Patient online Jotform requests (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Lawyer, Workers Comp, Auto Accident MR or Billing infor requests through email and fax (daily FL and TX) . Title/position: Medical Records Coordinator . Department: Billing.
+Task: Request op reports, add to chart documents, make billing note in claim (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Retrieve merged practice records per requests (PRN - FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: MR Voicemail line (daily FL and TX). Title/position: Medical Records Coordinator . Department: Billing.
+Task: Waiting for Medical Records billing status (weekly FL and TX)) . Title/position: Medical Records Coordinator . Department: Billing.
+Task: Uploading op reports, making a billing note. Title/position: Medical Records Coordinator. Department: Billing. Employee: Pearl, Aixamarie, Selena.
+Task: Answering billing questions from patients. Title/position: Billing Coordinator.
+Task: Escalate high priority patient issues to CRO. Title/position: Billing Coordinator.
+Task: Escalate high priority Gemcaps issues to CRO. Title/position: Billing Coordinator.
+Task: Escalate high priority Staff billing issues to CRO. Title/position: Billing Coordinator.
+Task: Recording and receiving phone payments from patients via phone. Title/position: Billing Coordinator.
+Task: Uploading Butterfly IQ images to insurances (ultrasound). Title/position: Billing Coordinator.

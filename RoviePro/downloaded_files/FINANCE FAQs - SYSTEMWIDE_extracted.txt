@@ -1,0 +1,36 @@
+
+=== Sheet: Sheet1 ===
+Department: Finance. Question: Where do I send receipts for reimbursement?. Answer: Email reimbursements@mfahealth.com if you are submitting a receipt for reimbursement. If you are sending a receipt for record purposes, you can send an email to receipts.fl@mfahealth.com for florida receipts or receipts.tx@mfahealth.com for texas receipts..
+Department: Finance. Question: Where do I send reimbursements?. Answer: reimbursements@mfahealth.com.
+Department: Finance. Question: Where do I send receipts?. Answer: What card was used? Moore Foot & Ankle - receipts.tx@mfahealth.com, All Podiatry Group - receipts.fl@mfahealth.com, MSO - receipts.mso@mfahealth.com.
+Department: Finance. Question: How long does it take to get a reimbursement?. Answer: one to two payroll cycles.
+Department: Finance. Question: What qualifies for reimbursement?. Answer: Any approved expense or mileage for business items or purposes..
+Department: Finance. Question: What is the travel policy?. Answer: If traveling over 50 miles in one direction you are able to submit your mileage for reimbursement. Overnight hotel starys are dependent on approval and distance traveled. If staying overnight you are able to submit reimbursement for up to $60 for food.the exception to this policy is X-ray Assitant Licensure conventions..
+Department: Finance. Question: How am I reimbursed for miles?. Answer: Submit the request via Rippling using the spending app..
+Department: Finance. Question: When can I ask to be reimbursed for miles or travel?. Answer: Any travel outside of the Employee’s home region that is required to perform their job duties, shall be reimbursed at the standard federal mileage rate. This reimbursement shall be considered full reimbursement for any tangible and non-tangible costs incurred to Employee as a result of driving their own personal vehicle or any other mode of transport to execute the required job duties. No additional reimbursement shall be made for tolls, gas, vehicle maintenance and repair, or any other expenses related to transport. This reimbursement shall be made via payroll within 2 payrolls of the substantiation of the mileage expense. In accordance with Company’s Accountable Plan, all expenses must be substantiated within 60 days after the expense is incurred or paid..
+Department: Finance. Question: How much is my allowance for hotel stay?. Answer: If overnight travel is required, Employee shall be allowed to charge up to $200 a night for lodging each night that travel is required.
+All lodging charges must be charged on the company card issued in Employee’s name and receipts must be submitted as per Company receipt policy.
+Overnight travel must be pre-approved by supervisor in writing and such evidence must be included with the receipt submission..
+Department: Finance. Question: How do I book a flight if I am traveling for business?. Answer: Book flight on personal card and request reimbursement through Rippling; can contact CFO for specific limits and restrictions..
+Department: Finance. Question: What is the allowance for meals when traveling for company business?. Answer: If Employee is required to travel greater than 100 miles in a day, in order to perform their job duties, they shall be allowed to charge up to $20 per meal for up to 2 meals. 
+If overnight travel is required, Employee shall be allowed to charge up to an additional $20 for breakfast for each overnight that travel is required. 
+All meal charges must be charged on the company card issued in Employee’s name and receipts must be submitted as per Company receipt policy..
+Department: Finance. Question: How much do I get reimbursed for miles?. Answer: We use the national rate for reimbursement. As of 2024 the rate is .655 per mile. This is subject to change every year. .
+Department: Finance. Question: How much CME credit do I get each year? . Answer: Each physician gets $2,000 each year for CME unless otherwise stated. The $2,000 is prorated your first year based on start date..
+Department: Finance. Question: How much CME credit do I have left? . Answer: Please contact hr@mfahealth.com or reimbursements@mfahealth.com for more information..
+Department: Finance. Question: What qualifies for CME credit?. Answer: Board dues, conference dues and related travel fees associated with the conference, professional association dues/fees, textbooks, online CME courses, BLS and ACLS courses.
+Department: Finance. Question: Does the company pay for FPMA dues?. Answer: FPMA dues must be paid by the physician. If the physician has CME monies left for the year, the receipt can be submitted via Rippling for reimbursement..
+Department: Finance. Question: Does the company pay for APMA dues?. Answer: APMA dues must be paid by the physician. If the physician has CME monies left for the year, the receipt can be submitted via Rippling for reimbursement..
+Department: Finance. Question: Does the company pay for ACFAS dues?. Answer: ACFAS dues must be paid by the physician. If the physician has CME monies left for the year, the receipt can be submitted via Rippling for reimbursement..
+Department: Finance. Question: What are non-reimbursable travel expenses?. Answer: Non-reimbursable travel expenses refer to the purchases made by an employee that will not be compensated as they do not comply with the Company’s policies/procedures. Some non-reimbursable travel expenses include but are not limited to: 
+Personal entertainment expenses such as movie rentals, experiences, etc. 
+Traffic or parking violations 
+Non-adherence to law and other policies/regulations 
+Last-minute cancellations or postponements, unless approved 
+Expenses for travel companions, unless pre-approved 
+Lost or stolen personal/work items 
+Damage or destruction of personal property
+Wear and tear incurred on any personal property
+Travel insurance costs 
+Expenses due to personal choices 
+Any expenses that are not approved by the Company or do not fall under the Company’s travel policy for Employees .

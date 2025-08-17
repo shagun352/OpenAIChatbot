@@ -1,0 +1,123 @@
+Name, Extension(s), Failover, E911 enabled, E911 location
+Dr Siegel, x7025, n/a, N, n/a
+Billing Manager - Riana, x7003, n/a, Y, Lutz Office
+Lutz, x7029, (Voice Mailbox) Lutz Office Voicemail, Y, Lutz Office
+Doc - Tampa Zuri, x7004, n/a, N, n/a
+Doc - Tampa Baker, x7005, n/a, N, n/a
+St. Pete, x7001, (Voice Mailbox) Tampa Office Voicemail, Y, Tampa MLK
+Brandon, x7011, (Voice Mailbox) Brandon Office Voicemail, Y, Brandon Office
+Surgery - Tampa, x7057, (Voice Mailbox) Surgery Tampa Voicemail, N, n/a
+Overflow, x7012, (Voice Mailbox) Overflow, N, n/a
+Spanish - Call Center, x7002, n/a, N, n/a
+Casselberry, x7023, (Voice Mailbox) Casselberry Office Voicemails, Y, Casselberry Location
+Doc - Winter Garden, x7024, n/a, N, n/a
+Doc - Lutz MFA, x7026, n/a, N, n/a
+Winter Garden, x7041, (Voice Mailbox) Winter Garden Office Voicemails, Y, Winter Garden Location
+VP of Ops - Erika C., x7021 x7069, (Voice Mailbox) Erika Correa - VP of Ops, Y, Erika Home
+Doc - Casselberry, x7070, n/a, N, n/a
+Largo, x7008, (Voice Mailbox) Largo Office Voicemails, Y, Largo Location
+Tampa Regional - Abby, x7013, n/a, Y, MLK Location
+Call Center Manager - Vanessa H., x7015, n/a, Y, Tampa Habana
+Clinical Coordinator - Ira, x7071, (Voice Mailbox) Clinical Coordinator Voicemail, Y, MLK Location
+Westchase, x7009, (Voice Mailbox) Westchase Office Voicemails, Y, Westchase Location
+Doc - Largo, x7027, n/a, N, n/a
+Doc - Westchase, x7028, n/a, N, n/a
+Oviedo, x7032, (Voice Mailbox) Oviedo Office Voicemail, Y, Oviedo Location
+Lake Mary, x7033, (Voice Mailbox) Lake Mary Office Voicemail, Y, Lake Mary Location
+Celebration, x7035, (Voice Mailbox) Celebration Office Voicemail, Y, Celebration Office
+Doc - Oviedo, x7036, n/a, N, n/a
+Kissimmee, x7037, (Voice Mailbox) Kissimmee Office Voicemail, Y, Kissimmee Office
+Surgical Supervisor - Juli, x7060, (Voice Mailbox) Surgery Orlando Voicemail, N, n/a
+Doc - Lutz Chiro, x7038, n/a, N, n/a
+Wesley Chapel, x7039, (Voice Mailbox) Wesley Chapel Office Voicemail, Y, Wesley Chapel Location
+Doc - Tampa Derby, x7042, n/a, N, n/a
+Doc - Lake Mary, x7043, n/a, N, n/a
+Universal, x7044, n/a, Y, Universal Location
+Doc - Celebration, x7045, n/a, N, n/a
+Orlando Regional - Vanessa G., n/a, n/a, N, n/a
+Call Center - Lorell, n/a, n/a, N, n/a
+Spanish - Lorell, n/a, n/a, N, n/a
+HR Compliance Officer, x7046, (Voice Mailbox) Compliance Voicemail, N, n/a
+Call Center - D' Anna, n/a, n/a, N, n/a
+Benefits - Rud Anne, n/a, n/a, Y, MLK Location
+Doc - Wesley Chapel, x7052, n/a, N, n/a
+Vivek Patel, x7047, (Voice Mailbox) Vivek Patel Voicemai, Y, Patel Residence
+Jupiter, x7048, (Voice Mailbox) Jupiter Office Voicemail, Y, Jupiter Location
+Doc - Kissimmee, x7049, n/a, N, n/a
+Tampa Habana, n/a, n/a, Y, Tampa Habana
+Michael Hakky, x7053, (External Phone Number) Michael Hakky - Mobile Phone, N, n/a
+Benefits - Concepcion, x7054, n/a, N, n/a
+Careers, n/a, n/a, N, n/a
+IT Manager, x7055, n/a, Y, Lutz Office
+Billing - Abigail, x7082, n/a, N, n/a
+Surgical Coordinator - Pearl, x7007, (Voice Mailbox) Surgical Coordinator - Pearl, N, n/a
+Call Center - Annieken, n/a, n/a, Y, MLK Location
+Doc - Brandon, x7058, n/a, N, n/a
+Doc - Universal, x7059, n/a, N, n/a
+Lake Nona, n/a, (Voice Mailbox) Lake Nona Voicemail, Y, Lake Nona Location
+Doc - Lake Nona, n/a, n/a, N, n/a
+Call Center - Maria, n/a, n/a, Y, MLK Location
+Spanish - Maria, n/a, n/a, Y, MLK Location
+Doc - Jupiter, x7072, n/a, N, n/a
+Call Center - Angel, n/a, n/a, N, n/a
+Benefits - Jake, n/a, n/a, N, n/a
+Online Coordinator - Hadji, n/a, n/a, N, n/a
+Doc - Habana 1, n/a, n/a, N, n/a
+Doc - Habana 2, n/a, n/a, N, n/a
+Spring Hill, x7074, (Voice Mailbox) Spring Hill Voicemail, Y, Spring Hill Location
+Doc - Spring Hill, x7088, n/a, N, n/a
+Call Center - Jonna, n/a, n/a, Y, MLK Location
+Spring TX, x7073, (Voice Mailbox) Spring TX Voicemail, Y, Spring Location
+Doc - Spring TX, x7078, n/a, N, n/a
+Call Center - Maricor, n/a, n/a, Y, MLK Location
+Bethany - VP Marketing, n/a, n/a, N, n/a
+Jalpen Patel, x7075, n/a, N, n/a
+Texas - Maricor, n/a, n/a, N, n/a
+Benefits - Angelou, n/a, n/a, Y, MLK Location
+Benefits - Ceite, n/a, n/a, N, n/a
+Call Center - Yarelis, n/a, n/a, Y, MLK Location
+Spanish - Yarelis, n/a, n/a, Y, MLK Location
+Billing Processor - Edmara, x7084, n/a, N, n/a
+Call Center - Mary S., x7083, n/a, Y, MLK Location
+Intake - Rachel, n/a, n/a, Y, Rachel Home
+Patient Billing - Jennifer, x7081, n/a, N, n/a
+Spanish - Jennifer C., x7085, n/a, N, n/a
+Credentialing - Tatiana, n/a, n/a, Y, Winter Garden Location
+Anelise V., n/a, n/a, N, n/a
+Surg. Coord. - Lea, x7086, n/a, N, n/a
+Orlando Regional - Maria F., n/a, n/a, N, n/a
+Call Center - Elizabeth N., n/a, n/a, Y, home
+Auth Coord - Karla, x7115, (Voice Mailbox) Authorizations Coordinator, Y, Lutz Office
+Winter Park, n/a, (Voice Mailbox) Winter Park Voicemail, Y, Winter Park Location
+Doc - Winter Park, x7068, n/a, N, n/a
+Doc - Post Oak, n/a, n/a, N, n/a
+Post Oak, n/a, n/a, Y, West Oaks Location
+Lake Worth, n/a, n/a, N, n/a
+Doc - Lake Worth, n/a, n/a, N, n/a
+Float - Christine H., x7146, n/a, Y, Casselberry Location
+Sarasota, n/a, n/a, N, n/a
+Medical Records - Yani, x7120, n/a, N, n/a
+Surgical Coord. - Mari, x7145, n/a, Y, Home
+Sarasota Regional - Devin, n/a, n/a, N, n/a
+Doc - Sarasota 1, n/a, n/a, N, n/a
+Doc - Sarasota 2, n/a, n/a, N, n/a
+Call Center - Yasmin, x7087, (Voice Mailbox) Call Center EN TX VM, Y, Home
+Helpdesk - Carlos, x7056, n/a, N, n/a
+Dr. Mehta, x7122, n/a, N, n/a
+Tampa Regional - Crystal, x7132, n/a, N, n/a
+Doc - Sarasota 3, x7103, n/a, N, n/a
+Billing - Rica, x7104, n/a, N, n/a
+Billing Coord. - Nicole, x7107, n/a, N, n/a
+Surgical Coord. - Danai, x7106, n/a, N, n/a
+Intake - Makia, x7109, n/a, N, n/a
+VP of Ops - Chrissy B., x7110, n/a, N, n/a
+Clinical Coordinator - Isabel, x7175, (Voice Mailbox) Clinical Coordinator - Isabel, Y, West Oaks Location
+Surgical Coord - Candace, x7162, (Voice Mailbox) Surgical Coord - Candace, N, n/a
+Auth Coord - Yadira, n/a, n/a, Y, Brandon Office
+Credentialing - Anais, n/a, n/a, N, n/a
+Spring Branch, x7147, n/a, N, n/a
+Doc - Spring Branch, x7089, n/a, N, n/a
+Pleasant Hill, x7148, n/a, N, n/a
+Doc - Pleasant Hill, x7090, n/a, N, n/a
+Rubi Moya, x7180, n/a, N, n/a
+Alissa - Claims Processor, n/a, n/a, N, n/a

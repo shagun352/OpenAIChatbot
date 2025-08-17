@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+{% load static %}
+{% load custom_filters %}
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock%}</title>
+    <link rel="icon" type="image/x-icon" href="{% static '/images/sidebarLogo.png' %}">
+    <!-- Corrected the static file link syntax -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Radio+Canada:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"> -->
+    <!-- bootstrap link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    {% block content %}
+    {% endblock %}
+    <!-- bootstrap script -->
+    {% block script %}
+
+    {% if request.user.is_authenticated %}
+
+    <header class="header-section employeeHeader">
+        {% if request.path == '/index/' %}
+        <button class="sidebarToggleBTn  me-2" style="display: none;">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        {% endif %}
+
+
+        <a href="{% url 'new_employee_chat' %}">
+            <img src="{% static '/images/authLogo.png' %}" alt="logo" class="emplHeadLogoImg">
+        </a>
+
+        <h4 class="mb-0 fontSize24 fw600 headHeading"> {% block name %}
+            {% endblock %}</h4>
+
+        <div class="notificationProfile">
+
+            <form method="post" action="{% url 'read_or_not' %}">
+                {% csrf_token %}
+                <button type="submit" class="headerNotify position-relative">
+                    <img src="{% static 'images/notificationBell.svg' %}" alt="bell">
+
+                    {% if notification and not notification.is_notification_read_employee %}
+                    <img src="{% static 'images/notificationCircel.svg' %}" alt="bell" class="notifCircelImg">
+                    {% endif %}
+                </button>
+            </form>
+
+
+
+
+            <div class="dropdown headProDropdown">
+                <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <div class="headProfContainer">
+                        <!-- Display user profile image -->
+
+                        <!-- <img src="{% if request.user.img %}{{ request.user.img.url }}{% else %}{% static 'images/dummy_image.jpeg' %}{% endif %}"
+                            alt="user" class="headerProfImg"> -->
+
+
+                        <div class="headProDescription">
+                            <!-- Display user name (First Name and Last Name) -->
+                            <p class="mb-0 profileName">{{ request.user.first_name }} {{ request.user.last_name }}</p>
+                            <!-- Optionally, you can display the user's bio or any other information -->
+                            <!-- <p class="mb-0 profileBio">Hey, I loved your work ...</p> -->
+                        </div>
+                    </div>
+                </button>
+                <ul class="dropdown-menu" data-bs-auto-close="outside">
+                    <li><a class="dropdown-item fw500" href="#" data-bs-toggle="modal" data-bs-target="#empProfModal">
+                            <!-- <img class="me-2"
+                                src="{% static '/images/proDropUserIcon.svg' %}" alt="user"> -->
+                            Profile
+                        </a>
+                    </li>
+                    <li><a class="dropdown-item" href="/employee_terms">
+                            <!-- <img class="me-2" src="{% static '/images/headTermsImg.svg' %}" alt="user"> -->
+                            Terms & Condition
+                        </a>
+                    </li>
+                    <li><a class="dropdown-item" href="/employee_privacy">
+                            <!-- <img class="me-2" src="{% static '/images/headPrivacyImg.svg' %}" alt="user"> -->
+                            Privacy Policy
+                        </a>
+                    </li>
+                    <li><a class="dropdown-item" href="/employee_contact">
+                            <!-- <img class="me-2"
+                                src="{% static '/images/headContactImg.svg' %}" alt="user"> -->
+                            Contact Us
+                        </a>
+                    </li>
+                    <li><a class="dropdown-item" href="/employee_logout">
+                            <!-- <img class="me-2"
+                                src="{% static '/images/headLogoutImg.svg' %}" alt="user"> -->
+                            Log Out
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </header>
+    <!-- Button trigger modal -->
+
+    <!-- Modal -->
+    <div class="modal empPorfModal fade" id="empProfModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header d-block position-relative">
+                    <h1 class="text-center fontSize20 fw500 mb-0" id="exampleModalLabel">Profile</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center profImgNameBox mb-5">
+                        <img class="empViewProfImg"
+                            src="{% if request.user.img %}{{request.user.img.url}} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}"
+                            alt="user">
+                        <h3 class="fontSize24 fw500 colorDarkBlack">{{request.user.first_name}}
+                            {{request.user.last_name}}</h3>
+                    </div>
+                    <div class="empProfInfoBox">
+                        <ul>
+                            <li class="list-item">
+                                <h4 class="fontSize14 fw400 colorGrey">Email Address</h4>
+                                <p class="fontSize16 fw400 colorDarkBlack">{{request.user.email}}</p>
+                            </li>
+                            <li class="list-item">
+                                <h4 class="fontSize14 fw400 colorGrey">Phone Number</h4>
+                                <p class="fontSize16 fw400 colorDarkBlack">
+                                    +{{request.user.country_code}}-{{request.user.phone_number}}</p>
+                            </li>
+                            <li class="list-item">
+                                <h4 class="fontSize14 fw400 colorGrey">Position</h4>
+                                <p class="fontSize16 fw400 colorDarkBlack">{{request.user.postion}}</p>
+                            </li>
+                            <li class="list-item">
+                                <h4 class="fontSize14 fw400 colorGrey">Location</h4>
+                                <p class="fontSize16 fw400 colorDarkBlack">{{request.user.location}}</p>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+                <!-- <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div> -->
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Load Toastr -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+    <script>
+        function digitValidate(input) {
+            // Allow only digits
+            input.value = input.value.replace(/\D/g, '');
+
+            // Move to the next input if the current input is filled
+            if (input.value.length === 1) {
+                const nextInput = input.nextElementSibling;
+                if (nextInput) {
+                    nextInput.focus();
+                }
+            }
+        }
+
+
+
+        function tabChange(event, index) {
+            const inputs = document.querySelectorAll('.otp-input');
+
+            // Check if backspace is pressed
+            if (event.key === 'Backspace' && inputs[index - 1].value === '') {
+                const prevInput = inputs[index - 2];
+                if (prevInput) {
+                    prevInput.focus();
+                }
+            }
+        }
+
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const toggleButton = document.querySelector('.sidebarToggleBTn');
+            const chatContainer = document.querySelector('.emplChatLeftconatiner');
+            const visibleClass = 'is-visible'; // Class to show the container
+
+            // Toggle class when clicking the toggle button
+            toggleButton.addEventListener('click', function (event) {
+                event.stopPropagation(); // Prevent the click from propagating to the document
+                chatContainer.classList.toggle(visibleClass);
+            });
+
+            // Hide the container when clicking outside of it
+            document.addEventListener('click', function (event) {
+                if (!chatContainer.contains(event.target) && event.target !== toggleButton) {
+                    chatContainer.classList.remove(visibleClass);
+                }
+            });
+        });
+    </script>
+
+    {% endblock script %}
+
+
+</body>
+
+</html>

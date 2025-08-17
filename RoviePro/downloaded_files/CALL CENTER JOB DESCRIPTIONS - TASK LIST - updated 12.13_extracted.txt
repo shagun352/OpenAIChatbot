@@ -1,0 +1,16 @@
+
+=== Sheet: Call Center Tasks ===
+Task: Answering calls via designated queue(s), following script and SOP. Title/position: Call Center Representative. Department: Call Center.
+Task: Answering calls via designated queue(s), following script and SOP. Title/position: Call Center Representative - Bilingual. Department: Call Center. Employee: Anelise, Ashley, Lorell, Edzabel, Elizabeth, Katarina, Yarelis.
+Task: Contact patient to confirm patient data (demographic, insurance, PCP, pharmacy) prior to appointment. Title/position: Patient Intake Coordinator. Department: Call Center. Employee: Rachel, Hadji.
+Task: Referrals - contact patient to schedule appointment. Title/position: Patient Intake Coordinator. Department: Call Center.
+Task: Referrals - contact patient to schedule appointment. Title/position: Patient Intake Supervisor. Department: Call Center. Employee: Mary.
+Task: Oversight of patient intake coordinators, meetings and communications weekly. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Quality assurance for referral and intake process. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Quality assurance - listen in on patient intake coordinator calls. Title/position: Patient Intake Supervisor. Department: Call Center.
+Task: Oversight of all call center representatives, meetings and communications weekly. Title/position: Call Center Supervisor. Department: Call Center. Employee: Yasmin.
+Task: Quality assurance - listen in on patient intake coordinator calls. Title/position: Call Center Supervisor. Department: Call Center.
+Task: Update all call center representatives with new doctors, offices, or change in schedules. Title/position: Call Center Supervisor. Department: Call Center.
+Task: Amerx - prescription faxes. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.
+Task: Patient / Physician Correspondance. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.
+Task: Priors Auths - messaging to Auths. Title/position: Clinical Coordinator. Department: Call Center. Employee: Ira, Concepcion.

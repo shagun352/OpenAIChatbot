@@ -1,0 +1,80 @@
+{% extends "admin_base.html" %}
+{% load static %}
+{% block title %}
+Notification
+{% endblock%}
+{% block name %}
+Notification
+{% endblock %}
+{% block active_tab %}
+{% with 'thread' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+<section class="main-content ">
+    <div class="container-fluid">
+        <div class="row">
+            {% if get_all_deleted_Thread %}
+            {% for  deleted_thread in get_all_deleted_Thread %}
+            <div class="col-12">
+              <ul>
+                <li class="notification-item">
+                    <div class="notifyUsrBox position-relative">
+                        <img class="notifyUserImg" src="{% if deleted_thread.user.img %} {{deleted_thread.user.img.url}} {% endif %}" alt="">
+                        <img class="notifyInBellImg" src="{% static 'images/notfyInsidebellIcon.svg' %}" alt="">
+                    </div>
+                    <div>
+                        <h6 class="fontSize16 fw400 colorBlack mb-0"><span class="fw500">{{deleted_thread.user.first_name}}</span> has Deleted  his thread</h6>
+                        <p class="fontSize12 fw400 colorGrey mb-0">{{ deleted_thread.deleted_at|timesince }} ago</p>
+                    </div>
+                </li>
+              </ul>
+            </div>
+            {% endfor %}
+            {% else %}
+            <p class="fw600 fontSize20 text-center " style="margin-top: 50px;">There are no notifications right now</p>
+            {% endif %}
+        </div>
+    </div>
+    {% if get_all_deleted_Thread %}
+    <div class="tablePagination">
+
+      <nav aria-label="Page navigation example">
+          <ul class="pagination justify-content-center">
+
+              <!-- Previous Page -->
+              <li class="page-item {% if not get_all_deleted_Thread.has_previous %}disabled{% endif %}">
+                  <a class="page-link" href="{% if get_all_deleted_Thread.has_previous %}?page={{ get_all_deleted_Thread.previous_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}{% else %}#{% endif %}">
+                      <i class="fa-solid fa-chevron-left"></i>
+                  </a>
+              </li>
+
+              <!-- Page Numbers -->
+              {% for num in get_all_deleted_Thread.paginator.page_range %}
+                  {% if num == get_all_deleted_Thread.number %}
+                      <li class="page-item active" aria-current="page">
+                          <span class="page-link">{{ num }}</span>
+                      </li>
+                  {% else %}
+                      <li class="page-item">
+                          <a class="page-link" href="?page={{ num }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}">{{ num }}</a>
+                      </li>
+                  {% endif %}
+              {% endfor %}
+
+              <!-- Next Page -->
+              <li class="page-item {% if not get_all_deleted_Thread.has_next %}disabled{% endif %}">
+                  <a class="page-link" href="{% if get_all_deleted_Thread.has_next %}?page={{ get_all_deleted_Thread.next_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}{% else %}#{% endif %}">
+                      <i class="fa-solid fa-chevron-right"></i>
+                  </a>
+              </li>
+
+          </ul>
+      </nav>
+
+  </div>
+   {% endif %}
+</section>
+
+{% endblock %}

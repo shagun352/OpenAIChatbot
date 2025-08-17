@@ -1,0 +1,24 @@
+
+=== Sheet: Sheet1 ===
+Department: Surgery & Benefits. Question: What are the labs that I need to get for surgical clearance?. Answer: CBC, CMP, PT/PTT/INR, UA. If female, UCG is required.
+Department: Surgery & Benefits. Question: Is an ECG required for surgical clearance?. Answer: Only for individuals 50 years or older, or if required by the PCP or due to cardiac issues..
+Department: Surgery & Benefits. Question: Who is the Surgical Coordinator for Tampa?. Answer: Aixamarie in charge of Dr. Haaksma, Dr.Shah, Dr. Sorrento, Dr. Esmeral and Dr. Haverstrom. Valeria in charge of: Dr. Prutch, Dr. Derby, Dr. Adamov and Dr. Zuri Devin in charge of: Dr. Cottom.
+Department: Surgery & Benefits. Question: Who is the Surgical Coordinator for Orlando?. Answer: Pearl in charge of: Dr. Huffman, Dr. Talbert, Dr. Jalpen Patel, Dr. Felix, Dr. Baddaloo, Danai in charge of:  Dr. Ivey, Dr. Mehta, Dr. Vanisaben Patel, and Dr. Marquez.
+Department: Surgery & Benefits. Question: Who is the Surgical Coordinator for Palm Beach?. Answer: Lea in charge of: Dr. Nemeroff and Dr. Prabhakar.
+Department: Surgery & Benefits. Question: Who is the Surgical Coordinator for Texas?. Answer: Candace in charge of: Dr. Beckman, Dr. Bawja, and Dr. Huynh.
+Department: Surgery & Benefits. Question: Can patients pay half for surgery deposit?. Answer: No, surgery deposit needs to be paid in full at the time of scheduling their surgery..
+Department: Surgery & Benefits. Question: Where can patients get their labwork done?. Answer: Any labs that accept their insurance.
+Department: Surgery & Benefits. Question: Can patients get their clearance and H&P from an Urgent Care or Care Spot?. Answer: Ask both doctors and facility .
+Department: Surgery & Benefits. Question: Can patients get their clerance and H&P from an out of state doctor?. Answer: Yes.
+Department: Surgery & Benefits. Question: Patient received a call from the facility for a pre op appointment, is this same as the pre op requirements requested by the surgeon?. Answer: No, facilities  do their own pre testing. .
+Department: Surgery & Benefits. Question: Can patients have anything to eat or drink prior to surgery?. Answer: No, this is because when the anesthesia renders a patient unconscious, they lose their natural bodily reflexes. Any food or drink in the patient's body could lead to aspiration.
+Department: Surgery & Benefits. Question: Is the UCG test required to all patients, even tho patient is 80 plus years old?. Answer: Not always.
+Department: Surgery & Benefits. Question: Is cardiac clearance required when EKG requested on pre op?. Answer: No, unless the PCP requires it or any abnormal results.
+Department: Surgery & Benefits. Question: How do patients find out facility price?. Answer: Patient will need to contact the facility as they bill separate from us. Patient will need CPT codes, anesthesia type, special equipments/implants and time needed.
+Department: Surgery & Benefits. Question: Who check benefits information for the surgeon?. Answer: Our Surgery department / Coordinator.
+Department: Surgery & Benefits. Question: Who requests authorization for surgery?. Answer: Our Surgery department / Coordinator.
+Department: Surgery & Benefits. Question: How long do authorizations take to process?. Answer: About 15 business days.
+Department: Surgery & Benefits. Question: Can patient send by email a copy of the pre op requirements result and forms signed? or only by pcp?. Answer: Yes.
+Department: Surgery & Benefits. Question: Do patient need an updated pre op requirements documents when surgery is reschedule? . Answer: If test results and clearance has passed the 30 day period, yes. Patient will need to get test redone along with new clearance. .
+Department: Surgery & Benefits. Question: How patient get a copy of Op Notes? . Answer: Requesting on our website.
+Department: Surgery & Benefits. Question: Can patients request auth online?. Answer: No, our authorizations coordinator will do so if required.

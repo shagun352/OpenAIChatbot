@@ -1,0 +1,301 @@
+{% extends "admin_base.html" %}
+{% load custom_filters %}
+{% load static %}
+{% block title %}
+Employee
+{% endblock%}
+{% block name %}
+Employee
+{% endblock %}
+{% block active_tab %}
+{% with 'employee' as active_tab %}
+{{block.super}}
+{% endwith %}
+{% endblock %}
+{% block content %}
+
+<!-- start main content -->
+<section class="main-content">
+    <div>
+
+            <a href="{% url 'admin_employee' %}" class="backBtn">
+                <img src="{% static '/images/Arrow - Left.svg' %}" class="mb-1" alt="back">
+            </a>
+
+        Back
+    </div>
+
+    <div class="viewProfContainer">
+        <img src="{% if employee.img %} {{ employee.img.url }} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}" class="empViewProImg" alt="profile">
+        <div class="profileDetails w-100">
+            <div class="viewProfHead">
+                <h3 class="colorDarkBlack fontSize24 fw500 mb-0">{{ employee.first_name }} {{ employee.last_name }}</h3>
+                <div class="statusToggle ms-auto">
+
+                    <label class="statusLabelTxt">Account Status</label>
+
+                    <input type="checkbox" disabled {% if employee.is_active %}checked{% else %}{% endif %}>
+
+                </div>
+            </div>
+
+            <div class="viewEmpProInfo">
+            <div class="row">
+                    <div class="col-sm-4 mb-2">
+                        <h3 class="fontSize16 fw400 colorGrey">Email Address</h3>
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">{{ employee.email }}</p>
+                    </div>
+                    <div class="col-sm-3 mb-2">
+                        <h3 class="fontSize16 fw400 colorGrey">Phone Number</h3>
+                        {% if employee.phone_number %}
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">+{{employee.country_code}}-{{ employee.phone_number }}</p>
+                        {% else %}
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">-</p>
+                        {% endif %}
+                    </div>
+                    <div class="col-sm-3 mb-2">
+                        <h3 class="fontSize16 fw400 colorGrey">Position</h3>
+                        {% if employee.postion %}
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">{{ employee.postion }}</p>
+                        {% else %}
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">-</p>
+                        {% endif %}
+
+                    </div>
+                    <div class="col-sm-2 mb-2">
+                        <h3 class="fontSize16 fw400 colorGrey">Location</h3>
+                        <p class="fontSize16 fw400 colorDarkBlack mb-0">{{ employee.location }}</p> <!-- Adjust if your model has a location field -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tableSearchParent mt-4">
+        <h4 class="fontSize24 fw600 mb-3">Threads</h4>
+        <div class="threadFilterBox mb-4">
+            <ul class="filterLists">
+              <li class="filter_list">
+                  <a href="?tab=active" class="filterBtn {% if get_tab == 'active' %} active {% endif %}">
+                    Active
+                  </a>
+              </li>
+              <li class="filter_list">
+                  <a href="?tab=closed" class="filterBtn {% if get_tab == 'closed' %} active {% endif %} ">
+                    Closed
+                  </a>
+              </li>
+              <li class="filter_list">
+                  <a href="?tab=deleted" class="filterBtn {% if get_tab == 'deleted' %} active {% endif %}">
+                    Deleted
+                  </a>
+              </li>
+          </ul>
+
+          </div>
+        <div class="tableContainer table-responsive">
+            <table class="w-100">
+                <thead>
+                    <tr>
+                        <th class="tableHeading">Employee </th>
+                        <!-- <th class="tableHeading ">Thread</th> -->
+                        <th class="tableHeading">Date/Time</th>
+                        <th class="tableHeading">Rating</th>
+                        <th class="tableHeading">Status</th>
+                        <th class="tableHeading text-center">Action</th>
+                    </tr>
+                </thead>
+                {% if get_tab == 'active' %}
+                {% for employee_thread in get_employee_thread %}
+                <tbody>
+                    <tr>
+                        <td class="tableData">
+                            <img  src= "{% if employee_thread.user.img %} {{employee_thread.user.img.url}} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}" alt="profile-img" class="employeeProfileImg">
+                        </td>
+                        <!-- <td class="tableData">
+                            #A690HN
+                        </td> -->
+                        <td class="tableData">
+                            {{employee_thread.created_at | date:"d M, H:i"}}
+
+                        </td>
+                        <td class="tableData">
+                            {% for i in stars %}
+                                {% if i <= employee_thread.rating|to_int %}
+                                    <img src="{% static '/images/StarFilledIcon.svg' %}" alt="Filled Star">
+                                {% else %}
+                                    <img src="{% static '/images/StarOutlinedIcon.svg' %}" alt="Outlined Star">
+                                {% endif %}
+                            {% endfor %}
+
+                      </td>
+
+                      {% if employee_thread.status == 'Pending' %}
+                        <td class="tableData ">
+                            <p class="pendindTxt">{{employee_thread.status}}</p>
+
+                        </td>
+                        {% elif employee_thread.status == 'Reviewed' %}
+                        <td class="tableData">
+                           <p class="reviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% else %}
+                        <td class="tableData">
+                           <p class="autoReviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% endif %}
+                        <td class="tableData text-center">
+                            <a href="{% url 'admin_chat' employee_thread.id %}" ><img src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+
+                        </td>
+                    </tr>
+
+                </tbody>
+                {% endfor %}
+                {% elif get_tab == 'closed' %}
+                {% for employee_thread in get_employee_thread %}
+                <tbody>
+                    <tr>
+                        <td class="tableData">
+                            <img  src= "{% if employee_thread.user.img %} {{employee_thread.user.img.url}} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}" alt="profile-img" class="employeeProfileImg">
+                        </td>
+                        <!-- <td class="tableData">
+                            #A690HN
+                        </td> -->
+                        <td class="tableData">
+                            {{employee_thread.created_at | date:"d M, H:i"}}
+
+                        </td>
+                        <td class="tableData">
+                            {% for i in stars %}
+                                {% if i <= employee_thread.rating|to_int %}
+                                    <img src="{% static '/images/StarFilledIcon.svg' %}" alt="Filled Star">
+                                {% else %}
+                                    <img src="{% static '/images/StarOutlinedIcon.svg' %}" alt="Outlined Star">
+                                {% endif %}
+                            {% endfor %}
+
+                      </td>
+
+                      {% if employee_thread.status == 'Pending' %}
+                        <td class="tableData ">
+                            <p class="pendindTxt">{{employee_thread.status}}</p>
+
+                        </td>
+                        {% elif employee_thread.status == 'Reviewed' %}
+                        <td class="tableData">
+                           <p class="reviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% else %}
+                        <td class="tableData">
+                           <p class="autoReviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% endif %}
+                        <td class="tableData text-center">
+                            <a href="{% url 'admin_chat' employee_thread.id %}" ><img src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+
+                        </td>
+                    </tr>
+
+                </tbody>
+                {% endfor %}
+                {% else %}
+                {% for employee_thread in get_employee_thread %}
+                <tbody>
+                    <tr>
+                        <td class="tableData">
+                            <img  src= "{% if employee_thread.user.img %} {{employee_thread.user.img.url}} {% else %} {% static 'images/dummy_image.jpeg' %} {% endif %}" alt="profile-img" class="employeeProfileImg">
+                        </td>
+                        <!-- <td class="tableData">
+                            #A690HN
+                        </td> -->
+                        <td class="tableData">
+                            {{employee_thread.created_at | date:"d M, H:i"}}
+
+                        </td>
+                        <td class="tableData">
+                            {% for i in stars %}
+                                {% if i <= employee_thread.rating|to_int %}
+                                    <img src="{% static '/images/StarFilledIcon.svg' %}" alt="Filled Star">
+                                {% else %}
+                                    <img src="{% static '/images/StarOutlinedIcon.svg' %}" alt="Outlined Star">
+                                {% endif %}
+                            {% endfor %}
+
+                      </td>
+
+                      {% if employee_thread.status == 'Pending' %}
+                        <td class="tableData ">
+                            <p class="pendindTxt">{{employee_thread.status}}</p>
+
+                        </td>
+                        {% elif employee_thread.status == 'Reviewed' %}
+                        <td class="tableData">
+                           <p class="reviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% else %}
+                        <td class="tableData">
+                           <p class="autoReviewedTxt">{{employee_thread.status}}</p>
+                        </td>
+                        {% endif %}
+                        <td class="tableData text-center">
+                            <a href="{% url 'admin_chat' employee_thread.id %}" ><img src="{% static '/images/tableActionIcon.svg' %}" alt="view"></a>
+
+                        </td>
+                    </tr>
+
+                </tbody>
+                {% endfor %}
+                {% endif %}
+
+
+
+            </table>
+        </div>
+
+        {% if get_employee_thread %}
+        <div class="tablePagination">
+
+          <nav aria-label="Page navigation example">
+              <ul class="pagination justify-content-center">
+
+                  <!-- Previous Page -->
+                  <li class="page-item {% if not get_employee_thread.has_previous %}disabled{% endif %}">
+                      <a class="page-link" href="{% if get_employee_thread.has_previous %}?page={{ get_employee_thread.previous_page_number }}{% if get_tab %}&tab={{ get_tab }}{% endif %}{% else %}#{% endif %}">
+                          <i class="fa-solid fa-chevron-left"></i>
+                      </a>
+                  </li>
+
+                  <!-- Page Numbers -->
+                  {% for num in get_employee_thread.paginator.page_range %}
+                      {% if num == get_employee_thread.number %}
+                          <li class="page-item active" aria-current="page">
+                              <span class="page-link">{{ num }}</span>
+                          </li>
+                      {% else %}
+                          <li class="page-item">
+                              <a class="page-link" href="?page={{ num }}{% if get_tab %}&tab={{ get_tab }}{% endif %}">{{ num }}</a>
+                          </li>
+                      {% endif %}
+                  {% endfor %}
+
+                  <!-- Next Page -->
+                  <li class="page-item {% if not get_employee_thread.has_next %}disabled{% endif %}">
+                      <a class="page-link" href="{% if get_employee_thread.has_next %}?page={{ get_employee_thread.next_page_number }}{% if get_tab %}&tab={{ get_tab }}{% endif %}{% else %}#{% endif %}">
+                          <i class="fa-solid fa-chevron-right"></i>
+                      </a>
+                  </li>
+
+              </ul>
+          </nav>
+          {% else %}
+          <p class="text-center py-4 mb-0" >No Record Found</p>
+
+      </div>
+       {% endif %}
+
+    </div>
+
+</section>
+
+
+{% endblock %}

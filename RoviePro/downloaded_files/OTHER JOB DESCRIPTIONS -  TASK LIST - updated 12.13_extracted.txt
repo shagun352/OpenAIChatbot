@@ -1,0 +1,43 @@
+
+=== Sheet: Other Tasks ===
+Task: Create and update drchrono associate calendars in drchrono (needs to be precise). Current role: CTO.
+Task: Create new offices in drchrono. Set up iframe for website (needs to be precise). Current role: CTO.
+Task: Update Holly system with new associate and doctor information (our automated reminder software). Current role: CTO.
+Task: Create and update rebrandly urls for google reviews for holly, bio links, review placards. Current role: CTO.
+Task: Coordinating with drchrono about technical issues with our practice.. Current role: CTO.
+Task: Creating jotforms for various processes (evaluations, referrals, auth requests) that are used by staff. Current role: CTO.
+Task: Managing payer portals. Reaching out to payers to join portals. Current role: CTO.
+Task: Handling trademark stuff. Current role: Adam.
+Task: Sending out checks to insurances (cannot use melio for this often as it requires a physical copy of the invoice) - Riana not permitted to have access. Current role: Adam.
+Task: Responding to Ring alarms, even though this isnt my task anymore. If i didnt respond, police would show up. Current role: Adam.
+Task: Responding to urgent matters from VP of ops concerning clinics. Current role: Adam.
+Task: Train New Employees. Current role: Regional Manager.
+Task: Order Scrubs. Current role: Regional Manager.
+Task: Audit regional clinics. Current role: Regional Manager.
+Task: Covering Clinic positions if needed. Current role: Regional Manager.
+Task: Approving Employee PTO/UTO & Payroll hours. Current role: Regional Manager.
+Task: Employee Evaluations. Current role: Regional Manager.
+Task: Bi-weekly site visits. Current role: Regional Manager.
+Task: Bank Deposits. Current role: Regional Manager.
+Task: Create and update external messaging, website and print material copy (when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: GMB setup, content creation, and management (everything besides ads). Current role: CMO. Future role: CMO***. Oversight: CEO. Consultant: Utilize local keywords that are required to improve our ranking.
+Task: Create and distribute press releases. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Improve domain authority by reaching out directly as MFA representative. Future role: CMO. Oversight: CEO.
+Task: Create internal marketing handouts (content only when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Reputation management (i.e., respond to reviews, reach out to disgruntled patients directly, work with staff to resolve disputes). Current role: CMO. Oversight: CEO. Consultant: Respond to the review and then the complaint is handed off to Erika/me for resolution.
+Task: Reputation management - get doctor profiles on other sites and continuously monitor, respond to reviews, and report back negative PR - Yelp, healthgrades, vitals, RealPatientRatings, hospital affiliates sites, etc (utilize doctor bios to update). Future role: CMO. Oversight: CEO.
+Task: Update all reputation sites with current data (hours, locations, credentials, etc). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Create informational handouts, surgery packets (content only when requested). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Create doctor bios and revise annually (content only). Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Identify and secure advertising opportunities, partnerships with businesses, sports teams, and influencers. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Execute new associate onboarding regarding building brand equity: strategy, physician's duties, social photos and copy; organize visits with referring clinicians. Current role: CMO. Future role: CPO. Oversight: CEO. Consultant: Adam has requested to take this role.
+Task: Create original content for social media across all platforms. Current role: CMO. Future role: CMO. Oversight: CEO.
+Task: Social media submissions (staff) - now requested through HR and dropped into a drive folder. Current role: CMO. Future role: CMO posts/HR collects. Oversight: CEO.
+Task: Social media submissions (doctors) - now requested through HR/admin and dropped into a drive folder. Current role: CMO. Future role: CMO posts, HR/admin collects. Oversight: CEO.
+Task: Doctor and staff LinkedIn accounts - setup; monitoring, request to take down if no longer an MFA employee, etc.. Current role: CMO. Future role: HR/admin. Oversight: CEO. Consultant: Becomes part of onboarding/offboarding workflows.
+Task: Written content for any policy, protocol, e-flyer, handbook, etc (as requested). Current role: CMO. Future role: CMO. Oversight: CEO. Consultant: Will continuously add to Asana project, as needed.
+Task: Download chrono task faxes (corresondences, EOB, EOPs) and upload to drive (daily). Oversight: Communications Coordinator.
+Task: Email op reports received from week to Billers, Elline, Pearl, and Juli - Billing Note - Op Note in Chart (every Friday). Oversight: Surgery Department .
+Task: Waiting for Medical Records - tasking Elline and/or Pearl for consult notes or op reports (weekly). Oversight: Surgery Department .
+Task: Waiting on Authorization - verify auth was requested or task/retask to Concepcion for auth (bi weekly). Oversight: Benefits Department .
+Task: Occasional bill out tasks for DME with HG+. Oversight: Audits.
